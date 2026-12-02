@@ -545,10 +545,10 @@
       ],
       "settings": {
         "title": "Shop By Application",
-        "font_size": 90,
+        "font_size": 80,
         "color_text": "primary-text-1",
         "circle_size": 124,
-        "background": "alt-background-2",
+        "background": "alt-background",
         "font_type": "body-font",
         "padding_top": 44,
         "padding_bottom": 44
@@ -687,7 +687,9 @@
         "featured_collection": "shop-floormats",
         "product_limit": 9,
         "show_price": true,
-        "show_new_badge": false
+        "show_new_badge": false,
+        "enable_autoplay": true,
+        "autoplay_interval": 5
       }
     },
     "youtube_R7Aybe": {
