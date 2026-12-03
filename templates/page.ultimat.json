@@ -221,7 +221,7 @@
         "title": "Before & after",
         "description": "Add a product feature or answer a common questions about your products.",
         "font_size": 100,
-        "heading_size_desktop": 0,
+        "heading_size_desktop": 26,
         "heading_size_mobile": 0,
         "label_before": "Before",
         "label_after": "After",
