@@ -617,7 +617,7 @@
           "settings": {
             "badge": "",
             "title": "UltiDure",
-            "font_size": 100,
+            "font_size": 80,
             "font_type": "heading-font"
           }
         },
