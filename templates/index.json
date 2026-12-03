@@ -481,6 +481,10 @@
             "image": "shopify://shop_images/UltiScrape_Red_at_Door_at_angle_1000_40ce38b8-7eed-466f-a498-10d4507bd510.png",
             "icon_size": 100,
             "slide_title": "Home Entrance",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": "shopify://products/ultiscrape-1"
           }
         },
@@ -491,6 +495,10 @@
             "image": "shopify://shop_images/UltiClean_Brown_Walk_Over_final.png",
             "icon_size": 100,
             "slide_title": "Indoor/Outdoor",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": "shopify://products/ultimate-dirt-trap-mat-brown"
           }
         },
@@ -501,6 +509,10 @@
             "image": "shopify://shop_images/UltiWipe_Front_Feet_Grey_Image.png",
             "icon_size": 100,
             "slide_title": "Light Commercial Use",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": "shopify://products/ultiwipe-cleanscrape-all-weather-mat-grey-black"
           }
         },
@@ -511,6 +523,10 @@
             "image": "shopify://shop_images/UltiScrub_Grey_Foot_Enlarge_view.png",
             "icon_size": 130,
             "slide_title": "Heavy Commercial Use",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": "shopify://products/ultiscrub-heavy-traffic-dualtread-barrier-mat-charcoal"
           }
         },
@@ -521,6 +537,10 @@
             "image": "shopify://shop_images/UltiDure_Mall_Legs.png",
             "icon_size": 100,
             "slide_title": "All Terrain Mat",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": "shopify://products/ultidure-anti-slip-commercial-floor-mat-charcoal"
           }
         },
@@ -531,6 +551,10 @@
             "image": "shopify://shop_images/aluminiummats.png",
             "icon_size": 100,
             "slide_title": "Extreme High Traffic",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": "shopify://pages/aluminium-dust-buster-mat"
           }
         }
@@ -550,6 +574,16 @@
         "circle_size": 124,
         "background": "alt-background",
         "font_type": "body-font",
+        "shop_text_font_type": "inherit",
+        "shop_text_size": 12,
+        "shop_text_size_mobile": 12,
+        "shop_text_color": "",
+        "shop_text_weight": "400",
+        "shop_text_transform": "none",
+        "shop_text_align": "center",
+        "shop_text_letter_spacing": 0,
+        "shop_text_line_height": 130,
+        "shop_text_margin_top": 10,
         "padding_top": 44,
         "padding_bottom": 44
       }
