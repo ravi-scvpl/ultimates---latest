@@ -13,24 +13,33 @@
     }
   }
 
+  #FeaturedShops-{{ section.id }} .featured-shops > h2 {
+    font-size: calc(clamp(1.5rem, 2.6vw, 2.125rem) * {{ section.settings.font_size | default: 100 | divided_by: 100.0 }}) !important;
+  }
+
   #FeaturedShops-{{ section.id }} .featured-shops__item-wrap h3.featured-shops__item-title {
-    font-size: {{ section.settings.shop_text_size | default: 12 }}px;
-    line-height: {{ section.settings.shop_text_line_height | default: 130 | divided_by: 100.0 }};
-    letter-spacing: {{ section.settings.shop_text_letter_spacing | default: 0 }}px;
-    text-transform: {{ section.settings.shop_text_transform | default: 'uppercase' }};
-    text-align: {{ section.settings.shop_text_align | default: 'center' }};
-    margin-top: {{ section.settings.shop_text_margin_top | default: 10 }}px;
-    {% if section.settings.shop_text_weight != blank and section.settings.shop_text_weight != 'inherit' %}
-      font-weight: {{ section.settings.shop_text_weight }};
+    font-size: var(--block-shop-text-size, {{ section.settings.shop_text_size | default: 12 }}px) !important;
+    line-height: {{ section.settings.shop_text_line_height | default: 130 | divided_by: 100.0 }} !important;
+    letter-spacing: {{ section.settings.shop_text_letter_spacing | default: 0 }}px !important;
+    text-transform: {{ section.settings.shop_text_transform | default: 'none' }} !important;
+    text-align: {{ section.settings.shop_text_align | default: 'center' }} !important;
+    margin-top: {{ section.settings.shop_text_margin_top | default: 10 }}px !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    {% if section.settings.shop_text_font_type != blank and section.settings.shop_text_font_type != 'inherit' %}
+      font-family: var(--font-family) !important;
+    {% endif %}
+    {% if section.settings.shop_text_weight != 'inherit' %}
+      font-weight: {{ section.settings.shop_text_weight | default: '400' }} !important;
     {% endif %}
     {% if section.settings.shop_text_color != blank and section.settings.shop_text_color != 'rgba(0,0,0,0)' %}
-      color: {{ section.settings.shop_text_color }};
+      color: {{ section.settings.shop_text_color }} !important;
     {% endif %}
   }
 
   @media screen and (max-width: 749px) {
     #FeaturedShops-{{ section.id }} .featured-shops__item-wrap h3.featured-shops__item-title {
-      font-size: {{ section.settings.shop_text_size_mobile | default: 12 }}px;
+      font-size: var(--block-shop-text-size, {{ section.settings.shop_text_size_mobile | default: 12 }}px) !important;
     }
   }
 {%- endstyle -%}
@@ -99,10 +108,24 @@
               {% endif %}
             </div>
           </div>
+          {%- capture shop_title_style -%}
+            {%- if block.settings.shop_text_color != blank and block.settings.shop_text_color != 'rgba(0,0,0,0)' -%}
+              color: {{ block.settings.shop_text_color }} !important;
+            {%- endif -%}
+            {%- if block.settings.shop_text_size != blank and block.settings.shop_text_size > 0 -%}
+              --block-shop-text-size: {{ block.settings.shop_text_size }}px;
+            {%- endif -%}
+            {%- if block.settings.shop_text_weight != blank and block.settings.shop_text_weight != 'section' -%}
+              font-weight: {{ block.settings.shop_text_weight }} !important;
+            {%- endif -%}
+            {%- if block.settings.shop_text_transform != blank and block.settings.shop_text_transform != 'section' -%}
+              text-transform: {{ block.settings.shop_text_transform }} !important;
+            {%- endif -%}
+          {%- endcapture -%}
           <h3
             class="{% if section.settings.shop_text_font_type != 'inherit' and section.settings.shop_text_font_type != blank %}{{ section.settings.shop_text_font_type }} {% endif %}{{ section.settings.color_text }} featured-shops__item-title scroll-animate fade-in"
-            {% if block.settings.shop_text_color != blank and block.settings.shop_text_color != 'rgba(0,0,0,0)' %}
-              style="color: {{ block.settings.shop_text_color }};"
+            {% if shop_title_style != blank %}
+              style="{{ shop_title_style | strip }}"
             {% endif %}
           >
             {{- block.settings.slide_title -}}
@@ -323,27 +346,27 @@
       "id": "shop_text_weight",
       "label": "Shop Text Font Weight",
       "options": [
-        { "value": "inherit", "label": "Theme default" },
         { "value": "300", "label": "Light (300)" },
         { "value": "400", "label": "Regular (400)" },
         { "value": "500", "label": "Medium (500)" },
         { "value": "600", "label": "Semi-Bold (600)" },
         { "value": "700", "label": "Bold (700)" },
-        { "value": "800", "label": "Extra Bold (800)" }
+        { "value": "800", "label": "Extra Bold (800)" },
+        { "value": "inherit", "label": "Theme default" }
       ],
-      "default": "inherit"
+      "default": "400"
     },
     {
       "type": "select",
       "id": "shop_text_transform",
       "label": "Shop Text Case",
       "options": [
-        { "value": "uppercase", "label": "Uppercase" },
-        { "value": "capitalize", "label": "Capitalize" },
         { "value": "none", "label": "Normal (As Typed)" },
+        { "value": "capitalize", "label": "Capitalize" },
+        { "value": "uppercase", "label": "Uppercase" },
         { "value": "lowercase", "label": "Lowercase" }
       ],
-      "default": "uppercase"
+      "default": "none"
     },
     {
       "type": "select",
@@ -1186,10 +1209,49 @@
           "default": "Featured Shop"
         },
         {
+          "type": "range",
+          "id": "shop_text_size",
+          "label": "Custom Font Size (0 = Use Section Size)",
+          "min": 0,
+          "max": 36,
+          "step": 1,
+          "unit": "px",
+          "default": 0,
+          "info": "Leave at 0 to use the section's Shop Text Font Size. Set > 0 to override for this item."
+        },
+        {
           "type": "color",
           "id": "shop_text_color",
           "label": "Custom Shop Text Color (Optional)",
           "info": "Overrides section shop text color for this item only."
+        },
+        {
+          "type": "select",
+          "id": "shop_text_weight",
+          "label": "Custom Font Weight",
+          "options": [
+            { "value": "section", "label": "Use section setting" },
+            { "value": "300", "label": "Light (300)" },
+            { "value": "400", "label": "Regular (400)" },
+            { "value": "500", "label": "Medium (500)" },
+            { "value": "600", "label": "Semi-Bold (600)" },
+            { "value": "700", "label": "Bold (700)" },
+            { "value": "800", "label": "Extra Bold (800)" }
+          ],
+          "default": "section"
+        },
+        {
+          "type": "select",
+          "id": "shop_text_transform",
+          "label": "Custom Text Case",
+          "options": [
+            { "value": "section", "label": "Use section setting" },
+            { "value": "none", "label": "Normal (As Typed)" },
+            { "value": "capitalize", "label": "Capitalize" },
+            { "value": "uppercase", "label": "Uppercase" },
+            { "value": "lowercase", "label": "Lowercase" }
+          ],
+          "default": "section"
         },
         {
           "type": "url",
