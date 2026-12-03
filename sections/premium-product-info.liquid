@@ -2,9 +2,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 {%- liquid
-  assign m2m_handles = 'ultiscrub-carpet-mat-1,ultiscrape-carpet-mat,ulticlean-carpet-mat-1,ultimat-heavy-duty-vinyl-looped-matting,ultirake-carpet-mat,ultizig-barrier-mat,ultizig-barrier-mat-with-backing,ultidure-carpet-mat,ultiwipe-carpet-mat' | split: ','
+  assign m2m_handles = 'ultiscrub-carpet-mat-1,ultiscrub-made-to-measure-carpet-mat,ultiscrape-carpet-mat,ultiscrape-custom-size-entrance-mat,ulticlean-carpet-mat-1,ultimat-heavy-duty-vinyl-looped-matting,ultimat-custom-size-heavy-duty-vinyl-entrance-mat,ultirake-carpet-mat,ultirake-made-to-measure-carpet-mat-for-entrances,ultizig-barrier-mat,ultizig-made-to-measure-barrier-mat,ultizig-barrier-mat-with-backing,ultizig-custom-size-backed-barrier-mat,ultidure-carpet-mat,ultidure-custom-size-antislip-commercial-mat,ultiwipe-carpet-mat,ultiwipe-custom-size-dirt-trap-absorbent-mat' | split: ','
   assign is_m2m = false
-  if m2m_handles contains product.handle
+  if m2m_handles contains product.handle or template.suffix contains 'm2m'
     assign is_m2m = true
   endif
 -%}
@@ -496,14 +496,14 @@
               
               for option in product.options_with_values
                 assign opt_name = option.name | downcase
-                if opt_name contains 'width' or opt_name contains 'size'
+                if opt_name contains 'width' or opt_name contains 'size' or opt_name contains 'side a'
                   for val in option.values
                     assign num = val | replace: '"', '' | strip | plus: 0
                     if num > 0
                       assign m2m_widths = m2m_widths | append: num | append: ','
                     endif
                   endfor
-                elsif opt_name contains 'length'
+                elsif opt_name contains 'length' or opt_name contains 'side b'
                   for val in option.values
                     assign num = val | replace: '"', '' | strip | plus: 0
                     if num > 0
@@ -651,7 +651,7 @@
                   {% elsif product.handle contains 'ulticlean' %}
                     {% assign option_name_prefix = 'ulticleanm2m' %}
                     {% assign fallback_colors_str = "Grey Black|#4A4A4A,Red Black|#922222,Brown Black|#4b3621,Green Black|#1a4f32" %}
-                  {% elsif product.handle contains 'ultimat-heavy' %}
+                  {% elsif product.handle contains 'ultimat' %}
                     {% assign option_name_prefix = 'ultimat' %}
                     {% assign fallback_colors_str = "Grey|#8E8E8E,Black|#1d1b19,Red|#922222" %}
                   {% elsif product.handle contains 'ultirake' %}
@@ -1039,9 +1039,26 @@
     // Override limits dynamically from assets/m2m-config.js if available
     const isM2M = {{ is_m2m | json }};
     const productHandle = {{ product.handle | json }};
+
+    function getM2MConfig(handle) {
+      if (!window.M2M_CONFIG) return null;
+      if (window.M2M_CONFIG[handle]) return window.M2M_CONFIG[handle];
+      const h = (handle || '').toLowerCase();
+      if (h.includes('ultiscrub')) return window.M2M_CONFIG['ultiscrub-carpet-mat-1'];
+      if (h.includes('ultiscrape')) return window.M2M_CONFIG['ultiscrape-carpet-mat'];
+      if (h.includes('ulticlean')) return window.M2M_CONFIG['ulticlean-carpet-mat-1'];
+      if (h.includes('ultimat')) return window.M2M_CONFIG['ultimat-heavy-duty-vinyl-looped-matting'];
+      if (h.includes('ultirake')) return window.M2M_CONFIG['ultirake-carpet-mat'];
+      if (h.includes('ultizig') && h.includes('back')) return window.M2M_CONFIG['ultizig-barrier-mat-with-backing'];
+      if (h.includes('ultizig')) return window.M2M_CONFIG['ultizig-barrier-mat'];
+      if (h.includes('ultidure')) return window.M2M_CONFIG['ultidure-carpet-mat'];
+      if (h.includes('ultiwipe')) return window.M2M_CONFIG['ultiwipe-carpet-mat'];
+      return null;
+    }
     
-    if (isM2M && window.M2M_CONFIG && window.M2M_CONFIG[productHandle]) {
-      const config = window.M2M_CONFIG[productHandle];
+    const resolvedM2MConfig = isM2M ? getM2MConfig(productHandle) : null;
+    if (resolvedM2MConfig) {
+      const config = resolvedM2MConfig;
       
       const widthInput = document.getElementById('CustomWidthInput');
       const lengthInput = document.getElementById('CustomLengthInput');
@@ -1374,9 +1391,9 @@
             let standardWidths = [{{ m2m_widths | split: ',' | join: ',' }}].filter(x => x > 0).sort((a, b) => a - b);
             let standardLengths = [{{ m2m_lengths | split: ',' | join: ',' }}].filter(x => x > 0).sort((a, b) => a - b);
             
-            if (window.M2M_CONFIG && window.M2M_CONFIG[productHandle]) {
-              standardWidths = window.M2M_CONFIG[productHandle].widths;
-              standardLengths = window.M2M_CONFIG[productHandle].lengths;
+            if (resolvedM2MConfig) {
+              standardWidths = resolvedM2MConfig.widths;
+              standardLengths = resolvedM2MConfig.lengths;
             }
             
             function getNearestM2M(val, list) {

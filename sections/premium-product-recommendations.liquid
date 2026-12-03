@@ -1,9 +1,9 @@
 <!-- Premium Product Recommendations / Complete the Solution Section -->
 {%- liquid
-  assign m2m_handles = 'ultiscrub-carpet-mat-1,ultiscrape-carpet-mat,ulticlean-carpet-mat-1,ultimat-heavy-duty-vinyl-looped-matting,ultirake-carpet-mat,ultizig-barrier-mat,ultizig-barrier-mat-with-backing,ultidure-carpet-mat,ultiwipe-carpet-mat' | split: ','
+  assign m2m_handles = 'ultiscrub-carpet-mat-1,ultiscrub-made-to-measure-carpet-mat,ultiscrape-carpet-mat,ultiscrape-custom-size-entrance-mat,ulticlean-carpet-mat-1,ultimat-heavy-duty-vinyl-looped-matting,ultimat-custom-size-heavy-duty-vinyl-entrance-mat,ultirake-carpet-mat,ultirake-made-to-measure-carpet-mat-for-entrances,ultizig-barrier-mat,ultizig-made-to-measure-barrier-mat,ultizig-barrier-mat-with-backing,ultizig-custom-size-backed-barrier-mat,ultidure-carpet-mat,ultidure-custom-size-antislip-commercial-mat,ultiwipe-carpet-mat,ultiwipe-custom-size-dirt-trap-absorbent-mat' | split: ','
   
   assign current_is_m2m = false
-  if m2m_handles contains product.handle
+  if m2m_handles contains product.handle or template.suffix contains 'm2m'
     assign current_is_m2m = true
   endif
 

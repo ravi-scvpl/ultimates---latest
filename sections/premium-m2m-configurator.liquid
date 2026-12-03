@@ -35,10 +35,17 @@
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
       {%- liquid
-        assign m2m_handles = 'ultiscrub-carpet-mat-1,ultidure-carpet-mat,ultiwipe-carpet-mat,ultiscrape-carpet-mat,ultimat-heavy-duty-vinyl-looped-matting,ulticlean-carpet-mat-1,ultirake-carpet-mat,ultizig-barrier-mat,ultizig-barrier-mat-with-backing' | split: ','
+        assign m2m_handle_pairs = 'ultiscrub-made-to-measure-carpet-mat|ultiscrub-carpet-mat-1,ultidure-custom-size-antislip-commercial-mat|ultidure-carpet-mat,ultiwipe-custom-size-dirt-trap-absorbent-mat|ultiwipe-carpet-mat,ultiscrape-custom-size-entrance-mat|ultiscrape-carpet-mat,ultimat-custom-size-heavy-duty-vinyl-entrance-mat|ultimat-heavy-duty-vinyl-looped-matting,ulticlean-carpet-mat-1,ultirake-made-to-measure-carpet-mat-for-entrances|ultirake-carpet-mat,ultizig-made-to-measure-barrier-mat|ultizig-barrier-mat,ultizig-custom-size-backed-barrier-mat|ultizig-barrier-mat-with-backing' | split: ','
       -%}
-      {% for handle in m2m_handles %}
-        {% assign prod = all_products[handle] %}
+      {% for pair in m2m_handle_pairs %}
+        {%- assign pair_handles = pair | split: '|' -%}
+        {%- assign prod = blank -%}
+        {%- for h in pair_handles -%}
+          {%- if all_products[h] != blank -%}
+            {%- assign prod = all_products[h] -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
         {% if prod != blank %}
           <a href="{{ prod.url }}" class="group flex flex-col bg-surface-container-low border border-on-surface/5 rounded-xl overflow-hidden hover:border-primary/20 hover:shadow-2xl transition-all duration-500">
             <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container-highest relative">
