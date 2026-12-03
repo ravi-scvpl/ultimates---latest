@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>ULTIMAT</strong>",
+        "heading": "Ultimat",
         "heading_size": 68,
         "heading_color": "#ffffff",
-        "description": "<p><strong>Premium quality vinyl looped barrier matting<br/><br/></strong></p>",
+        "description": "<p>Premium quality vinyl looped barrier matting<br/><br/></p>",
         "description_size": 25,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -208,7 +208,9 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 65,
-        "heading": "ULTIMAT PROPERTIES",
+        "heading": "Ultimat Properties&nbsp;",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
       }
     },
@@ -219,6 +221,8 @@
         "title": "Before & after",
         "description": "Add a product feature or answer a common questions about your products.",
         "font_size": 100,
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "label_before": "Before",
         "label_after": "After",
         "initial_position": 50,
@@ -242,6 +246,8 @@
         "video_url": "",
         "asset_video_name": "",
         "heading": "Thickness styles",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "description": "<p><strong>Ultimat Heavy Duty:</strong> 15mm thick for extremely heavy foot-traffic areas</p><p><strong>Ultimat Medium Duty</strong>: 13mm thick for medium foot-traffic applications</p>"
       }
     },
