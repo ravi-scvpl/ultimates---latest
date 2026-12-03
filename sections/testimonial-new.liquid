@@ -3,6 +3,12 @@
 {% endcomment %}
 
 <section class="testimonials-section">
+  {%- assign testimonials_heading_selector = '#shopify-section-' | append: section.id | append: ' h2.testimonials-heading' -%}
+  {%- render 'section-heading-style',
+    selector: testimonials_heading_selector,
+    desktop_size: section.settings.heading_size_desktop,
+    mobile_size: section.settings.heading_size_mobile
+  -%}
   {% if section.settings.heading != blank %}
     <h2 class="testimonials-heading scroll-animate fade-in-up scroll-animate-init">{{ section.settings.heading }}</h2>
   {% endif %}
@@ -247,6 +253,26 @@ document.addEventListener('DOMContentLoaded', function() {
       "id": "heading",
       "label": "Section Heading",
       "default": "What Our Customers Say"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_desktop",
+      "min": 0,
+      "max": 72,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Desktop (0 = Global / Default)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "min": 0,
+      "max": 54,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Mobile (0 = Global / Default)",
+      "default": 0
     }
   ],
   "blocks": [

@@ -1,0 +1,48 @@
+{%- liquid
+  assign d_size = desktop_size | default: 0 | plus: 0
+  assign m_size = mobile_size | default: 0 | plus: 0
+  assign global_enabled = settings.enable_fixed_section_heading
+  assign global_d = settings.fixed_heading_size_desktop | default: 32 | plus: 0
+  assign global_m = settings.fixed_heading_size_mobile | default: 24 | plus: 0
+
+  assign resolved_desktop = 0
+  assign resolved_mobile = 0
+
+  if d_size > 0
+    assign resolved_desktop = d_size
+    if m_size > 0
+      assign resolved_mobile = m_size
+    else
+      assign resolved_mobile = d_size
+    endif
+  elsif global_enabled
+    assign resolved_desktop = global_d
+    if m_size > 0
+      assign resolved_mobile = m_size
+    else
+      assign resolved_mobile = global_m
+    endif
+  elsif m_size > 0
+    assign resolved_mobile = m_size
+  endif
+-%}
+{%- if resolved_desktop > 0 or resolved_mobile > 0 or scale != blank -%}
+  {%- style -%}
+    {%- if resolved_desktop > 0 -%}
+      {{ selector }} {
+        font-size: {{ resolved_desktop }}px !important;
+      }
+    {%- elsif scale != blank and base_clamp != blank -%}
+      {{ selector }} {
+        font-size: calc({{ base_clamp }} * {{ scale | divided_by: 100.0 }}) !important;
+      }
+    {%- endif -%}
+    {%- if resolved_mobile > 0 -%}
+      @media screen and (max-width: 749px) {
+        {{ selector }} {
+          font-size: {{ resolved_mobile }}px !important;
+        }
+      }
+    {%- endif -%}
+  {%- endstyle -%}
+{%- endif -%}

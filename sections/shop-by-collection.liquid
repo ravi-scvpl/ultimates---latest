@@ -9,6 +9,26 @@
       "default": "Featured Collection"
     },
     {
+      "type": "range",
+      "id": "heading_size_desktop",
+      "min": 0,
+      "max": 72,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Desktop (0 = Global / Default)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "min": 0,
+      "max": 54,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Mobile (0 = Global / Default)",
+      "default": 0
+    },
+    {
       "type": "collection",
       "id": "featured_collection",
       "label": "Select Collection"
@@ -246,6 +266,12 @@
 </style>
 
 <div class="collection-carousel" id="CollectionCarousel-{{ section.id }}" data-autoplay="{{ section.settings.enable_autoplay }}" data-interval="{{ section.settings.autoplay_interval | default: 5 | times: 1000 }}">
+  {%- assign carousel_heading_selector = '#CollectionCarousel-' | append: section.id | append: ' h2.carousel-title' -%}
+  {%- render 'section-heading-style',
+    selector: carousel_heading_selector,
+    desktop_size: section.settings.heading_size_desktop,
+    mobile_size: section.settings.heading_size_mobile
+  -%}
   <h2 class="carousel-title">{{ section.settings.title }}</h2>
   
   <div class="carousel-wrapper">

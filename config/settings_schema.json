@@ -373,6 +373,37 @@
           }
         ],
         "default": "body"
+      },
+      {
+        "type": "header",
+        "content": "Section Headings (Unified Fixed Size)"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_fixed_section_heading",
+        "label": "Use Fixed Size for All Section Headings",
+        "default": false,
+        "info": "Applies one uniform heading size across homepage sections (can still be overridden inside individual sections)."
+      },
+      {
+        "type": "range",
+        "id": "fixed_heading_size_desktop",
+        "min": 16,
+        "max": 72,
+        "step": 1,
+        "unit": "px",
+        "label": "Fixed Heading Size (Desktop)",
+        "default": 32
+      },
+      {
+        "type": "range",
+        "id": "fixed_heading_size_mobile",
+        "min": 14,
+        "max": 54,
+        "step": 1,
+        "unit": "px",
+        "label": "Fixed Heading Size (Mobile)",
+        "default": 24
       }
     ]
   },

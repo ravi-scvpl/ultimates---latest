@@ -16,6 +16,15 @@
 
 {% assign icon_style = settings.icons_style %}
 
+{%- assign collage_heading_selector = '#shopify-section-' | append: section.id | append: ' .collage__content h1.h0' -%}
+{%- render 'section-heading-style',
+  selector: collage_heading_selector,
+  desktop_size: section.settings.heading_size_desktop,
+  mobile_size: section.settings.heading_size_mobile,
+  scale: section.settings.font_size,
+  base_clamp: 'clamp(1.75rem, 3.2vw, 2.375rem)'
+-%}
+
 <div class="section-{{ section.id }}-padding">
   <div class="section-collage page-width{% if section.settings.layout == 'right' %} section-collage--reverse{% endif %}">
     <div
@@ -207,6 +216,26 @@
       "id": "title",
       "label": "t:sections.collage.settings.title.label",
       "default": "Collage title"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_desktop",
+      "min": 0,
+      "max": 72,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Desktop (0 = Global / Default)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "min": 0,
+      "max": 54,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Mobile (0 = Global / Default)",
+      "default": 0
     },
     {
       "type": "textarea",

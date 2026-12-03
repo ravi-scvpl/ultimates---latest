@@ -10,6 +10,12 @@
 {% assign section_heading = section.settings.title %}
 
 <section class="shorts-carousel-section section-{{ section_id }}">
+  {%- assign shorts_heading_selector = '#shopify-section-' | append: section.id | append: ' h2.section-heading' -%}
+  {%- render 'section-heading-style',
+    selector: shorts_heading_selector,
+    desktop_size: section.settings.heading_size_desktop,
+    mobile_size: section.settings.heading_size_mobile
+  -%}
   {% if section_heading != blank %}
     <h2 class="section-heading">{{ section_heading | escape }}</h2>
   {% endif %}
@@ -241,6 +247,26 @@
         "id": "title",
         "label": "Section Heading",
         "default": "Watch Our Latest Shorts"
+      },
+      {
+        "type": "range",
+        "id": "heading_size_desktop",
+        "min": 0,
+        "max": 72,
+        "step": 1,
+        "unit": "px",
+        "label": "Heading Font Size Desktop (0 = Global / Default)",
+        "default": 0
+      },
+      {
+        "type": "range",
+        "id": "heading_size_mobile",
+        "min": 0,
+        "max": 54,
+        "step": 1,
+        "unit": "px",
+        "label": "Heading Font Size Mobile (0 = Global / Default)",
+        "default": 0
       },
       {
         "type": "paragraph",

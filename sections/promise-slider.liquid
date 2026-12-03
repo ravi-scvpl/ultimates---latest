@@ -199,6 +199,12 @@
 </style>
 
 <section class="promise-slider-section" id="PromiseSlider-{{ section.id }}">
+  {%- assign promise_heading_selector = '#PromiseSlider-' | append: section.id | append: ' .promise-left h2' -%}
+  {%- render 'section-heading-style',
+    selector: promise_heading_selector,
+    desktop_size: section.settings.heading_size_desktop,
+    mobile_size: section.settings.heading_size_mobile
+  -%}
   {% if section.settings.background_video != blank %}
     {{
       section.settings.background_video
@@ -427,6 +433,26 @@
       "id": "heading",
       "label": "Heading",
       "default": "PREMIUM MAT PROPERTIES"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_desktop",
+      "min": 0,
+      "max": 72,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Desktop (0 = Global / Default)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "min": 0,
+      "max": 54,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Mobile (0 = Global / Default)",
+      "default": 0
     },
     {
       "type": "richtext",

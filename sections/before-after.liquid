@@ -33,6 +33,15 @@
 
 {% assign icon_style = settings.icons_style %}
 
+{%- assign before_after_heading_selector = '#shopify-section-' | append: section.id | append: ' .before-after-section h2' -%}
+{%- render 'section-heading-style',
+  selector: before_after_heading_selector,
+  desktop_size: section.settings.heading_size_desktop,
+  mobile_size: section.settings.heading_size_mobile,
+  scale: section.settings.font_size,
+  base_clamp: 'clamp(1.5rem, 2.6vw, 2.125rem)'
+-%}
+
 <div class="section-{{ section.id }}-padding">
   <div
     class="before-after-section page-width"
@@ -239,6 +248,26 @@
       "max": 120,
       "unit": "%",
       "step": 1
+    },
+    {
+      "type": "range",
+      "id": "heading_size_desktop",
+      "min": 0,
+      "max": 72,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Desktop (0 = Global / Default)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "min": 0,
+      "max": 54,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Mobile (0 = Global / Default)",
+      "default": 0
     },
 {
   "type": "text",

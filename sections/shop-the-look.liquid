@@ -20,6 +20,15 @@
   }
 {%- endstyle -%}
 
+{%- assign shop_look_heading_selector = '#shopify-section-' | append: section.id | append: ' h2.shop-look__title' -%}
+{%- render 'section-heading-style',
+  selector: shop_look_heading_selector,
+  desktop_size: section.settings.heading_size_desktop,
+  mobile_size: section.settings.heading_size_mobile,
+  scale: section.settings.font_size,
+  base_clamp: 'clamp(1.75rem, 3.2vw, 2.375rem)'
+-%}
+
 <div class="section-{{ section.id }}-padding">
   <shop-the-look class="shop-look-section">
     {{ 'section-main-product.css' | asset_url | stylesheet_tag }}
@@ -298,6 +307,26 @@
       "id": "title",
       "default": "Shop the look",
       "label": "t:sections.shop-the-look.settings.title.label"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_desktop",
+      "min": 0,
+      "max": 72,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Desktop (0 = Global / Default)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "min": 0,
+      "max": 54,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading Font Size Mobile (0 = Global / Default)",
+      "default": 0
     },
     {
       "type": "range",
