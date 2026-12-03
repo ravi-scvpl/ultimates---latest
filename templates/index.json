@@ -184,6 +184,8 @@
       ],
       "settings": {
         "title": "Made to Measure",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "text": "Customize your Floor Mat in your Preferred Style and Color -  Tailor-made to your Exact Size",
         "button_label": "Shop Customized Mats",
         "button_link": "shopify://pages/made-to-measure-mats",
@@ -203,6 +205,8 @@
         "video_url": "",
         "asset_video_name": "",
         "heading": "Three Layers. One Purpose",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "description": "<p><strong>SCRAPE. RETAIN. GRIP</strong></p><p>Three engineered layers work in sequence to remove dirt, hold it deep within the mat, and keep the mat firmly in place - stopping dirt at the entrance.</p>"
       }
     },
@@ -290,6 +294,8 @@
       "name": "t:sections.media-grid.name",
       "settings": {
         "title": "Ultiscrape",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "text": "Outdoor Floor Mat for Aggressive Scraping of Dirt",
         "font_size": 80,
         "color_text": "primary-text-1",
@@ -384,6 +390,8 @@
         "padding_bottom": 100,
         "overlay_opacity": 40,
         "heading": "Premium Mat Properties&nbsp;",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
       }
     },
@@ -461,6 +469,8 @@
       "name": "t:sections.shop-the-look.name",
       "settings": {
         "title": "UltiScrub Commercial Floor Mats",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "font_size": 80,
         "image": "shopify://shop_images/UltiScrub_5_Mat_rolls_3840x2160_f50eb66c-0991-4be0-9a6b-deed7ba1140b.png",
         "full_width": true,
@@ -569,6 +579,8 @@
       ],
       "settings": {
         "title": "Shop By Application",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "font_size": 80,
         "color_text": "primary-text-1",
         "circle_size": 124,
@@ -710,7 +722,9 @@
       ],
       "name": "Testimonials-new",
       "settings": {
-        "heading": "What Our Customers Say"
+        "heading": "What Our Customers Say",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0
       }
     },
     "shop_by_collection_7nG7ye": {
@@ -718,6 +732,8 @@
       "name": "Product Carousel",
       "settings": {
         "title": "Featured Collection",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "featured_collection": "shop-floormats",
         "product_limit": 9,
         "show_price": true,
@@ -730,7 +746,9 @@
       "type": "youtube",
       "name": "YouTube Shorts Carousel",
       "settings": {
-        "title": "Trusted by Ronit Roy"
+        "title": "Trusted by Ronit Roy",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0
       }
     },
     "before-after": {
@@ -739,6 +757,8 @@
         "title": "Outdoor & Indoor Mats",
         "description": "Suited for all application areas",
         "font_size": 100,
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "label_before": "Outdoor",
         "label_after": "Indoor",
         "initial_position": 50,
@@ -883,7 +903,9 @@
       ],
       "name": "t:sections.media-grid.name",
       "settings": {
-        "title": "ULTIDURE",
+        "title": "Ultidure",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "text": "All Terrain Premium Commercial Floor Mats",
         "font_size": 100,
         "color_text": "primary-text-1",
@@ -940,6 +962,8 @@
         "social_handle": "",
         "social_link": "social_youtube_link",
         "font_size": 80,
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "background": "main-background",
         "padding_top": 0,
         "padding_bottom": 0
@@ -1086,13 +1110,17 @@
       ],
       "name": "Client Logo Marquee",
       "settings": {
-        "heading": "Trusted by the Best"
+        "heading": "Trusted by the Best",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0
       }
     },
     "featured_blog_mMxPbi": {
       "type": "featured-blog",
       "settings": {
         "title": "Latest from our blog",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "color_text": "primary-text-1",
         "font_size": 100,
         "blog": "news",
@@ -1155,6 +1183,8 @@
         "show_scrim": true,
         "scrim_lightness": 0,
         "title": "@ultimats_official",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "subtitle": "Follow us on Instagram",
         "social_link": "social_instagram_link",
         "font_size": 100,
@@ -1197,6 +1227,8 @@
       "name": "t:sections.featured-blog.presets.name",
       "settings": {
         "title": "Blog posts",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "color_text": "primary-text-1",
         "font_size": 100,
         "blog": "news",
