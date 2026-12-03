@@ -1228,7 +1228,7 @@
       "name": "t:sections.featured-blog.presets.name",
       "settings": {
         "title": "Blog posts",
-        "heading_size_desktop": 0,
+        "heading_size_desktop": 26,
         "heading_size_mobile": 0,
         "color_text": "primary-text-1",
         "font_size": 100,
