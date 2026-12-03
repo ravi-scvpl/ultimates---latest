@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>ULTIDURE</strong>",
+        "heading": "<strong>Ultidure</strong>",
         "heading_size": 48,
         "heading_color": "#ffffff",
-        "description": "<p><strong>High-twist heat-set polyamide carpet matting with anti-skid nitrile rubber backing for extreme footfall resilience.<br/></strong></p>",
+        "description": "<p>High-twist heat-set polyamide carpet matting with anti-skid nitrile rubber backing for extreme footfall resilience.<br/></p>",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -131,7 +131,7 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where It Performs",
+        "title": "Where it Performs",
         "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
@@ -208,7 +208,9 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 75,
-        "heading": "ULTIDURE PROPERTIES",
+        "heading": "Ultidure Properties",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
       }
     },
@@ -219,6 +221,8 @@
         "title": "Before & after",
         "description": "Add a product feature or answer a common questions about your products.",
         "font_size": 100,
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
         "label_before": "Before",
         "label_after": "After",
         "initial_position": 50,
@@ -242,6 +246,8 @@
         "video_url": "",
         "asset_video_name": "",
         "heading": "ULTIDURE LAYER TECH",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "description": "<p>High-twist polyamide fibers combined with durable nitrile backing absorb maximum moisture while maintaining pile memory under millions of footsteps.</p><p>Each layer traps dirt individually to ensure that your space stays clean throughout the day.</p>"
       }
     },
@@ -336,7 +342,7 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "TECHNICAL SPECIFICATIONS",
+        "heading": "Technical Specifications",
         "heading_size": 36,
         "heading_color": "#111111",
         "subheading": "Engineered for high-traffic commercial entrances, airports, and luxury hotel lobbies.",
