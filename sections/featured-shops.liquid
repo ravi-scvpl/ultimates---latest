@@ -12,6 +12,27 @@
       padding-bottom: {{ section.settings.padding_bottom }}px;
     }
   }
+
+  #FeaturedShops-{{ section.id }} .featured-shops__item-wrap h3.featured-shops__item-title {
+    font-size: {{ section.settings.shop_text_size | default: 12 }}px;
+    line-height: {{ section.settings.shop_text_line_height | default: 130 | divided_by: 100.0 }};
+    letter-spacing: {{ section.settings.shop_text_letter_spacing | default: 0 }}px;
+    text-transform: {{ section.settings.shop_text_transform | default: 'uppercase' }};
+    text-align: {{ section.settings.shop_text_align | default: 'center' }};
+    margin-top: {{ section.settings.shop_text_margin_top | default: 10 }}px;
+    {% if section.settings.shop_text_weight != blank and section.settings.shop_text_weight != 'inherit' %}
+      font-weight: {{ section.settings.shop_text_weight }};
+    {% endif %}
+    {% if section.settings.shop_text_color != blank and section.settings.shop_text_color != 'rgba(0,0,0,0)' %}
+      color: {{ section.settings.shop_text_color }};
+    {% endif %}
+  }
+
+  @media screen and (max-width: 749px) {
+    #FeaturedShops-{{ section.id }} .featured-shops__item-wrap h3.featured-shops__item-title {
+      font-size: {{ section.settings.shop_text_size_mobile | default: 12 }}px;
+    }
+  }
 {%- endstyle -%}
 
 {% liquid
@@ -20,7 +41,7 @@
   assign brand_icons = 'facebook, instagram, pinterest, snapchat, tiktok, tumblr, twitter, vimeo, youtube' | split: ','
 %}
 
-<div class="section-{{ section.id }}-padding">
+<div id="FeaturedShops-{{ section.id }}" class="section-{{ section.id }}-padding">
   <div
     class="featured-shops page-width"
     style="--font-section-scale: {{ section.settings.font_size | divided_by: 100.0 }};"
@@ -78,7 +99,14 @@
               {% endif %}
             </div>
           </div>
-          <h3 style="font-size:12px;" class="{{ section.settings.text }} scroll-animate fade-in">{{ block.settings.slide_title }}</h3>
+          <h3
+            class="{% if section.settings.shop_text_font_type != 'inherit' and section.settings.shop_text_font_type != blank %}{{ section.settings.shop_text_font_type }} {% endif %}{{ section.settings.color_text }} featured-shops__item-title scroll-animate fade-in"
+            {% if block.settings.shop_text_color != blank and block.settings.shop_text_color != 'rgba(0,0,0,0)' %}
+              style="color: {{ block.settings.shop_text_color }};"
+            {% endif %}
+          >
+            {{- block.settings.slide_title -}}
+          </h3>
           {%- if block.settings.link != blank -%}
             </a>
           {%- else -%}
@@ -109,8 +137,8 @@
       "id": "font_size",
       "label": "t:sections.all.font_size.label",
       "default": 100,
-      "min": 80,
-      "max": 120,
+      "min": 60,
+      "max": 160,
       "unit": "%",
       "step": 1
     },
@@ -231,6 +259,132 @@
         }
       ],
       "default": "body-font"
+    },
+    {
+      "type": "header",
+      "content": "Shop Text Settings"
+    },
+    {
+      "type": "select",
+      "id": "shop_text_font_type",
+      "label": "Shop Text Font",
+      "options": [
+        {
+          "value": "inherit",
+          "label": "Same as section font"
+        },
+        {
+          "value": "heading-font",
+          "label": "t:sections.all.font_type.heading.label"
+        },
+        {
+          "value": "body-font",
+          "label": "t:sections.all.font_type.body.label"
+        },
+        {
+          "value": "button-font",
+          "label": "t:sections.all.font_type.button.label"
+        },
+        {
+          "value": "accent-font",
+          "label": "t:sections.all.font_type.accent.label"
+        }
+      ],
+      "default": "inherit"
+    },
+    {
+      "type": "range",
+      "id": "shop_text_size",
+      "label": "Shop Text Font Size (Desktop)",
+      "min": 10,
+      "max": 36,
+      "step": 1,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "shop_text_size_mobile",
+      "label": "Shop Text Font Size (Mobile)",
+      "min": 10,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "color",
+      "id": "shop_text_color",
+      "label": "Shop Text Color (Optional)",
+      "info": "Overrides the section text color for all shop labels."
+    },
+    {
+      "type": "select",
+      "id": "shop_text_weight",
+      "label": "Shop Text Font Weight",
+      "options": [
+        { "value": "inherit", "label": "Theme default" },
+        { "value": "300", "label": "Light (300)" },
+        { "value": "400", "label": "Regular (400)" },
+        { "value": "500", "label": "Medium (500)" },
+        { "value": "600", "label": "Semi-Bold (600)" },
+        { "value": "700", "label": "Bold (700)" },
+        { "value": "800", "label": "Extra Bold (800)" }
+      ],
+      "default": "inherit"
+    },
+    {
+      "type": "select",
+      "id": "shop_text_transform",
+      "label": "Shop Text Case",
+      "options": [
+        { "value": "uppercase", "label": "Uppercase" },
+        { "value": "capitalize", "label": "Capitalize" },
+        { "value": "none", "label": "Normal (As Typed)" },
+        { "value": "lowercase", "label": "Lowercase" }
+      ],
+      "default": "uppercase"
+    },
+    {
+      "type": "select",
+      "id": "shop_text_align",
+      "label": "Shop Text Alignment",
+      "options": [
+        { "value": "center", "label": "Center" },
+        { "value": "left", "label": "Left" },
+        { "value": "right", "label": "Right" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "range",
+      "id": "shop_text_letter_spacing",
+      "label": "Shop Text Letter Spacing",
+      "min": 0,
+      "max": 8,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "shop_text_line_height",
+      "label": "Shop Text Line Height",
+      "min": 100,
+      "max": 200,
+      "step": 5,
+      "unit": "%",
+      "default": 130
+    },
+    {
+      "type": "range",
+      "id": "shop_text_margin_top",
+      "label": "Shop Text Top Spacing",
+      "min": 0,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "default": 10
     },
     {
       "type": "header",
@@ -1028,8 +1182,14 @@
         {
           "type": "text",
           "id": "slide_title",
-          "label": "t:sections.featured-shops.blocks.slide.settings.slide_title.label",
+          "label": "Shop Text",
           "default": "Featured Shop"
+        },
+        {
+          "type": "color",
+          "id": "shop_text_color",
+          "label": "Custom Shop Text Color (Optional)",
+          "info": "Overrides section shop text color for this item only."
         },
         {
           "type": "url",
