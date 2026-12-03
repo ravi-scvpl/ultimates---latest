@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>ULTISCRUB</strong>",
+        "heading": "<strong>Ultiscrub</strong>",
         "heading_size": 62,
         "heading_color": "#ffffff",
-        "description": "<p><strong>High-performance scraper-dryer commercial matting</strong></p>",
+        "description": "<p>High-performance scraper-dryer commercial matting</p>",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -85,10 +85,10 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Application AREAS",
+        "title": "Application Area",
         "description": "",
         "header_alignment": "center",
-        "title_font_size": 36,
+        "title_font_size": 26,
         "columns_desktop": 3,
         "grid_gap": 24,
         "item_aspect_ratio": "4 / 3",
@@ -197,6 +197,8 @@
         "padding_bottom": 100,
         "overlay_opacity": 60,
         "heading": "ULTISCRUB PROPERTIES",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
       }
     },
@@ -211,6 +213,8 @@
         "video_url": "",
         "asset_video_name": "",
         "heading": "ULTISCRUB LAYER TECH",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "description": "<p>Our multi-layered looped-pile mats ensure maximum dirt removal with minimum weight.</p><p>Each layer traps dirt individually to ensure that your space stays clean throughout the day.</p>"
       }
     },
@@ -221,6 +225,8 @@
         "title": "Before & after",
         "description": "Add a product feature or answer a common questions about your products.",
         "font_size": 100,
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "label_before": "Before",
         "label_after": "After",
         "initial_position": 50,
