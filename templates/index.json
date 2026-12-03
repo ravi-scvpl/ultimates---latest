@@ -189,7 +189,7 @@
         "text": "Customize your Floor Mat in your Preferred Style and Color -  Tailor-made to your Exact Size",
         "button_label": "Shop Customized Mats",
         "button_link": "shopify://pages/made-to-measure-mats",
-        "font_size": 100,
+        "font_size": 90,
         "color_text": "primary-text-1",
         "layout": "right",
         "padding_top": 30,
