@@ -13,16 +13,7 @@
     }
   }
 
-{%- assign featured_shops_heading_selector = '#FeaturedShops-' | append: section.id | append: ' .featured-shops > h2' -%}
-{%- render 'section-heading-style',
-  selector: featured_shops_heading_selector,
-  desktop_size: section.settings.heading_size_desktop,
-  mobile_size: section.settings.heading_size_mobile,
-  scale: section.settings.font_size,
-  base_clamp: 'clamp(1.5rem, 2.6vw, 2.125rem)'
--%}
-
-<div id="FeaturedShops-{{ section.id }}" class="section-{{ section.id }}-padding">
+  #FeaturedShops-{{ section.id }} .featured-shops__item-wrap h3.featured-shops__item-title {
     font-size: var(--block-shop-text-size, {{ section.settings.shop_text_size | default: 12 }}px) !important;
     line-height: {{ section.settings.shop_text_line_height | default: 130 | divided_by: 100.0 }} !important;
     letter-spacing: {{ section.settings.shop_text_letter_spacing | default: 0 }}px !important;
@@ -48,6 +39,15 @@
     }
   }
 {%- endstyle -%}
+
+{%- assign featured_shops_heading_selector = '#FeaturedShops-' | append: section.id | append: ' .featured-shops > h2' -%}
+{%- render 'section-heading-style',
+  selector: featured_shops_heading_selector,
+  desktop_size: section.settings.heading_size_desktop,
+  mobile_size: section.settings.heading_size_mobile,
+  scale: section.settings.font_size,
+  base_clamp: 'clamp(1.5rem, 2.6vw, 2.125rem)'
+-%}
 
 {% liquid
   assign animation_delay = 0.00
