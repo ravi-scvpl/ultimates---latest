@@ -69,6 +69,7 @@
         "heading_xKT8RP": {
           "type": "heading",
           "settings": {
+            "badge": "",
             "title": "",
             "font_size": 100,
             "font_type": "heading-font"
@@ -77,7 +78,7 @@
         "text_rRUwgB": {
           "type": "text",
           "settings": {
-            "text": "<h1>made to measure mats</h1><p>At Ultimats, we specialize in custom-made matting solutions tailored to your specific requirements. </p><p>Before recommending the right product, we carefully consider factors unique to each customer—such as application area, environmental conditions, dust and humidity levels, daily foot traffic, aesthetics, cleaning frequency, and even wheelchair access.</p><p>Once the right solution is identified, we customize the mat to your exact size. </p><p>You can select and order your custom-made mat in just a few simple steps right here, or contact us directly to discuss your needs.</p>",
+            "text": "<h1>Made to Measure Mats</h1><p>At Ultimats, we specialize in custom-made matting solutions tailored to your specific requirements.&nbsp;</p><p>Before recommending the right product, we carefully consider factors unique to each customer—such as application area, environmental conditions, dust and humidity levels, daily foot traffic, aesthetics, cleaning frequency, and even wheelchair access.</p><p>Once the right solution is identified, we customize the mat to your exact size.&nbsp;</p><p>You can select and order your custom-made mat in just a few simple steps right here, or contact us directly to discuss your needs.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -101,6 +102,8 @@
       "settings": {
         "image": "shopify://shop_images/Ronit_Final_Behind_Table_M2M.png",
         "video": "shopify://files/videos/Made to Measure Tutorial.mp4",
+        "video_url": "",
+        "video_asset_name": "",
         "autoplay_video": false,
         "image_ratio": "adapt",
         "media_width": 780,
@@ -340,7 +343,9 @@
         "media_HhBAdx"
       ],
       "settings": {
-        "title": "Build your custom mat",
+        "title": "Build your Custom Mat",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "text": "Select a product and click to proceed",
         "font_size": 80,
         "color_text": "primary-text-1",
@@ -405,7 +410,7 @@
       "settings": {
         "show_information": false,
         "title": "FAQ",
-        "description": "<p><strong>Customized Entrance Mats</strong></p>",
+        "description": "<p>Customized Entrance Mats</p>",
         "email_label": "",
         "email": "",
         "phone_label": "",
@@ -422,7 +427,7 @@
       "type": "contact-form",
       "name": "t:sections.contact-form.presets.name",
       "settings": {
-        "heading": "need product support or a quote?",
+        "heading": "Need Product Support or a Quote?",
         "subtitle": "Our Customer Service Team Will Connect With You",
         "show_email": false,
         "show_phone": false,
