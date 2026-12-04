@@ -66,6 +66,11 @@
       "type": "hero-video",
       "name": "Hero video (static mp4)",
       "settings": {
+        "video": "shopify://files/videos/ultimats-hero-optimized.mp4",
+        "static_mp4_url": "",
+        "fallback_image": "shopify://shop_images/ultimats-hero-poster.webp",
+        "use_default_video": true,
+        "autoplay_video": true,
         "image_height": 70,
         "media_position": "center",
         "content_aligment": "center",
