@@ -283,88 +283,11 @@
                               </div>
 
                               <div class="cart__information-td cart__information--bottom">
-                                {%- if item.product.has_only_default_variant == false -%}
-                                  <ul
-                                    class="cart__product-details"
-                                    aria-label="{{ 'sections.cart.product_details' | t }}"
-                                  >
-                                    {%- if item.gift_card -%}
-                                      <li></li>
-                                    {%- else -%}
-                                      {%- for option in item.options_with_values -%}
-                                        {% unless option.value contains 'opc' %}
-                                        <li class="product-details__item product-details__item--variant-option">
-                                          {% liquid
-                                            assign option_name = option.name | downcase | strip
-                                            assign option_swatch = product_swatches | where: option_name
-                                            assign option_value = option.value | downcase | strip
-                                          %}
-                                          
-                                          {%- if option_value != 'no' -%}
-                                            {%- if option_value == 'yes' -%}
-                                              <span>{{ option.name }}</span>
-                                            {%- else -%}
-                                              <span>{{ option.name }}: {{ option.value }}</span>
-                                              {%- if option_swatch.size > 0 -%}
-                                                {%- render 'color-swatch', color: option.value -%}
-                                              {%- endif -%}
-                                            {%- endif -%}
-                                          {%- endif -%}
-                                        </li>
-                                          {% endunless %}
-                                      {%- endfor -%}
-                                    {%- endif -%}
-
-                                    {%- for p in item.properties -%}
-                                      {%- assign property_first_char = p.first | slice: 0 -%}
-                                      {% assign p_value = p.last | downcase | strip %}
-                                      {%- if p.last != blank and p_value != 'false' and property_first_char != '_' -%}
-                                        {% unless p.last contains 'opc' %}
-                                        <li
-                                          class="product-details__item product-details__item--property"
-                                          data-cart-item-property
-                                        >
-                                          {% assign hide_label = false %}
-                                          {% if p.first == 'Recipient email'
-                                            or p.first == 'Recipient name'
-                                            or p.first == 'Message'
-                                          %}
-                                            {% assign hide_label = true %}
-                                          {% endif %}
-                                          <span
-                                            class="product-details__item-label{% if hide_label %} hide{% endif %}"
-                                            data-cart-item-property-name
-                                          >
-                                            {{- p.first -}}
-                                            {%- if p_value != 'true' %}:{% endif %}
-                                          </span>
-
-                                          {% if p_value != 'true' %}
-                                            <span data-cart-item-property-value>
-                                              {%- if p.last contains '/uploads/' -%}
-                                                <a href="{{ p.last }}">{{ 'sections.cart.file' | t }}</a>
-                                              {%- else -%}
-                                                {{ p.last }}
-                                              {%- endif -%}
-                                            </span>
-                                          {% endif %}
-                                        </li>
-                                          {% endunless %}
-                                      {%- endif -%}
-                                    {%- endfor -%}
-                                    {%- for discount in item.discounts -%}
-                                      <li class="product-details__item product-details__item--property discounts__discount">
-                                        <i
-                                          class="icon-saletag {{ icon_style }} fa-tag"
-                                          style="--fa-secondary-opacity: 1;"
-                                        ></i>
-                                        <span>{{ discount.title }}</span>
-                                      </li>
-                                    {%- endfor -%}
-                                  </ul>
-                                {%- else -%}
-                                  <div class="cart__product-details"></div>
-                                {%- endif -%}
+                                {%- render 'cart-item-details',
+                                  item: item,
+                                  product_swatches: product_swatches,
+                                  icon_style: icon_style
+                                -%}
 
                                 <div class="cart__quantity text-right{% if giftId == item.id %} hidden{% endif %}">
                                   <div class="cart__qty">

@@ -27,6 +27,29 @@
 {% liquid
   assign mobile_height = section.settings.image_height
   assign image_aspect_ratio = 1.7777777778
+  if section.settings.video != blank and section.settings.video.aspect_ratio != blank
+    assign image_aspect_ratio = section.settings.video.aspect_ratio
+  elsif section.settings.fallback_image != blank
+    assign image_aspect_ratio = section.settings.fallback_image.aspect_ratio
+  endif
+
+  assign active_mp4_url = ''
+  if section.settings.static_mp4_url != blank
+    assign active_mp4_url = section.settings.static_mp4_url | strip
+  elsif section.settings.use_default_video
+    if request.path == '/pages/aluminium-dust-buster-mat'
+      assign active_mp4_url = 'https://cdn.shopify.com/videos/c/o/v/fc45e468d5054c839b4716b4dbc9695f.mp4'
+    else
+      assign active_mp4_url = 'https://cdn.shopify.com/videos/c/o/v/28bfbcdb977c4b51aebb1934c61b29b5.mp4'
+    endif
+  endif
+
+  assign poster_url = ''
+  if section.settings.fallback_image != blank
+    assign poster_url = section.settings.fallback_image | image_url: width: 2000
+  elsif section.settings.video != blank and section.settings.video.preview_image != blank
+    assign poster_url = section.settings.video.preview_image | image_url: width: 2000
+  endif
 %}
 
 <div
@@ -39,6 +62,9 @@
     class="hero-video"
     data-section-id="{{ section.id }}"
     style="--image-aspect-ratio: {{ image_aspect_ratio }}; --mobile-min-height: {{ mobile_height }}vh;"
+    {% if section.settings.autoplay_video %}
+      data-autoplay-video="true"
+    {% endif %}
   >
     <div class="hero-video__inner">
       <video-content>
@@ -51,61 +77,131 @@
                   style="--scrim-lightness: {{ section.settings.scrim_lightness }}, {{ section.settings.scrim_lightness }}, {{ section.settings.scrim_lightness }}"
                 {% endif %}
               >
-                {% comment %} <div class="media media--transparent media-position--{{ section.settings.media_position }}">
-                  <div class="hero__media no-js-hidden">
-                    <video
-                      class="hero__media-custom-video media__video"
-                      autoplay
-                      muted
-                      loop
-                      playsinline
-                      preload="metadata"
-                    >
-                      <source
-                        src="https://cdn.shopify.com/videos/c/o/v/28bfbcdb977c4b51aebb1934c61b29b5.mp4"
-                        type="video/mp4"
-                      >
-                    </video>
-                  </div>
-
-                  <noscript>
-                    <video controls preload="metadata">
-                      <source
-                        src="https://cdn.shopify.com/videos/c/o/v/fc45e468d5054c839b4716b4dbc9695f.mp4"
-                        type="video/mp4"
-                      >
-                    </video>
-                  </noscript>
-                </div> {% endcomment %}
-
                 <div class="media media--transparent media-position--{{ section.settings.media_position }}">
                   <div class="hero__media no-js-hidden">
-                    <video
-                      class="hero__media-custom-video media__video"
-                      autoplay
-                      muted
-                      loop
-                      playsinline
-                      preload="metadata"
-                    >
-                      <source
-                        src="{% if request.path == '/pages/aluminium-dust-buster-mat' %}https://cdn.shopify.com/videos/c/o/v/fc45e468d5054c839b4716b4dbc9695f.mp4{% else %}https://cdn.shopify.com/videos/c/o/v/28bfbcdb977c4b51aebb1934c61b29b5.mp4{% endif %}"
-                        type="video/mp4"
+                    {%- if section.settings.fallback_image != blank -%}
+                      {{
+                        section.settings.fallback_image
+                        | image_url: width: 2000
+                        | image_tag:
+                          class: 'hero__fallback-image',
+                          widths: '375, 550, 750, 1100, 1500, 2000',
+                          sizes: '100vw',
+                          loading: 'eager',
+                          alt: section.settings.fallback_image.alt | default: 'Hero image'
+                      }}
+                    {%- endif -%}
+
+                    {%- if section.settings.video != blank -%}
+                      {%- if section.settings.video.sources.size > 0 -%}
+                        <video
+                          class="hero__media-custom-video media__video"
+                          {% if section.settings.autoplay_video %}
+                            autoplay
+                            muted
+                            loop
+                            playsinline
+                          {% else %}
+                            controls
+                          {% endif %}
+                          preload="metadata"
+                          {% if poster_url != blank %}
+                            poster="{{ poster_url }}"
+                          {% endif %}
+                        >
+                          {%- for source in section.settings.video.sources -%}
+                            <source
+                              src="{{ source.url }}"
+                              type="{{ source.mime_type }}"
+                              {% if forloop.last and section.settings.fallback_image != blank %}
+                                onerror="var v=this.closest('video');if(v)v.style.display='none';"
+                              {% endif %}
+                            >
+                          {%- endfor -%}
+                        </video>
+                      {%- else -%}
+                        {%- if section.settings.autoplay_video -%}
+                          {{
+                            section.settings.video
+                            | video_tag:
+                              image_size: '2000x',
+                              autoplay: true,
+                              loop: true,
+                              muted: true,
+                              playsinline: true,
+                              controls: false,
+                              class: 'hero__media-custom-video media__video'
+                          }}
+                        {%- else -%}
+                          {{
+                            section.settings.video
+                            | video_tag:
+                              image_size: '2000x',
+                              autoplay: false,
+                              loop: false,
+                              muted: false,
+                              playsinline: false,
+                              controls: true,
+                              class: 'hero__media-custom-video media__video'
+                          }}
+                        {%- endif -%}
+                      {%- endif -%}
+                    {%- elsif active_mp4_url != blank -%}
+                      <video
+                        class="hero__media-custom-video media__video"
+                        {% if section.settings.autoplay_video %}
+                          autoplay
+                          muted
+                          loop
+                          playsinline
+                        {% else %}
+                          controls
+                        {% endif %}
+                        preload="metadata"
+                        {% if poster_url != blank %}
+                          poster="{{ poster_url }}"
+                        {% endif %}
                       >
-                    </video>
+                        <source
+                          src="{{ active_mp4_url | escape }}"
+                          type="video/mp4"
+                          {% if section.settings.fallback_image != blank %}
+                            onerror="var v=this.closest('video');if(v)v.style.display='none';"
+                          {% endif %}
+                        >
+                      </video>
+                    {%- elsif section.settings.fallback_image == blank -%}
+                      {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg hero__fallback-image' }}
+                    {%- endif -%}
                   </div>
 
                   <noscript>
-                    <video controls preload="metadata">
-                      <source
-                        src="{% if request.path == '/pages/aluminium-dust-buster-mat' %}https://cdn.shopify.com/videos/c/o/v/fc45e468d5054c839b4716b4dbc9695f.mp4{% else %}https://cdn.shopify.com/videos/c/o/v/28bfbcdb977c4b51aebb1934c61b29b5.mp4{% endif %}"
-                        type="video/mp4"
-                      >
-                    </video>
+                    {%- if section.settings.fallback_image != blank -%}
+                      {{
+                        section.settings.fallback_image
+                        | image_url: width: 2000
+                        | image_tag:
+                          class: 'hero__fallback-image',
+                          alt: section.settings.fallback_image.alt | default: 'Hero image'
+                      }}
+                    {%- elsif section.settings.video != blank -%}
+                      {{
+                        section.settings.video
+                        | video_tag:
+                          image_size: '2000x',
+                          controls: true,
+                          class: 'hero__media-custom-video'
+                      }}
+                    {%- elsif active_mp4_url != blank -%}
+                      <video controls preload="metadata" class="hero__media-custom-video">
+                        <source
+                          src="{{ active_mp4_url | escape }}"
+                          type="video/mp4"
+                        >
+                      </video>
+                    {%- endif -%}
                   </noscript>
                 </div>
-
-                
               </div>
             </div>
           </div>
@@ -161,6 +257,12 @@
   "tag": "section",
   "class": "spaced-section--full-width",
   "settings": [
+    { "type": "header", "content": "Video & Fallback Image" },
+    { "type": "video", "id": "video", "label": "Choose video", "info": "Pick a video from Shopify Files. Overrides the static MP4 URL below." },
+    { "type": "text", "id": "static_mp4_url", "label": "Static MP4 URL (optional)", "info": "Paste a direct .mp4 URL when not selecting a Shopify video above." },
+    { "type": "image_picker", "id": "fallback_image", "label": "Fallback / poster image", "info": "Shown while the video loads, if video playback fails, or when no video is selected." },
+    { "type": "checkbox", "id": "use_default_video", "default": true, "label": "Use built-in default MP4 if no video is chosen", "info": "Turn off to show only the fallback image when both video fields above are empty." },
+    { "type": "checkbox", "id": "autoplay_video", "default": true, "label": "Autoplay video" },
     { "type": "range", "id": "image_height", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 70, "label": "Mobile height" },
     { "type": "select", "id": "media_position", "options": [
       { "value": "left", "label": "Left" },
