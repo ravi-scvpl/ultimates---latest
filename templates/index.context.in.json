@@ -45,17 +45,17 @@
           "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
           "disabled": false,
           "settings": {
-            "paragraph-a644a225b20fb637846579f257ca956d": null,
+            "paragraph-ce94bda2aa739d9551c80f5fd7e59bc3": null,
             "form_id": "890332",
-            "header-bf39d222a26e9d354eedbf602644820a": null,
+            "header-2a7752d2223868d4c5343dee2e8119e5": null,
             "text_color": "#202020",
             "button_background_color": "#202020",
             "button_label_color": "#ffffff",
             "links_color": "#1878b9",
             "errors_color": "#e02229",
-            "header-7e1382b9b24784507bfde9d1ea715d56": null,
+            "header-c4348e905e1c50132726e62f3ded75a7": null,
             "text_alignment": "center",
-            "header-50427bb7ab37fc87cc30f0747aa53571": null,
+            "header-51c6b9c4adc603846735e42f60329c43": null,
             "form_alignment": "center",
             "padding_top": 0,
             "padding_bottom": 24,
@@ -73,7 +73,13 @@
       "blocks": {
         "card3": {
           "settings": {
-            "card_image": "shopify://shop_images/UltiGrate_Woman_in_Heels.png"
+            "card_image": "shopify://shop_images/UltiGrate_Woman_in_Heels.png",
+            "card_title": "Aluminium Matting"
+          }
+        },
+        "card1": {
+          "settings": {
+            "card_title": "Mats for Home"
           }
         }
       }
@@ -93,6 +99,12 @@
         }
       }
     },
+    "promise_slider_new": {
+      "settings": {
+        "description": "<p>Distinct Solutions. Proven Performance. From high-traffic entrances to demanding environments, Ultimats offers purpose-built matting solutions engineered for specific needs. </p>"
+      },
+      "blocks": {}
+    },
     "video_column_kginnU": {
       "settings": {},
       "blocks": {},
@@ -101,12 +113,6 @@
         "column_3FncdK",
         "column_cCk3p3"
       ]
-    },
-    "promise_slider_new": {
-      "settings": {
-        "description": "<p>Distinct Solutions. Proven Performance. From high-traffic entrances to demanding environments, Ultimats offers purpose-built matting solutions engineered for specific needs. </p>"
-      },
-      "blocks": {}
     }
   },
   "order": [
