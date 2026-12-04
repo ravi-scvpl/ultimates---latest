@@ -86,7 +86,7 @@
         "card1": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/003.png",
+            "card_image": "shopify://shop_images/RESIDENTIAL_converted.webp",
             "card_title": "Mats for Homes",
             "link": "shopify://collections/shop-floormats",
             "background": "#565658",
