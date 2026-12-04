@@ -87,7 +87,7 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/003.png",
-            "card_title": "Residential Mats",
+            "card_title": "Mats for Homes",
             "link": "shopify://collections/shop-floormats",
             "background": "#565658",
             "text_color": "#ffffff"
