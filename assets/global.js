@@ -4,39 +4,49 @@ document.addEventListener('DOMContentLoaded', function() {
   || navigator.msMaxTouchPoints > 0;
 
   const parallax = document.querySelectorAll('.img-parallax');
-  let speed = 2;
+  const parallaxItems = Array.from(parallax).map((img) => ({
+    img,
+    parent: img.closest('.parent-parallax'),
+    speed: Number(img.dataset.speed) || 2,
+  })).filter((item) => item.parent);
 
-  parallax.forEach((imgElm) => {
-    const img = imgElm;
-    const imgParent = imgElm.closest('.parent-parallax');
-    speed = img.dataset.speed ? img.dataset.speed : speed;
-
-    function parallaxImg () {
-      const imgY = imgParent.offsetTop;
+  if (parallaxItems.length > 0) {
+    let parallaxTicking = false;
+    const updateParallax = () => {
+      parallaxTicking = false;
       const winY = window.pageYOffset || document.documentElement.scrollTop;
       const winH = window.innerHeight;
-      const parentH = imgParent.offsetHeight;
-
       const winBottom = winY + winH;
-      let imgPercent;
+      // Batch layout reads before style writes to avoid forced reflows
+      const updates = parallaxItems.map((item) => {
+        const imgY = item.parent.offsetTop;
+        const parentH = item.parent.offsetHeight;
+        let imgPercent;
+        if (winBottom > imgY && winY < imgY + parentH) {
+          const imgBottom = (winBottom - imgY) * item.speed;
+          const imgTop = winH + parentH;
+          imgPercent = ((imgBottom / imgTop) * 100) + (100 - (item.speed * 100));
+        }
+        return { img: item.img, imgPercent };
+      });
+      updates.forEach(({ img, imgPercent }) => {
+        if (imgPercent !== undefined) {
+          img.style.top = `${imgPercent}%`;
+          img.style.transform = `translateY(-${imgPercent}%)`;
+        }
+      });
+    };
 
-      if (winBottom > imgY && winY < imgY + parentH) {
-        // Number of pixels shown after block appear
-        const imgBottom = ((winBottom - imgY) * speed);
-        // Max number of pixels until block disappear
-        const imgTop = winH + parentH;
-        // Porcentage between start showing until disappearing
-        imgPercent = ((imgBottom / imgTop) * 100) + (100 - (speed * 100));
+    const scheduleParallax = () => {
+      if (!parallaxTicking) {
+        parallaxTicking = true;
+        window.requestAnimationFrame(updateParallax);
       }
+    };
 
-      img.style.top = `${imgPercent}%`;
-      img.style.transform = `translateY(-${imgPercent}%)`;
-    }
-
-    parallaxImg();
-
-    document.addEventListener('scroll', parallaxImg);
-  });
+    scheduleParallax();
+    document.addEventListener('scroll', scheduleParallax, { passive: true });
+  }
 
   if (!isDesktop) {
     document.body.className += ' hasHover';
@@ -92,39 +102,13 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
 
-let intervalFontLoader = null;
-let intervalLastFontLoader = null;
-
-function fontLoadListener() {
-  let hasLoaded = false;
-
-  try {
-    hasLoaded = document.fonts.check('16px signo');
-  } catch (error) {
-    console.info(`document.fonts API error: ${error}`);
-    fontLoadedSuccess();
-    return;
-  }
-
-  if(hasLoaded) {
-    fontLoadedSuccess();
-  }
-}
-
 function fontLoadedSuccess() {
-  if(intervalFontLoader) {
-    clearInterval(intervalFontLoader);
+  if (document.body) {
+    document.body.classList.remove('skeleton-font--loading');
   }
-
-  if(intervalLastFontLoader) {
-    clearInterval(intervalLastFontLoader);
-  }
-
-  document.getElementsByTagName("body")[0].classList.remove('skeleton-font--loading');
 }
 
-intervalFontLoader = setInterval(fontLoadListener, 500);
-intervalLastFontLoader = setInterval(fontLoadedSuccess, 2000);
+fontLoadedSuccess();
 
 function getFocusableElements(container) {
   return Array.from(

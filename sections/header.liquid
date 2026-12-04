@@ -176,7 +176,7 @@
                           width: section.settings.logo_width,
                           alt: logo_alt,
                           sizes: sizes,
-                          preload: true
+                          loading: 'lazy'
                       }}
                     {%- else -%}
                       <span class="h2">{{ shop.name }}</span>
@@ -862,7 +862,8 @@
               width: section.settings.logo_width,
               alt: logo_alt,
               sizes: sizes,
-              preload: true
+              preload: true,
+              fetchpriority: 'high'
           }}
         {%- else -%}
           <span class="h2">{{ shop.name }}</span>

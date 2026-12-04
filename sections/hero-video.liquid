@@ -62,6 +62,9 @@
     class="hero-video"
     data-section-id="{{ section.id }}"
     style="--image-aspect-ratio: {{ image_aspect_ratio }}; --mobile-min-height: {{ mobile_height }}vh;"
+    {% if section.index != blank and section.index <= 2 %}
+      data-animate="true"
+    {% endif %}
     {% if section.settings.autoplay_video %}
       data-autoplay-video="true"
     {% endif %}
@@ -80,16 +83,30 @@
                 <div class="media media--transparent media-position--{{ section.settings.media_position }}">
                   <div class="hero__media no-js-hidden">
                     {%- if section.settings.fallback_image != blank -%}
-                      {{
-                        section.settings.fallback_image
-                        | image_url: width: 2000
-                        | image_tag:
-                          class: 'hero__fallback-image',
-                          widths: '375, 550, 750, 1100, 1500, 2000',
-                          sizes: '100vw',
-                          loading: 'eager',
-                          alt: section.settings.fallback_image.alt | default: 'Hero image'
-                      }}
+                      {%- if section.index != blank and section.index <= 2 -%}
+                        {{
+                          section.settings.fallback_image
+                          | image_url: width: 2000
+                          | image_tag:
+                            class: 'hero__fallback-image',
+                            widths: '375, 550, 750, 1100, 1500, 2000',
+                            sizes: '100vw',
+                            loading: 'eager',
+                            fetchpriority: 'high',
+                            alt: section.settings.fallback_image.alt | default: 'Hero image'
+                        }}
+                      {%- else -%}
+                        {{
+                          section.settings.fallback_image
+                          | image_url: width: 2000
+                          | image_tag:
+                            class: 'hero__fallback-image',
+                            widths: '375, 550, 750, 1100, 1500, 2000',
+                            sizes: '100vw',
+                            loading: 'lazy',
+                            alt: section.settings.fallback_image.alt | default: 'Hero image'
+                        }}
+                      {%- endif -%}
                     {%- endif -%}
 
                     {%- if section.settings.video != blank -%}
