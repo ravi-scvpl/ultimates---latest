@@ -215,6 +215,125 @@
         "description": "<p><strong>SCRAPE. RETAIN. GRIP</strong></p><p>Three engineered layers work in sequence to remove dirt, hold it deep within the mat, and keep the mat firmly in place - stopping dirt at the entrance.</p>"
       }
     },
+    "featured-shops": {
+      "type": "featured-shops",
+      "blocks": {
+        "shop1": {
+          "type": "shop",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/UltiScrape_Red_at_Door_at_angle_1000_40ce38b8-7eed-466f-a498-10d4507bd510.png",
+            "icon_size": 100,
+            "slide_title": "Home Entrance",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
+            "link": "shopify://products/ultiscrape-1"
+          }
+        },
+        "shop2": {
+          "type": "shop",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/UltiClean_Brown_Walk_Over_final.png",
+            "icon_size": 100,
+            "slide_title": "Indoor/Outdoor",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
+            "link": "shopify://products/ultimate-dirt-trap-mat-brown"
+          }
+        },
+        "shop3": {
+          "type": "shop",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/UltiWipe_Front_Feet_Grey_Image.png",
+            "icon_size": 100,
+            "slide_title": "Light Commercial Use",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
+            "link": "shopify://products/ultiwipe-cleanscrape-all-weather-mat-grey-black"
+          }
+        },
+        "shop4": {
+          "type": "shop",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/UltiScrub_Grey_Foot_Enlarge_view.png",
+            "icon_size": 130,
+            "slide_title": "Heavy Commercial Use",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
+            "link": "shopify://products/ultiscrub-heavy-traffic-dualtread-barrier-mat-charcoal"
+          }
+        },
+        "shop_6kxFKH": {
+          "type": "shop",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/UltiDure_Mall_Legs.png",
+            "icon_size": 100,
+            "slide_title": "All Terrain Mat",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
+            "link": "shopify://products/ultidure-anti-slip-commercial-floor-mat-charcoal"
+          }
+        },
+        "shop_4fHa8C": {
+          "type": "shop",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/aluminiummats.png",
+            "icon_size": 100,
+            "slide_title": "Extreme High Traffic",
+            "shop_text_size": 15,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
+            "link": "shopify://pages/aluminium-dust-buster-mat"
+          }
+        }
+      },
+      "block_order": [
+        "shop1",
+        "shop2",
+        "shop3",
+        "shop4",
+        "shop_6kxFKH",
+        "shop_4fHa8C"
+      ],
+      "settings": {
+        "title": "Shop By Application",
+        "heading_size_desktop": 26,
+        "heading_size_mobile": 0,
+        "font_size": 80,
+        "color_text": "primary-text-1",
+        "circle_size": 124,
+        "background": "alt-background",
+        "font_type": "body-font",
+        "shop_text_font_type": "inherit",
+        "shop_text_size": 12,
+        "shop_text_size_mobile": 12,
+        "shop_text_color": "",
+        "shop_text_weight": "400",
+        "shop_text_transform": "none",
+        "shop_text_align": "center",
+        "shop_text_letter_spacing": 0,
+        "shop_text_line_height": 130,
+        "shop_text_margin_top": 10,
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
     "promise_slider_new": {
       "type": "promise-slider",
       "blocks": {
@@ -494,125 +613,6 @@
         "frosted_glass": false,
         "padding_top": 30,
         "padding_bottom": 40
-      }
-    },
-    "featured-shops": {
-      "type": "featured-shops",
-      "blocks": {
-        "shop1": {
-          "type": "shop",
-          "settings": {
-            "icon": "none",
-            "image": "shopify://shop_images/UltiScrape_Red_at_Door_at_angle_1000_40ce38b8-7eed-466f-a498-10d4507bd510.png",
-            "icon_size": 100,
-            "slide_title": "Home Entrance",
-            "shop_text_size": 15,
-            "shop_text_color": "",
-            "shop_text_weight": "section",
-            "shop_text_transform": "section",
-            "link": "shopify://products/ultiscrape-1"
-          }
-        },
-        "shop2": {
-          "type": "shop",
-          "settings": {
-            "icon": "none",
-            "image": "shopify://shop_images/UltiClean_Brown_Walk_Over_final.png",
-            "icon_size": 100,
-            "slide_title": "Indoor/Outdoor",
-            "shop_text_size": 15,
-            "shop_text_color": "",
-            "shop_text_weight": "section",
-            "shop_text_transform": "section",
-            "link": "shopify://products/ultimate-dirt-trap-mat-brown"
-          }
-        },
-        "shop3": {
-          "type": "shop",
-          "settings": {
-            "icon": "none",
-            "image": "shopify://shop_images/UltiWipe_Front_Feet_Grey_Image.png",
-            "icon_size": 100,
-            "slide_title": "Light Commercial Use",
-            "shop_text_size": 15,
-            "shop_text_color": "",
-            "shop_text_weight": "section",
-            "shop_text_transform": "section",
-            "link": "shopify://products/ultiwipe-cleanscrape-all-weather-mat-grey-black"
-          }
-        },
-        "shop4": {
-          "type": "shop",
-          "settings": {
-            "icon": "none",
-            "image": "shopify://shop_images/UltiScrub_Grey_Foot_Enlarge_view.png",
-            "icon_size": 130,
-            "slide_title": "Heavy Commercial Use",
-            "shop_text_size": 15,
-            "shop_text_color": "",
-            "shop_text_weight": "section",
-            "shop_text_transform": "section",
-            "link": "shopify://products/ultiscrub-heavy-traffic-dualtread-barrier-mat-charcoal"
-          }
-        },
-        "shop_6kxFKH": {
-          "type": "shop",
-          "settings": {
-            "icon": "none",
-            "image": "shopify://shop_images/UltiDure_Mall_Legs.png",
-            "icon_size": 100,
-            "slide_title": "All Terrain Mat",
-            "shop_text_size": 15,
-            "shop_text_color": "",
-            "shop_text_weight": "section",
-            "shop_text_transform": "section",
-            "link": "shopify://products/ultidure-anti-slip-commercial-floor-mat-charcoal"
-          }
-        },
-        "shop_4fHa8C": {
-          "type": "shop",
-          "settings": {
-            "icon": "none",
-            "image": "shopify://shop_images/aluminiummats.png",
-            "icon_size": 100,
-            "slide_title": "Extreme High Traffic",
-            "shop_text_size": 15,
-            "shop_text_color": "",
-            "shop_text_weight": "section",
-            "shop_text_transform": "section",
-            "link": "shopify://pages/aluminium-dust-buster-mat"
-          }
-        }
-      },
-      "block_order": [
-        "shop1",
-        "shop2",
-        "shop3",
-        "shop4",
-        "shop_6kxFKH",
-        "shop_4fHa8C"
-      ],
-      "settings": {
-        "title": "Shop By Application",
-        "heading_size_desktop": 26,
-        "heading_size_mobile": 0,
-        "font_size": 80,
-        "color_text": "primary-text-1",
-        "circle_size": 124,
-        "background": "alt-background",
-        "font_type": "body-font",
-        "shop_text_font_type": "inherit",
-        "shop_text_size": 12,
-        "shop_text_size_mobile": 12,
-        "shop_text_color": "",
-        "shop_text_weight": "400",
-        "shop_text_transform": "none",
-        "shop_text_align": "center",
-        "shop_text_letter_spacing": 0,
-        "shop_text_line_height": 130,
-        "shop_text_margin_top": 10,
-        "padding_top": 44,
-        "padding_bottom": 44
       }
     },
     "custom_liquid_m2m": {
@@ -1329,10 +1329,10 @@
     "multicolor-cards",
     "collage",
     "three_layer_new",
+    "featured-shops",
     "promise_slider_new",
     "media_grid_pKd9B9",
     "shop_the_look_8ez66U",
-    "featured-shops",
     "custom_liquid_m2m",
     "media_with_text_DFHWX8",
     "testimonial_new_tR48BX",
