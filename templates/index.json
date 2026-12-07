@@ -319,54 +319,14 @@
     "promise_slider_new": {
       "type": "promise-slider",
       "blocks": {
-        "card_1": {
-          "type": "card",
-          "settings": {
-            "video": "shopify://files/videos/1st.mp4",
-            "video_url": "",
-            "asset_video_name": "1st.mp4",
-            "title": "UltiClean",
-            "text": "<p>Dirt and Moisture lock</p>"
-          }
-        },
-        "card_2": {
-          "type": "card",
-          "settings": {
-            "video": "shopify://files/videos/Outdoor dirt video (cut shorter).mp4",
-            "video_url": "",
-            "asset_video_name": "2nd.mp4",
-            "title": "Outdoor Dirt Scraping",
-            "text": "<p>UltiScrape</p>"
-          }
-        },
         "card_3": {
           "type": "card",
           "settings": {
             "video": "shopify://files/videos/3rd.mp4",
             "video_url": "",
             "asset_video_name": "3rd.mp4",
-            "title": "Anti Slip All Terrain",
-            "text": "<p>UltiDure</p>"
-          }
-        },
-        "card_4": {
-          "type": "card",
-          "settings": {
-            "video": "shopify://files/videos/4th.mp4",
-            "video_url": "",
-            "asset_video_name": "4th.mp4",
-            "title": "Barrier Matting",
-            "text": "<p>Ultimat HD with borders</p>"
-          }
-        },
-        "card_5": {
-          "type": "card",
-          "settings": {
-            "video": "shopify://files/videos/5th.mp4",
-            "video_url": "",
-            "asset_video_name": "5th.mp4",
-            "title": "All Weather Scrape + Wetness Lock",
-            "text": "<p>UltiWipe</p>"
+            "title": "ULtidure",
+            "text": "<p>Anti Slip, All Terrain Commercial Mats</p>"
           }
         },
         "card_6": {
@@ -375,18 +335,58 @@
             "video": "shopify://files/videos/6th.mp4",
             "video_url": "",
             "asset_video_name": "6th.mp4",
-            "title": "Dual-Tread Barrier",
-            "text": "<p>UltiScrub</p>"
+            "title": "UltiScrub",
+            "text": "<p>Dual Tread Barrier Matting</p>"
+          }
+        },
+        "card_5": {
+          "type": "card",
+          "settings": {
+            "video": "shopify://files/videos/5th.mp4",
+            "video_url": "",
+            "asset_video_name": "5th.mp4",
+            "title": "UltiWipe",
+            "text": "<p>Clean scrape + Wetness Lock Floormats</p>"
+          }
+        },
+        "card_2": {
+          "type": "card",
+          "settings": {
+            "video": "shopify://files/videos/Outdoor dirt video (cut shorter).mp4",
+            "video_url": "",
+            "asset_video_name": "2nd.mp4",
+            "title": "ULTISCRAPE",
+            "text": "<p>Dirt-Scraper Outdoor Mat</p>"
+          }
+        },
+        "card_4": {
+          "type": "card",
+          "settings": {
+            "video": "shopify://files/videos/4th.mp4",
+            "video_url": "",
+            "asset_video_name": "4th.mp4",
+            "title": "Ultimat Heavy Duty",
+            "text": "<p>Vinyl Looped Entrance Matting with Borders</p>"
+          }
+        },
+        "card_1": {
+          "type": "card",
+          "settings": {
+            "video": "shopify://files/videos/1st.mp4",
+            "video_url": "",
+            "asset_video_name": "1st.mp4",
+            "title": "UltiClean",
+            "text": "<p>Dust and Moisture Trapping Doormats</p>"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
         "card_3",
-        "card_4",
+        "card_6",
         "card_5",
-        "card_6"
+        "card_2",
+        "card_4",
+        "card_1"
       ],
       "settings": {
         "background_video_url": "",
