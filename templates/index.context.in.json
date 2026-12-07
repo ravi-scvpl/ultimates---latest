@@ -122,7 +122,7 @@
     },
     "media_with_text_DFHWX8": {
       "settings": {
-        "image_ratio": "16-9"
+        "image_ratio": "square"
       },
       "blocks": {}
     }
