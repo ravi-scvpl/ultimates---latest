@@ -17,6 +17,12 @@
       "type": "hero-video",
       "disabled": false,
       "settings": {
+        "header-77ea82008a2507cd0a2fb37efb4b89a7": null,
+        "video": null,
+        "static_mp4_url": "",
+        "fallback_image": null,
+        "use_default_video": true,
+        "autoplay_video": true,
         "image_height": 20,
         "media_position": "center",
         "content_aligment": "center",
@@ -45,17 +51,17 @@
           "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
           "disabled": false,
           "settings": {
-            "paragraph-ce94bda2aa739d9551c80f5fd7e59bc3": null,
+            "paragraph-e2d53f7a09137e4052f7346034f857af": null,
             "form_id": "890332",
-            "header-2a7752d2223868d4c5343dee2e8119e5": null,
+            "header-c4c9ed9a6148f6a546345d5d33e16aa6": null,
             "text_color": "#202020",
             "button_background_color": "#202020",
             "button_label_color": "#ffffff",
             "links_color": "#1878b9",
             "errors_color": "#e02229",
-            "header-c4348e905e1c50132726e62f3ded75a7": null,
+            "header-363c1c63f30401355f32878e15e22922": null,
             "text_alignment": "center",
-            "header-51c6b9c4adc603846735e42f60329c43": null,
+            "header-7d3598820394d677e5cc2ee7aa4973fc": null,
             "form_alignment": "center",
             "padding_top": 0,
             "padding_bottom": 24,
@@ -71,15 +77,15 @@
     "multicolor-cards": {
       "settings": {},
       "blocks": {
+        "card1": {
+          "settings": {
+            "card_title": "Mats for Home"
+          }
+        },
         "card3": {
           "settings": {
             "card_image": "shopify://shop_images/UltiGrate_Woman_in_Heels.png",
             "card_title": "Aluminium Matting"
-          }
-        },
-        "card1": {
-          "settings": {
-            "card_title": "Mats for Home"
           }
         }
       }
@@ -121,8 +127,8 @@
     "collage",
     "three_layer_new",
     "featured-shops",
-    "media_grid_pKd9B9",
     "promise_slider_new",
+    "media_grid_pKd9B9",
     "shop_the_look_8ez66U",
     "custom_liquid_m2m",
     "media_with_text_DFHWX8",
