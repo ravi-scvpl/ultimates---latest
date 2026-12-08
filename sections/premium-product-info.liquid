@@ -7,9 +7,17 @@
   if m2m_handles contains product.handle or template.suffix contains 'm2m'
     assign is_m2m = true
   endif
+  unless is_m2m
+    for opt in product.options_with_values
+      assign opt_lower = opt.name | downcase
+      if opt_lower contains 'side a' or opt_lower contains 'side b' or opt_lower contains 'chargable' or opt_lower contains 'chargeable'
+        assign is_m2m = true
+        break
+      endif
+    endfor
+  endunless
 -%}
 {% if is_m2m %}
-  <script src="{{ 'm2m-config.js' | asset_url }}"></script>
   <script src="{{ 'ultiscrub.js' | asset_url }}" defer="defer"></script>
 {% endif %}
 {%- liquid
@@ -491,72 +499,84 @@
           <div class="space-y-6">
           {% if is_m2m %}
             {%- liquid
-              assign m2m_widths = ''
-              assign m2m_lengths = ''
-              
+              assign width_opt_idx = 0
+              assign length_opt_idx = 1
               for option in product.options_with_values
                 assign opt_name = option.name | downcase
-                if opt_name contains 'width' or opt_name contains 'size' or opt_name contains 'side a'
-                  for val in option.values
-                    assign num = val | replace: '"', '' | strip | plus: 0
-                    if num > 0
-                      assign m2m_widths = m2m_widths | append: num | append: ','
-                    endif
-                  endfor
-                elsif opt_name contains 'length' or opt_name contains 'side b'
-                  for val in option.values
-                    assign num = val | replace: '"', '' | strip | plus: 0
-                    if num > 0
-                      assign m2m_lengths = m2m_lengths | append: num | append: ','
-                    endif
-                  endfor
+                if opt_name contains 'side a' or opt_name contains 'width'
+                  assign width_opt_idx = forloop.index0
+                elsif opt_name contains 'side b' or opt_name contains 'length'
+                  assign length_opt_idx = forloop.index0
                 endif
               endfor
-              
-              if m2m_widths == blank and product.options_with_values.size > 0
-                for val in product.options_with_values[0].values
+
+              assign min_width = 9999
+              assign max_width = 0
+              assign min_length = 9999
+              assign max_length = 0
+              assign m2m_widths = ''
+              assign m2m_lengths = ''
+
+              for variant in product.variants
+                if variant.price <= 0
+                  continue
+                endif
+                assign w_num = variant.options[width_opt_idx] | replace: '"', '' | replace: "'", '' | strip | plus: 0
+                assign l_num = variant.options[length_opt_idx] | replace: '"', '' | replace: "'", '' | strip | plus: 0
+                if w_num > 0 and l_num > 0
+                  assign w_token = ',' | append: w_num | append: ','
+                  unless m2m_widths contains w_token
+                    assign m2m_widths = m2m_widths | append: w_num | append: ','
+                  endunless
+                  assign l_token = ',' | append: l_num | append: ','
+                  unless m2m_lengths contains l_token
+                    assign m2m_lengths = m2m_lengths | append: l_num | append: ','
+                  endunless
+                  if w_num < min_width
+                    assign min_width = w_num
+                  endif
+                  if w_num > max_width
+                    assign max_width = w_num
+                  endif
+                  if l_num < min_length
+                    assign min_length = l_num
+                  endif
+                  if l_num > max_length
+                    assign max_length = l_num
+                  endif
+                endif
+              endfor
+
+              if min_width == 9999 or max_width == 0
+                for val in product.options_with_values[width_opt_idx].values
                   assign num = val | replace: '"', '' | strip | plus: 0
                   if num > 0
                     assign m2m_widths = m2m_widths | append: num | append: ','
+                    if num < min_width
+                      assign min_width = num
+                    endif
+                    if num > max_width
+                      assign max_width = num
+                    endif
                   endif
                 endfor
               endif
-              if m2m_lengths == blank and product.options_with_values.size > 1
-                for val in product.options_with_values[1].values
+
+              if min_length == 9999 or max_length == 0
+                for val in product.options_with_values[length_opt_idx].values
                   assign num = val | replace: '"', '' | strip | plus: 0
                   if num > 0
                     assign m2m_lengths = m2m_lengths | append: num | append: ','
+                    if num < min_length
+                      assign min_length = num
+                    endif
+                    if num > max_length
+                      assign max_length = num
+                    endif
                   endif
                 endfor
               endif
-              
-              assign m2m_widths_arr = m2m_widths | split: ','
-              assign m2m_lengths_arr = m2m_lengths | split: ','
-              
-              assign min_width = 9999
-              assign max_width = 0
-              for w in m2m_widths_arr
-                assign w_num = w | plus: 0
-                if w_num < min_width and w_num > 0
-                  assign min_width = w_num
-                endif
-                if w_num > max_width
-                  assign max_width = w_num
-                endif
-              endfor
-              
-              assign min_length = 9999
-              assign max_length = 0
-              for l in m2m_lengths_arr
-                assign l_num = l | plus: 0
-                if l_num < min_length and l_num > 0
-                  assign min_length = l_num
-                endif
-                if l_num > max_length
-                  assign max_length = l_num
-                endif
-              endfor
-              
+
               if min_width == 9999
                 assign min_width = 24
               endif
@@ -1036,55 +1056,62 @@
 <!-- Active Variant Selector Logic script -->
 <script>
   document.addEventListener('DOMContentLoaded', function() {
-    // Override limits dynamically from assets/m2m-config.js if available
+    // Derive M2M size bounds and valid combinations directly from this product's Shopify variants
     const isM2M = {{ is_m2m | json }};
-    const productHandle = {{ product.handle | json }};
+    const variantsData = {{ product.variants | json }};
+    const widthOptIdx = {{ width_opt_idx | default: 0 }};
+    const lengthOptIdx = {{ length_opt_idx | default: 1 }};
 
-    function getM2MConfig(handle) {
-      if (!window.M2M_CONFIG) return null;
-      if (window.M2M_CONFIG[handle]) return window.M2M_CONFIG[handle];
-      const h = (handle || '').toLowerCase();
-      if (h.includes('ultiscrub')) return window.M2M_CONFIG['ultiscrub-carpet-mat-1'];
-      if (h.includes('ultiscrape')) return window.M2M_CONFIG['ultiscrape-carpet-mat'];
-      if (h.includes('ulticlean')) return window.M2M_CONFIG['ulticlean-carpet-mat-1'];
-      if (h.includes('ultimat')) return window.M2M_CONFIG['ultimat-heavy-duty-vinyl-looped-matting'];
-      if (h.includes('ultirake')) return window.M2M_CONFIG['ultirake-carpet-mat'];
-      if (h.includes('ultizig') && h.includes('back')) return window.M2M_CONFIG['ultizig-barrier-mat-with-backing'];
-      if (h.includes('ultizig')) return window.M2M_CONFIG['ultizig-barrier-mat'];
-      if (h.includes('ultidure')) return window.M2M_CONFIG['ultidure-carpet-mat'];
-      if (h.includes('ultiwipe')) return window.M2M_CONFIG['ultiwipe-carpet-mat'];
-      return null;
+    function parseDimNumber(val) {
+      const n = parseFloat(String(val || '').replace(/["'\s]/g, ''));
+      return Number.isFinite(n) && n > 0 ? n : 0;
     }
-    
-    const resolvedM2MConfig = isM2M ? getM2MConfig(productHandle) : null;
-    if (resolvedM2MConfig) {
-      const config = resolvedM2MConfig;
-      
+
+    const validM2MVariants = isM2M && Array.isArray(variantsData)
+      ? variantsData
+          .map((variant) => {
+            const rawW = (variant.options && variant.options[widthOptIdx]) || variant['option' + (widthOptIdx + 1)];
+            const rawL = (variant.options && variant.options[lengthOptIdx]) || variant['option' + (lengthOptIdx + 1)];
+            const w = parseDimNumber(rawW);
+            const l = parseDimNumber(rawL);
+            return { variant, w, l };
+          })
+          .filter((item) => item.w > 0 && item.l > 0 && item.variant.price > 0)
+      : [];
+
+    const dynamicWidths = Array.from(new Set(validM2MVariants.map((item) => item.w))).sort((a, b) => a - b);
+    const dynamicLengths = Array.from(new Set(validM2MVariants.map((item) => item.l))).sort((a, b) => a - b);
+
+    const m2mBounds = {
+      minWidth: dynamicWidths.length ? dynamicWidths[0] : {{ min_width | default: 24 }},
+      maxWidth: dynamicWidths.length ? dynamicWidths[dynamicWidths.length - 1] : {{ max_width | default: 48 }},
+      minLength: dynamicLengths.length ? dynamicLengths[0] : {{ min_length | default: 48 }},
+      maxLength: dynamicLengths.length ? dynamicLengths[dynamicLengths.length - 1] : {{ max_length | default: 144 }}
+    };
+
+    if (isM2M) {
       const widthInput = document.getElementById('CustomWidthInput');
       const lengthInput = document.getElementById('CustomLengthInput');
-      
       if (widthInput && lengthInput) {
-        widthInput.min = config.minWidth;
-        widthInput.max = config.maxWidth;
-        widthInput.placeholder = "Width (e.g. " + config.minWidth + ")";
-        
-        lengthInput.min = config.minLength;
-        lengthInput.max = config.maxLength;
-        lengthInput.placeholder = "Length (e.g. " + config.minLength + ")";
-        
-        // Update labels text
+        widthInput.min = m2mBounds.minWidth;
+        widthInput.max = m2mBounds.maxWidth;
+        widthInput.placeholder = 'Width (e.g. ' + m2mBounds.minWidth + ')';
+
+        lengthInput.min = m2mBounds.minLength;
+        lengthInput.max = m2mBounds.maxLength;
+        lengthInput.placeholder = 'Length (e.g. ' + m2mBounds.minLength + ')';
+
         const widthLabel = widthInput.previousElementSibling;
-        if (widthLabel) widthLabel.textContent = "Exact Width (" + config.minWidth + '\" to ' + config.maxWidth + '\")';
-        
+        if (widthLabel) widthLabel.textContent = 'Exact Width (' + m2mBounds.minWidth + '" to ' + m2mBounds.maxWidth + '")';
+
         const lengthLabel = lengthInput.previousElementSibling;
-        if (lengthLabel) lengthLabel.textContent = "Exact Length (" + config.minLength + '\" to ' + config.maxLength + '\")';
-        
-        // Update error messages text
+        if (lengthLabel) lengthLabel.textContent = 'Exact Length (' + m2mBounds.minLength + '" to ' + m2mBounds.maxLength + '")';
+
         const widthError = document.getElementById('WidthErrorMsg');
-        if (widthError) widthError.textContent = "Must be between " + config.minWidth + " and " + config.maxWidth;
-        
+        if (widthError) widthError.textContent = 'Must be between ' + m2mBounds.minWidth + ' and ' + m2mBounds.maxWidth;
+
         const lengthError = document.getElementById('LengthErrorMsg');
-        if (lengthError) lengthError.textContent = "Must be between " + config.minLength + " and " + config.maxLength;
+        if (lengthError) lengthError.textContent = 'Must be between ' + m2mBounds.minLength + ' and ' + m2mBounds.maxLength;
       }
     }
     // 1. Gallery Carousel & Thumbnail Interaction via Slick JS
@@ -1192,15 +1219,16 @@
 
     function updateLivePreview() {
       // 1. Update Sizes
-      const widthVal = parseFloat($('#CustomWidthInput').val()) || {{ min_width }};
-      const lengthVal = parseFloat($('#CustomLengthInput').val()) || {{ min_length }};
+      const widthVal = parseFloat($('#CustomWidthInput').val()) || m2mBounds.minWidth;
+      const lengthVal = parseFloat($('#CustomLengthInput').val()) || m2mBounds.minLength;
 
       $('#preview-width-label').text('Width: ' + widthVal + '"');
       $('#preview-length-label').text('Length: ' + lengthVal + '"');
 
       // Linearly map length (min - max) to a visual width of 200px - 340px
-      const clampedLength = Math.max({{ min_length }}, Math.min({{ max_length }}, lengthVal));
-      let pWidth = 200 + ((clampedLength - {{ min_length }}) / ({{ max_length }} - {{ min_length }})) * 140;
+      const clampedLength = Math.max(m2mBounds.minLength, Math.min(m2mBounds.maxLength, lengthVal));
+      const lengthSpan = Math.max(1, m2mBounds.maxLength - m2mBounds.minLength);
+      let pWidth = 200 + ((clampedLength - m2mBounds.minLength) / lengthSpan) * 140;
 
       // Mat height (vertical side) is proportional
       let pHeight = pWidth * (widthVal / lengthVal);
@@ -1301,9 +1329,7 @@
       });
     }
     
-    // 3. Variant Match Logic
-    // Load Shopify variants object from JSON
-    const variantsData = {{ product.variants | json }};
+    // 3. Variant Match Logic (variantsData already loaded above for M2M bounds)
     
     const optionBtns = document.querySelectorAll('.option-btn');
     const variantIdInput = document.getElementById('ProductVariantId');
@@ -1342,35 +1368,34 @@
     });
     
     function matchSelectedVariant() {
-      const isM2M = {{ is_m2m | json }};
       let matchedVariant = null;
       let invalidDimensions = false;
       
       if (isM2M) {
-        // M2M Variant Selection based on Width & Length
+        // M2M Variant Selection based on each product's real Shopify variants
         const widthInput = document.getElementById('CustomWidthInput');
         const lengthInput = document.getElementById('CustomLengthInput');
         const widthErrorMsg = document.getElementById('WidthErrorMsg');
         const lengthErrorMsg = document.getElementById('LengthErrorMsg');
 
         if (widthInput && lengthInput) {
-          const exactWVal = parseInt(widthInput.value, 10);
-          const exactLVal = parseInt(lengthInput.value, 10);
-          
-          const minW = parseInt(widthInput.min) || {{ min_width }};
-          const maxW = parseInt(widthInput.max) || {{ max_width }};
-          const minL = parseInt(lengthInput.min) || {{ min_length }};
-          const maxL = parseInt(lengthInput.max) || {{ max_length }};
-          
+          const exactWVal = parseFloat(widthInput.value);
+          const exactLVal = parseFloat(lengthInput.value);
+
+          const minW = m2mBounds.minWidth;
+          const maxW = m2mBounds.maxWidth;
+          const minL = m2mBounds.minLength;
+          const maxL = m2mBounds.maxLength;
+
           let wInvalid = false;
           let lInvalid = false;
 
-          if (widthInput.value !== '' && (exactWVal < minW || exactWVal > maxW)) {
+          if (widthInput.value !== '' && (Number.isNaN(exactWVal) || exactWVal < minW || exactWVal > maxW)) {
             wInvalid = true;
             invalidDimensions = true;
           }
-          
-          if (lengthInput.value !== '' && (exactLVal < minL || exactLVal > maxL)) {
+
+          if (lengthInput.value !== '' && (Number.isNaN(exactLVal) || exactLVal < minL || exactLVal > maxL)) {
             lInvalid = true;
             invalidDimensions = true;
           }
@@ -1384,37 +1409,18 @@
             lengthInput.style.borderColor = lInvalid ? '#ef4444' : '#ccc';
           }
 
-          const calcWVal = exactWVal || minW;
-          const calcLVal = exactLVal || minL;
+          const calcWVal = !Number.isNaN(exactWVal) && exactWVal > 0 ? exactWVal : minW;
+          const calcLVal = !Number.isNaN(exactLVal) && exactLVal > 0 ? exactLVal : minL;
 
-          if (!invalidDimensions) {
-            let standardWidths = [{{ m2m_widths | split: ',' | join: ',' }}].filter(x => x > 0).sort((a, b) => a - b);
-            let standardLengths = [{{ m2m_lengths | split: ',' | join: ',' }}].filter(x => x > 0).sort((a, b) => a - b);
-            
-            if (resolvedM2MConfig) {
-              standardWidths = resolvedM2MConfig.widths;
-              standardLengths = resolvedM2MConfig.lengths;
+          if (!invalidDimensions && validM2MVariants.length > 0) {
+            // Find the closest higher valid variant pair (w >= calcWVal and l >= calcLVal)
+            const candidates = validM2MVariants
+              .filter((item) => item.w >= calcWVal && item.l >= calcLVal)
+              .sort((a, b) => (a.w - b.w) || (a.l - b.l));
+
+            if (candidates.length > 0) {
+              matchedVariant = candidates[0].variant;
             }
-            
-            function getNearestM2M(val, list) {
-              let matched = list.find(item => item >= val);
-              if (!matched) matched = list[list.length - 1];
-              return matched;
-            }
-            
-            const chargeableW = getNearestM2M(calcWVal, standardWidths);
-            const chargeableL = getNearestM2M(calcLVal, standardLengths);
-            
-            const targetWStr = chargeableW + '"';
-            const targetLStr = chargeableL + '"';
-            
-            matchedVariant = variantsData.find(variant => {
-              const opt1 = (variant.option1 || '').trim();
-              const opt2 = (variant.option2 || '').trim();
-              
-              return (opt1 === targetWStr && opt2 === targetLStr) || (opt1 === targetLStr && opt2 === targetWStr) ||
-                     (opt1 === chargeableW.toString() && opt2 === chargeableL.toString()) || (opt1 === chargeableL.toString() && opt2 === chargeableW.toString());
-            });
           }
         }
       } else {
@@ -1499,9 +1505,8 @@
     
     // Quick helper to format money dynamically
     function formatShopifyMoney(cents) {
-      const value = (cents / 100).toFixed(2);
-      // Determine currency sign (default to British pound as in mockup)
-      const currencySign = '{{ cart.currency.symbol }}' || '£';
+      const value = (cents / 100).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const currencySign = '{{ cart.currency.symbol }}' || '₹';
       return currencySign + value;
     }
     
