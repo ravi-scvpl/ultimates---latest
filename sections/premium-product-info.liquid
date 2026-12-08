@@ -1230,8 +1230,14 @@
       const lengthSpan = Math.max(1, m2mBounds.maxLength - m2mBounds.minLength);
       let pWidth = 200 + ((clampedLength - m2mBounds.minLength) / lengthSpan) * 140;
 
-      // Mat height (vertical side) is proportional
+      // Mat height (vertical side) is proportional, clamped inside the 320px visualizer box
       let pHeight = pWidth * (widthVal / lengthVal);
+      const maxPreviewH = 165;
+      if (pHeight > maxPreviewH) {
+        const scale = maxPreviewH / pHeight;
+        pHeight = maxPreviewH;
+        pWidth = Math.max(90, pWidth * scale);
+      }
 
       // Apply size to the mat preview
       $('#side-mat-preview').css({
