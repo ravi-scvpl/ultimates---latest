@@ -159,7 +159,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Intensive Dirt Scraping",
-            "text": "<p>Loops of stiff and soft fibers in herringbone pattern for dual action of scraping and drying</p>"
+            "text": "<p>Loops of stiff and soft fibers for dual action of scraping and retention&nbsp;</p>"
           }
         },
         "card_2": {
@@ -169,7 +169,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Anti-slip Backing",
-            "text": "<p>Vinyl backing for stability and durability</p>"
+            "text": "<p>Strong vinyl backing for stability and durability</p>"
           }
         },
         "card_3": {
@@ -196,10 +196,10 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 60,
-        "heading": "Ultiscrub Properties&nbsp;",
+        "heading": "Why UltiScrub?&nbsp;",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "description": "<p>Powerful Cleaning. Uncompromising Durability. Superior Aesthetics.</p>"
       }
     },
     "three_layer_feature_main": {
@@ -309,15 +309,22 @@
         "swatch_1": {
           "type": "swatch_item",
           "settings": {
-            "color_name": "Granite Grey",
+            "color_name": "Charcoal Noir",
             "color_image": "shopify://shop_images/ultiscrub_0b6163ee-b97b-4eb5-9483-6cf66d5fe4a4.png",
             "swatch_color": "#3e4347"
+          }
+        },
+        "swatch_item_TFbCCe": {
+          "type": "swatch_item",
+          "settings": {
+            "color_name": "Modern Grey",
+            "swatch_color": "#87898D"
           }
         },
         "swatch_2": {
           "type": "swatch_item",
           "settings": {
-            "color_name": "Chestnut Brown",
+            "color_name": "Earth Brown",
             "color_image": "shopify://shop_images/ultiscrub3.png",
             "swatch_color": "#5c4033"
           }
@@ -325,7 +332,7 @@
         "swatch_3": {
           "type": "swatch_item",
           "settings": {
-            "color_name": "Green",
+            "color_name": "Forest Green",
             "color_image": "shopify://shop_images/colour_g_9cab1510-5d5f-473e-9b77-83ec259d82e3.png",
             "swatch_color": "#1c5727"
           }
@@ -333,7 +340,7 @@
         "swatch_4": {
           "type": "swatch_item",
           "settings": {
-            "color_name": "Red",
+            "color_name": "Crimson Red",
             "color_image": "shopify://shop_images/colour_r.png",
             "swatch_color": "#842323"
           }
@@ -349,6 +356,7 @@
         "spec_7",
         "spec_8",
         "swatch_1",
+        "swatch_item_TFbCCe",
         "swatch_2",
         "swatch_3",
         "swatch_4"
