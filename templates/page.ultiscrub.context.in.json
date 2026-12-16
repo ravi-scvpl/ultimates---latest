@@ -88,6 +88,11 @@
             "feature_2": "Dirt-scraper",
             "feature_3": "Low 9 mm Profile"
           }
+        },
+        "location_iegcxj": {
+          "settings": {
+            "feature_1": "Z-Blade Construction"
+          }
         }
       }
     },
