@@ -71,9 +71,9 @@
           "settings": {
             "badge": "",
             "title": "Made-to-Measure Floor Mats",
+            "heading_tag": "h1",
             "font_size": 100,
-            "font_type": "heading-font",
-            "heading_tag": "h1"
+            "font_type": "heading-font"
           }
         },
         "text_rRUwgB": {
@@ -102,7 +102,6 @@
       ],
       "settings": {
         "image": "shopify://shop_images/Ronit_Final_Behind_Table_M2M.png",
-        "video": "shopify://files/videos/Made to Measure Tutorial.mp4",
         "video_url": "",
         "video_asset_name": "",
         "autoplay_video": false,
@@ -345,6 +344,7 @@
       ],
       "settings": {
         "title": "Build Your Custom Mat",
+        "heading_tag": "h2",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
         "text": "Choose a mat construction below to configure exact dimensions, borders, and finish.",
@@ -359,8 +359,7 @@
         "description_on_hover": true,
         "text_position": "bottom-left",
         "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
+        "padding_bottom": 44
       }
     },
     "collapsible_content_VH7H8r": {
@@ -431,6 +430,7 @@
       "settings": {
         "heading": "Need Product Support or a Custom Quote?",
         "subtitle": "Our Customer Service Team Will Connect With You",
+        "heading_tag": "h2",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -446,8 +446,7 @@
         "font_size": 100,
         "background": "background-modal",
         "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
+        "padding_bottom": 44
       }
     }
   },
