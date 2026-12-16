@@ -71,6 +71,11 @@
           "settings": {
             "feature_3": "Extended Vinyl Edges"
           }
+        },
+        "location_pX7bUM": {
+          "settings": {
+            "feature_1": "Custom Sizes"
+          }
         }
       }
     },
