@@ -57,7 +57,8 @@
     },
     "catalog_purchase_cta_main": {
       "settings": {
-        "card2_desc": "Custom-built to exact doorway or sunken matwell sizes with all-around vinyl borders."
+        "card2_desc": "Custom-built to exact doorway or sunken matwell sizes with all-around vinyl borders.",
+        "card2_btn_label": "Customize Size Online"
       },
       "blocks": {}
     },
