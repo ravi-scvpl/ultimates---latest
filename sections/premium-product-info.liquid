@@ -431,18 +431,12 @@
       {% endif %}
 
       <!-- Product Description Block (Left Column Under Gallery) -->
-      <div class="hidden md:block prose prose-sm max-w-none mt-12 text-on-surface-variant font-body-md leading-relaxed border-t border-on-surface/10 pt-8 text-left">
-        <h3 class="text-lg font-bold text-primary mb-4">Description</h3>
-        <p class="mb-6">A premium polyamide all-weather use mat. Traps tracked-in dirt and retains high levels of moisture. This mat is exceptionally durable and versatile, perfect for all seasons. Its reinforced borders and anti-slip nitrile rubber backing provide extra stability and safety. 100% machine-washable at 50C.</p>
-        
-        <div class="space-y-3 mt-6 text-sm">
-          <div><strong class="text-primary font-bold">Material:</strong> Polyamide cut-pile carpet with nitrile rubber backing and reinforced borders</div>
-          <div><strong class="text-primary font-bold">Size:</strong> Custom-built to your requirement | Click for Presized Mats</div>
-          <div><strong class="text-primary font-bold">Colors:</strong> Dark Grey | Light Grey</div>
-          <div><strong class="text-primary font-bold">Application:</strong> Both outdoor and indoor use at all commercial and residential areas</div>
-          <div><strong class="text-primary font-bold">Care Instructions:</strong> Dust-off dirt regularly by light tapping or vacuum. Machine-wash at 50C for deep cleaning</div>
+      {%- if product.description != blank -%}
+        <div class="hidden md:block prose prose-sm max-w-none mt-12 text-on-surface-variant font-body-md leading-relaxed border-t border-on-surface/10 pt-8 text-left">
+          <h3 class="text-lg font-bold text-primary mb-4">Description</h3>
+          <div class="rte space-y-3">{{ product.description }}</div>
         </div>
-      </div>
+      {%- endif -%}
 
     </div>
     
@@ -1010,20 +1004,20 @@
         </div>
       {% endif %}
 
-      <!-- Reassurances (Color Options, Premium Product, Made in India) -->
+      <!-- Reassurances (Colour Options, Engineered Quality, Made in India) -->
       <div class="grid grid-cols-3 gap-2 md:gap-4 border-t border-on-surface/10 pt-8 mt-2 text-center" style="display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; border-top: 1px solid #eee; padding-top: 32px; margin-top: 24px; text-align: center; gap: 12px;">
         <div class="flex flex-col items-center text-center space-y-2" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px;">
           <span class="material-symbols-outlined text-secondary text-3xl" style="font-size: 28px; color: #555; font-variation-settings: 'FILL' 0, 'wght' 300;">palette</span>
           <div>
-            <p class="font-bold text-[10px] md:text-xs uppercase tracking-wider font-label-caps text-primary leading-tight mb-1" style="font-weight: bold; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #111; margin: 0 0 4px 0;">Color Options</p>
-            <p class="text-[10px] md:text-[11px] text-on-surface-variant leading-normal" style="font-size: 11px; color: #666; margin: 0; line-height: 1.4;">Choose your mat color</p>
+            <p class="font-bold text-[10px] md:text-xs uppercase tracking-wider font-label-caps text-primary leading-tight mb-1" style="font-weight: bold; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #111; margin: 0 0 4px 0;">Colour Options</p>
+            <p class="text-[10px] md:text-[11px] text-on-surface-variant leading-normal" style="font-size: 11px; color: #666; margin: 0; line-height: 1.4;">Choose your mat colour</p>
           </div>
         </div>
         <div class="flex flex-col items-center text-center space-y-2" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px;">
           <span class="material-symbols-outlined text-secondary text-3xl" style="font-size: 28px; color: #555; font-variation-settings: 'FILL' 0, 'wght' 300;">star</span>
           <div>
-            <p class="font-bold text-[10px] md:text-xs uppercase tracking-wider font-label-caps text-primary leading-tight mb-1" style="font-weight: bold; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #111; margin: 0 0 4px 0;">Premium Product</p>
-            <p class="text-[10px] md:text-[11px] text-on-surface-variant leading-normal" style="font-size: 11px; color: #666; margin: 0; line-height: 1.4;">High-quality materials & finishing</p>
+            <p class="font-bold text-[10px] md:text-xs uppercase tracking-wider font-label-caps text-primary leading-tight mb-1" style="font-weight: bold; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #111; margin: 0 0 4px 0;">Engineered Quality</p>
+            <p class="text-[10px] md:text-[11px] text-on-surface-variant leading-normal" style="font-size: 11px; color: #666; margin: 0; line-height: 1.4;">Durable materials &amp; finish</p>
           </div>
         </div>
         <div class="flex flex-col items-center text-center space-y-2" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px;">
@@ -1039,18 +1033,12 @@
   </div>
 
   <!-- Mobile Product Description Block (Visible on Mobile only, at the bottom of the section) -->
-  <div class="block md:hidden prose prose-sm max-w-none mt-8 text-on-surface-variant font-body-md leading-relaxed border-t border-on-surface/10 pt-6 text-left">
-    <h3 class="text-lg font-bold text-primary mb-4">Description</h3>
-    <p class="mb-6">A premium polyamide all-weather use mat. Traps tracked-in dirt and retains high levels of moisture. This mat is exceptionally durable and versatile, perfect for all seasons. Its reinforced borders and anti-slip nitrile rubber backing provide extra stability and safety. 100% machine-washable at 50C.</p>
-    
-    <div class="space-y-3 mt-6 text-sm">
-      <div><strong class="text-primary font-bold">Material:</strong> Polyamide cut-pile carpet with nitrile rubber backing and reinforced borders</div>
-      <div><strong class="text-primary font-bold">Size:</strong> Custom-built to your requirement | Click for Presized Mats</div>
-      <div><strong class="text-primary font-bold">Colors:</strong> Dark Grey | Light Grey</div>
-      <div><strong class="text-primary font-bold">Application:</strong> Both outdoor and indoor use at all commercial and residential areas</div>
-      <div><strong class="text-primary font-bold">Care Instructions:</strong> Dust-off dirt regularly by light tapping or vacuum. Machine-wash at 50C for deep cleaning</div>
+  {%- if product.description != blank -%}
+    <div class="block md:hidden prose prose-sm max-w-none mt-8 text-on-surface-variant font-body-md leading-relaxed border-t border-on-surface/10 pt-6 text-left">
+      <h3 class="text-lg font-bold text-primary mb-4">Description</h3>
+      <div class="rte space-y-3">{{ product.description }}</div>
     </div>
-  </div>
+  {%- endif -%}
 </section>
 
 <!-- Active Variant Selector Logic script -->

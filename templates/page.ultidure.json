@@ -41,12 +41,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hotel_2cbbe2bf-acbb-4e99-b0f1-812eb213aa6b.png",
-            "title": "Hotels",
+            "title": "Luxury Hotels & Banquets",
             "tag": "",
-            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
-            "feature_1": "Lobby Entrances",
-            "feature_2": "Elegance Protection",
-            "feature_3": "High Traffic"
+            "description": "Preserves upright pile appearance along main check-in queues and banquet pre-function thresholds.",
+            "feature_1": "Up to 8M Steps/Yr",
+            "feature_2": "4.5 L/m² Hold",
+            "feature_3": "24-Month Warranty"
           }
         },
         "location_A9CKMc": {
@@ -55,12 +55,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/corporate_cfc03f49-88fb-4355-b1f4-24d400f77976.png",
-            "title": "Corporate Offices",
+            "title": "IT Towers & Lift Lobbies",
             "tag": "",
-            "description": "Sleek, modern floor integration for executive foyers, elevators, and reception areas.",
-            "feature_1": "Executive Foyers",
-            "feature_2": "Noise Reduction",
-            "feature_3": "Anti-Slip"
+            "description": "Vulcanised nitrile backing grips polished stone cleanly without shifting or curling under rush-hour crowds.",
+            "feature_1": "Nitrile Rubber Base",
+            "feature_2": "Lie-Flat Stability",
+            "feature_3": "50°C Washable"
           }
         },
         "location_kKN4AC": {
@@ -69,12 +69,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/retail_a882a06a-e58c-4052-90bb-0947b206129d.png",
-            "title": "Retail",
+            "title": "Malls & Flagship Retail",
             "tag": "",
-            "description": "Durable moisture trapping for storefronts and boutique retail entrances.",
-            "feature_1": "Storefronts",
-            "feature_2": "Dirt Trapping",
-            "feature_3": "Heavy Duty"
+            "description": "High-twist PA 6.6 resists crush paths at anchor store doors while keeping aisles dry in heavy rain.",
+            "feature_1": "Anti-Crush PA 6.6",
+            "feature_2": "Monsoon Dry",
+            "feature_3": "Custom Lengths"
           }
         },
         "location_zGcjVF": {
@@ -83,12 +83,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hospital_1.png",
-            "title": "Hospitals",
+            "title": "Multispecialty Hospitals",
             "tag": "",
-            "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
-            "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
-            "feature_3": "Wheelchair Safe"
+            "description": "Plain or cleated rubber backings support hospital laundry hygiene schedules up to 50°C wash temperatures.",
+            "feature_1": "Machine Washable",
+            "feature_2": "Wheelchair Stable",
+            "feature_3": "Hygienic Clean"
           }
         },
         "location_dj6QxK": {
@@ -97,12 +97,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/institute.png",
-            "title": "Schools & Institutions",
+            "title": "Universities & Auditoriums",
             "tag": "",
-            "description": "Robust, high-durability protection engineered to withstand constant student activity.",
-            "feature_1": "High Durability",
-            "feature_2": "Scuff Resistant",
-            "feature_3": "Safe & Non-Slip"
+            "description": "High-volume campus atrium doors rely on dense polyamide loops to trap rainwater before lecture halls.",
+            "feature_1": "High-Volume Footfall",
+            "feature_2": "Reinforced Edges",
+            "feature_3": "Long Service Life"
           }
         },
         "location_GJrcx3": {
@@ -111,12 +111,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/high_traffic_3efc1d36-cc10-494e-a72b-5203a60fbca2.png",
-            "title": "High-Traffic Entrances",
+            "title": "Airports & Transit Hubs",
             "tag": "",
-            "description": "Maximum debris retention and water absorption at main building access points.",
-            "feature_1": "Debris Control",
-            "feature_2": "Water Absorbing",
-            "feature_3": "24/7 Endurance"
+            "description": "Wide-format UltiDure runners cover long concourse thresholds for luggage carts and continuous arrivals.",
+            "feature_1": "Luggage Trolley Ready",
+            "feature_2": "Rapid Moisture Lock",
+            "feature_3": "Zero Edge Curl"
           }
         }
       },
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where It Performs",
-        "description": "<p>Engineered for busy corporate lobbies, airports, hotels, and all-weather entrance foyers.</p>",
+        "title": "Where UltiDure Commercial Runners Perform Best",
+        "description": "<p>High-twist PA 6.6 polyamide yarn and nitrile rubber backing stand up to millions of annual commercial steps.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -218,7 +218,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After",
+        "title": "Before & After: High-Traffic Lobby Protection",
         "description": "See how UltiDure keeps high-traffic lobbies dry and reduces slip hazards across rainy and dusty seasons.",
         "font_size": 100,
         "heading_size_desktop": 26,
@@ -353,7 +353,7 @@
         "table_title": "SPECIFICATIONS",
         "col_1_header": "",
         "col_2_header": "",
-        "swatches_title": "AVAILABLE COLORS",
+        "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
         "card_bg_color": "#ffffff",
@@ -371,29 +371,29 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Care & Cleaning Routine",
-        "description": "<p>Practical maintenance to keep UltiDure performing reliably at busy entrances.</p>",
+        "title": "UltiDure Commercial Care & Laundering",
+        "description": "<p>High-twist PA 6.6 fibres and vulcanised nitrile backing hold up to intensive vacuuming and machine washing.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/ultidure_cleaning_2c825481-8c2c-4e0a-9205-bd1dd8f73857.png",
-        "box1_title": "Light & Quick Cleaning Process",
-        "box1_description": "",
+        "box1_title": "Brush-Bar Upright Vacuuming",
+        "box1_description": "Vacuum daily or twice-weekly across heavy-traffic lobbies using a rotating brush head to lift dry silica.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
-        "box1_meta_1": "Time: 2-3 Mins",
-        "box1_meta_2": "Frequency: Weekly",
+        "box1_meta_1": "Time: 3 Mins",
+        "box1_meta_2": "Frequency: Daily / Weekly",
         "box2_badge": "",
         "box2_video": "shopify://files/videos/Ultidure.mp4",
         "box2_video_url": "",
-        "box2_title": "Deep Restoration & Washing",
-        "box2_description": "",
+        "box2_title": "50°C Laundry or Hot Extraction",
+        "box2_description": "Wash in commercial drum washers up to 50°C or hot-water extract to restore deep-pile absorbency.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
-        "box2_meta_1": "Time: 10 Mins",
+        "box2_meta_1": "Time: Wash Cycle",
         "box2_meta_2": "Frequency: Monthly",
         "section_bg_color": "#f8f9fa",
         "card_bg_color": "#ffffff",
@@ -462,20 +462,20 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to Purchase?",
+        "title": "Specify UltiDure for Commercial Footfall",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ultidure_standard.png",
-        "card1_title": "STANDARD SIZES",
-        "card1_desc": "Explore available standard-size mats for immediate dispatch.",
+        "card1_title": "STANDARD LOBBY SIZES",
+        "card1_desc": "Stocked heavy-traffic charcoal PA 6.6 nitrile mats ready for fast dispatch.",
         "card1_product": "ultidure-custom-size-antislip-commercial-mat",
         "card1_url": "/products/ultidure-carpet-mat",
-        "card1_btn_label": "Explore Standard Sizes",
+        "card1_btn_label": "Browse Ready Sizes",
         "card2_image": "shopify://shop_images/ULTIMATS.png",
-        "card2_title": "MADE TO MEASURE",
-        "card2_desc": "Customize to your exact size or custom architectural layout.",
+        "card2_title": "MADE-TO-MEASURE RUNNERS",
+        "card2_desc": "Order custom widths and extra-long runners for lift lobbies, airports, and corridors.",
         "card2_product": "",
         "card2_url": "/pages/made-to-measure-mats",
-        "card2_btn_label": "Customize To Your Exact Size",
+        "card2_btn_label": "Configure Custom Runner",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
         "card_border_color": "#e5e7eb",
@@ -567,12 +567,12 @@
           "settings": {
             "product": "ultimat-custom-size-heavy-duty-vinyl-entrance-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "Ultimat Vinyl Loop Mat",
+            "tag": "Zone 1 Scraper",
+            "description": "Extruded vinyl spaghetti coils scrape coarse mud and gravel while letting grit fall deep beneath the walking surface.",
+            "feature_1": "Weatherproof Vinyl",
+            "feature_2": "Conceals Grit",
+            "feature_3": "Hose-Down Easy"
           }
         },
         "location_jfqb9a": {
@@ -580,12 +580,12 @@
           "settings": {
             "product": "ultirake-made-to-measure-carpet-mat-for-entrances",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "UltiRake Ribbed Runner",
+            "tag": "Corridor Scraper",
+            "description": "Deep chevron-channelled polypropylene ribs scrape wet soles in directional corridors and busy retail aisles.",
+            "feature_1": "Ribbed Channels",
+            "feature_2": "Heavy Footfall",
+            "feature_3": "Vinyl Backing"
           }
         },
         "location_i49DBf": {
@@ -593,12 +593,12 @@
           "settings": {
             "product": "ultiscrape-custom-size-entrance-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "UltiScrape Entrance Mat",
+            "tag": "Exterior Brush",
+            "description": "Stiff polypropylene bristles scour mud, sand, and stone grit off footwear in sheltered and exterior vestibules.",
+            "feature_1": "Stiff Polypropylene",
+            "feature_2": "3.5 L/m² Hold",
+            "feature_3": "Low 10 mm Profile"
           }
         },
         "location_kpDTKR": {
@@ -606,12 +606,12 @@
           "settings": {
             "product": "ultiscrub-made-to-measure-carpet-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "UltiScrub DualTread Mat",
+            "tag": "Scrape & Dry",
+            "description": "Alternating coarse monofilament and absorbent loop bands handle both mud scraping and rapid indoor shoe drying.",
+            "feature_1": "Dual-Yarn Loop",
+            "feature_2": "Non-Slip Vinyl",
+            "feature_3": "12 mm Borders"
           }
         }
       },
@@ -623,8 +623,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Explore Complementary Entrance Mats",
-        "description": "<p>Pair UltiDure interior barrier runners with exterior scraper matting across multi-stage commercial entrances.</p>",
+        "title": "Pair UltiDure with Complementary Ranges",
+        "description": "<p>Match interior UltiDure runners with tough exterior scrapers and modular aluminium entryways.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -648,36 +648,36 @@
         "faq_1": {
           "type": "faq_item",
           "settings": {
-            "category": "Custom Sizing",
-            "question": "How is UltiDure a premium carpet matting product?",
-            "answer": "<p>UltiDure is tufted from high-twist PA 6.6 polyamide yarn—valued in commercial matting for abrasion resistance, bounce-back, and moisture retention.</p>",
+            "category": "Material Science",
+            "question": "Why does UltiDure use high-twist PA 6.6 polyamide yarn?",
+            "answer": "<p>High-twist PA 6.6 nylon maintains tuft spring-back far longer than standard polypropylene, preventing flat crush paths even under millions of commercial footsteps per year.</p>",
             "open_by_default": true
           }
         },
         "faq_2": {
           "type": "faq_item",
           "settings": {
-            "category": "Maintenance",
-            "question": "How is UltiDure effective against dirt and moisture?",
-            "answer": "<p>The spacing between individual carpet tufts and the tight twist in the yarn have been functionally designed to form an optimal environment for trapping and concealing dirt and moisture, while facilitating effortless removal during cleaning. This guarantees that the surface of the mat stays pristine and fresh all day long.<br/><br/></p>",
+            "category": "Dirt & Moisture",
+            "question": "How much water can UltiDure hold inside busy building lobbies?",
+            "answer": "<p>Open-channel high-twist tufts hold up to 4.50 litres per square metre below shoe contact level, keeping polished stone and terrazzo floors dry during heavy rain.</p>",
             "open_by_default": false
           }
         },
         "faq_item_GXmUNF": {
           "type": "faq_item",
           "settings": {
-            "category": "General",
-            "question": "What is the purpose of having two styles of backing - plain and nibbed?",
-            "answer": "<p>The backing style depends on the type of floor where UltiDure is placed. Use UltiDure Plain Backing for flat surfaces like stone, wood etc. and UltiDure Nibbed Backing over carpetted floors. Using the right backing product for a floor surface ensures full-enjoyment of its 100% anti-skid properties</p>",
+            "category": "Backing Selection",
+            "question": "Should I choose plain or nibbed nitrile rubber backing?",
+            "answer": "<p>Use smooth plain nitrile backing on hard marble, granite, tile, or wood floors for maximum surface contact grip. Use nibbed (cleated) nitrile backing when laying mats over low-pile wall-to-wall carpet.</p>",
             "open_by_default": false
           }
         },
         "faq_3": {
           "type": "faq_item",
           "settings": {
-            "category": "Durability",
-            "question": "Is UltiDure really so tough that it can be thrown in a washing-machine for cleaning?",
-            "answer": "<p>Yes. Its vulcanised nitrile rubber backing and reinforced borders are designed to withstand repeated commercial laundry cycles (up to 50°C) when washed per care guidelines.</p>",
+            "category": "Commercial Laundry",
+            "question": "Can UltiDure go through commercial washing machines?",
+            "answer": "<p>Yes. Its vulcanised 100% nitrile rubber base is built to handle industrial laundry cycles up to 50°C without cracking, delaminating, or losing flat-lying stability.</p>",
             "open_by_default": false
           }
         }
@@ -698,7 +698,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Answers on UltiDure PA 6.6 yarn construction, plain vs nibbed nitrile backing, machine washing, and custom sizing.",
+        "subheading": "PA 6.6 nylon pile, plain vs cleated nitrile backing, and 50°C laundry care for UltiDure.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

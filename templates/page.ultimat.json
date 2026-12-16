@@ -41,12 +41,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hotel.png",
-            "title": "Hotels",
+            "title": "Hotel & Club Exterior Doors",
             "tag": "",
-            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
-            "feature_1": "Lobby Entrances",
-            "feature_2": "Elegance Protection",
-            "feature_3": "High Traffic"
+            "description": "Open spaghetti loops hide mud off wet shoes on exterior veranda steps and pool gates without looking soil-stained.",
+            "feature_1": "Outdoor Verandas",
+            "feature_2": "Conceals Soil",
+            "feature_3": "UV Resistant"
           }
         },
         "location_WpHW8t": {
@@ -55,12 +55,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/corporate_01009a78-02ae-4cee-ba3b-f602ed5f00ed.png",
-            "title": "Corporate Offices",
+            "title": "Corporate Campus Gates",
             "tag": "",
-            "description": "Sleek, modern floor integration for executive foyers, elevators, and reception areas.",
-            "feature_1": "Executive Foyers",
-            "feature_2": "Noise Reduction",
-            "feature_3": "Anti-Slip"
+            "description": "Backed and unbacked coils handle heavy monsoon rain at outer turnstiles and covered pedestrian bridges.",
+            "feature_1": "Turnstile Lanes",
+            "feature_2": "Hose-Down Care",
+            "feature_3": "12 mm Cushion"
           }
         },
         "location_m7bhLV": {
@@ -69,12 +69,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/retail_feafd0b5-8efc-4fec-aac7-9b5960f496cc.png",
-            "title": "Retail",
+            "title": "Showrooms & Forecourts",
             "tag": "",
-            "description": "Durable moisture trapping for storefronts and boutique retail entrances.",
-            "feature_1": "Storefronts",
-            "feature_2": "Dirt Trapping",
-            "feature_3": "Heavy Duty"
+            "description": "Cushioned vinyl web absorbs coarse gravel off car-park foot traffic before entering glazed showroom floors.",
+            "feature_1": "Forecourt Steps",
+            "feature_2": "Grit Concealment",
+            "feature_3": "Bevelled Edge"
           }
         },
         "location_MgFadH": {
@@ -83,12 +83,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hospitals_6519f282-76f2-4c02-8413-89908a45eb64.png",
-            "title": "Hospitals",
+            "title": "Hospital Outer Bays",
             "tag": "",
-            "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
-            "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
-            "feature_3": "Wheelchair Safe"
+            "description": "Unbacked open-grid options let ambulance bay and exterior porch water drain freely beneath the surface.",
+            "feature_1": "Open Drainage",
+            "feature_2": "Rinses Clean",
+            "feature_3": "Wet Grip"
           }
         },
         "location_BTerhM": {
@@ -97,12 +97,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/institutes.png",
-            "title": "Schools & Institutions",
+            "title": "Schools & Campuses",
             "tag": "",
-            "description": "Robust, high-durability protection engineered to withstand constant student activity.",
-            "feature_1": "High Durability",
-            "feature_2": "Scuff Resistant",
-            "feature_3": "Safe & Non-Slip"
+            "description": "Built to scrape playground sand and dusty classroom footwear across wide multi-door school blocks.",
+            "feature_1": "Playground Grit",
+            "feature_2": "Heavy Coil Build",
+            "feature_3": "Easy Shake-Out"
           }
         },
         "location_b33kjR": {
@@ -111,12 +111,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/high_traffic.jpg",
-            "title": "High-Traffic Entrances",
+            "title": "Poolsides & Shower Walkways",
             "tag": "",
-            "description": "Maximum debris retention and water absorption at main building access points.",
-            "feature_1": "Debris Control",
-            "feature_2": "Water Absorbing",
-            "feature_3": "24/7 Endurance"
+            "description": "Provides ventilated, bare-foot comfortable traction around swimming decks, locker paths, and garden entries.",
+            "feature_1": "Drain-Through Coil",
+            "feature_2": "Barefoot Safe",
+            "feature_3": "Mildew Resistant"
           }
         }
       },
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where It Performs",
-        "description": "<p>Built for high-footfall entrances, wet walkways, poolsides, and demanding commercial and residential spaces.</p>",
+        "title": "Where Ultimat Vinyl Loops Perform Best",
+        "description": "<p>All-weather extruded vinyl coils trap outdoor mud and drain rainwater across open entrances and wet zones.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -218,7 +218,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After",
+        "title": "Before & After: Exterior Coil Scraping",
         "description": "See how Ultimat traps surface grit and drains moisture to keep indoor floors cleaner between cleans.",
         "font_size": 100,
         "heading_size_desktop": 26,
@@ -306,7 +306,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Border",
-            "value": "Beveled Safety Edge",
+            "value": "Bevelled Safety Edge",
             "value_2": ""
           }
         },
@@ -371,7 +371,7 @@
         "table_title": "SPECIFICATIONS",
         "col_1_header": "",
         "col_2_header": "",
-        "swatches_title": "AVAILABLE COLORS",
+        "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
         "card_bg_color": "#ffffff",
@@ -389,29 +389,29 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Care & Cleaning Routine",
-        "description": "<p>Practical maintenance to keep Ultimat performing reliably at busy entrances.</p>",
+        "title": "Ultimat Coil Cleaning Routine",
+        "description": "<p>Open vinyl spaghetti coils hide trapped dirt below shoe height until shaken or flushed clear.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/Ultimat_cleaning_converted.webp",
-        "box1_title": "Light & Quick Cleaning Process",
-        "box1_description": "",
+        "box1_title": "Shake Out & Brush Dry Grit",
+        "box1_description": "Flip and shake the mat weekly—or sweep underneath unbacked installations—to clear settled sand.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
-        "box1_meta_1": "Time: 2-3 Mins",
+        "box1_meta_1": "Time: 2 Mins",
         "box1_meta_2": "Frequency: Weekly",
         "box2_badge": "",
         "box2_video": "shopify://files/videos/Ultimat.mp4",
         "box2_video_url": "",
-        "box2_title": "Deep Hose Restoration",
-        "box2_description": "",
+        "box2_title": "High-Pressure Hose Flush",
+        "box2_description": "Hose down vinyl loops from both sides and stand upright to drain dry within minutes.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
-        "box2_meta_1": "Time: 10 Mins",
+        "box2_meta_1": "Time: 8–10 Mins",
         "box2_meta_2": "Frequency: Monthly",
         "section_bg_color": "#f8f9fa",
         "card_bg_color": "#ffffff",
@@ -480,20 +480,20 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to Purchase?",
+        "title": "Choose Your Ultimat Build",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ultimat_standard_converted.webp",
-        "card1_title": "STANDARD SIZES",
-        "card1_desc": "Explore available standard-size mats for immediate dispatch.",
+        "card1_title": "PRE-SIZED DOORMATS",
+        "card1_desc": "Stocked 12 mm backed and unbacked vinyl coil sizes ready for immediate dispatch.",
         "card1_product": "ultimat-custom-size-heavy-duty-vinyl-entrance-mat",
         "card1_url": "/products/ultimat-heavy-duty-vinyl-looped-matting",
-        "card1_btn_label": "Explore Standard Sizes",
+        "card1_btn_label": "Explore Ready Sizes",
         "card2_image": "shopify://shop_images/made_to_measure_1.jpg",
-        "card2_title": "MADE TO MEASURE",
-        "card2_desc": "Customize to your exact size or custom architectural layout.",
+        "card2_title": "CUSTOM COIL RUNNERS",
+        "card2_desc": "Order exact lengths for wide hotel steps, swimming pool surrounds, or sunken matwells.",
         "card2_product": "",
         "card2_url": "/pages/made-to-measure-mats",
-        "card2_btn_label": "Customize To Your Exact Size",
+        "card2_btn_label": "Customise Your Mat",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
         "card_border_color": "#e5e7eb",
@@ -585,12 +585,12 @@
           "settings": {
             "product": "ultiscrub-made-to-measure-carpet-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "title": "UltiScrub DualTread Mat",
+            "tag": "Scrape & Dry",
+            "description": "Alternating coarse monofilament and absorbent loop bands handle both mud scraping and rapid indoor shoe drying.",
+            "feature_1": "Dual-Yarn Loop",
+            "feature_2": "Non-Slip Vinyl",
+            "feature_3": "12 mm Borders"
           }
         },
         "location_C67aKd": {
@@ -598,12 +598,12 @@
           "settings": {
             "product": "ultiscrape-custom-size-entrance-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "title": "UltiScrape Entrance Mat",
+            "tag": "Exterior Brush",
+            "description": "Stiff polypropylene bristles scour mud, sand, and stone grit off footwear in sheltered and exterior vestibules.",
+            "feature_1": "Stiff Polypropylene",
+            "feature_2": "3.5 L/m² Hold",
+            "feature_3": "Low 10 mm Profile"
           }
         },
         "location_jTPUzK": {
@@ -611,12 +611,12 @@
           "settings": {
             "product": "ultirake-made-to-measure-carpet-mat-for-entrances",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "title": "UltiRake Ribbed Runner",
+            "tag": "Corridor Scraper",
+            "description": "Deep chevron-channelled polypropylene ribs scrape wet soles in directional corridors and busy retail aisles.",
+            "feature_1": "Ribbed Channels",
+            "feature_2": "Heavy Footfall",
+            "feature_3": "Vinyl Backing"
           }
         },
         "location_1": {
@@ -624,12 +624,12 @@
           "settings": {
             "product": "ultizig-custom-size-backed-barrier-mat",
             "url": "",
-            "title": "",
-            "tag": "Outdoor Scraping",
-            "description": "Stands up to extreme weather, UV rays, and heavy outdoor mud.",
-            "feature_1": "All-Weather Proof",
-            "feature_2": "Open Drainage",
-            "feature_3": "High Dirt Capacity"
+            "title": "UltiZig Z-Web Barrier",
+            "tag": "Wet & Muddy Zones",
+            "description": "Multi-directional Z-web vinyl blades cut mud from shoe treads cleanly around external doors, ramps, and industrial access points.",
+            "feature_1": "Chevron Z-Blades",
+            "feature_2": "Open or Backed",
+            "feature_3": "Trolley Ready"
           }
         },
         "location_2": {
@@ -637,12 +637,12 @@
           "settings": {
             "product": "ultidure-custom-size-antislip-commercial-mat",
             "url": "",
-            "title": "Industrial Entryways",
-            "tag": "",
-            "description": "Traps coarse sand and heavy gravel before entrance into facilities.",
-            "feature_1": "Heavy Duty Loop",
-            "feature_2": "Easy Hose Down",
-            "feature_3": "Durable Base"
+            "title": "UltiDure Made-to-Measure",
+            "tag": "Custom Lobbies",
+            "description": "Bespoke high-traffic polyamide runner cut to fit long commercial foyers, lift lobbies, and main building corridors.",
+            "feature_1": "Custom Lengths",
+            "feature_2": "Machine Washable",
+            "feature_3": "High Moisture Hold"
           }
         }
       },
@@ -655,8 +655,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Explore Complementary Entrance Mats",
-        "description": "<p>Follow outdoor Ultimat scraper loops with indoor wiper mats for multi-zone dirt and moisture control.</p>",
+        "title": "Complete Your Two-Zone Barrier",
+        "description": "<p>Follow outdoor Ultimat scraper loops with indoor wiper mats for total wet-weather floor protection.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -680,27 +680,27 @@
         "faq_1": {
           "type": "faq_item",
           "settings": {
-            "category": "Custom Sizing",
-            "question": "Why Ultimat?",
-            "answer": "<ul><li>Functional surface loop-construction for effective trapping and removal of dirt</li><li>Balanced open structure allows all dirt and moisture to fall through</li><li>All-around compressed borders to prevent fraying, increased longevity and aesthetics</li><li>Ultimat is made using non-toxic prime grade vinyl materials that are REACH and ROHS compliant</li></ul>",
+            "category": "Coil Construction",
+            "question": "When should I pick unbacked vs solid-backed Ultimat?",
+            "answer": "<p>Choose unbacked open-grid Ultimat for exposed exteriors, poolsides, and wet ramps where water should drain straight through. Choose solid-backed Ultimat where trapped soil must stay contained on the mat until shake-out cleaning.</p>",
             "open_by_default": true
           }
         },
         "faq_2": {
           "type": "faq_item",
           "settings": {
-            "category": "Maintenance",
-            "question": "Should I order Ultimat with or without borders?",
-            "answer": "<p>If you are placing the mat in a recessed matwell, choose the borderless option. If laying the mat loose on a flat floor, choose all-around bevelled borders to help reduce trip hazards, protect edges, and create a neat finish.</p>",
+            "category": "Borders & Fit",
+            "question": "Should I order Ultimat with bevelled borders or borderless?",
+            "answer": "<p>Select borderless edges when cutting to fit a recessed floor pit or matwell. Select all-around compressed bevelled borders for loose-lay flat floors to prevent edge curling and tripping.</p>",
             "open_by_default": false
           }
         },
         "faq_3": {
           "type": "faq_item",
           "settings": {
-            "category": "Durability",
-            "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
+            "category": "Door Clearance",
+            "question": "Will 12 mm vinyl coil clear standard doors and wheeled carts?",
+            "answer": "<p>Confirm at least 14 mm under-door clearance for surface-laid Ultimat (or install flush in a 12 mm matwell). Tapered vinyl borders support light trolley roll-over cleanly.</p>",
             "open_by_default": false
           }
         }
@@ -720,7 +720,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Practical answers on backed vs unbacked Ultimat coils, bordered vs matwell sizing, and care.",
+        "subheading": "Backed vs unbacked coil selection, recessed matwells, and hose-down care for Ultimat.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

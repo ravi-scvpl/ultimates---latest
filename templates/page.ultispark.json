@@ -41,12 +41,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hotel_27d897f0-a5de-4a61-8fec-68804284c009.png",
-            "title": "Hotels",
+            "title": "Boutique Hotel Lobbies",
             "tag": "",
-            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
-            "feature_1": "Lobby Entrances",
-            "feature_2": "Elegance Protection",
-            "feature_3": "High Traffic"
+            "description": "Subtle shimmer yarn texture elevates lobby stone interiors while tucking daily dust neatly inside patterned valleys.",
+            "feature_1": "Patterned Concealment",
+            "feature_2": "Subtle Texture",
+            "feature_3": "9 mm Pile"
           }
         },
         "location_cr3WAN": {
@@ -55,12 +55,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/corporate_bf286ff9-5a57-473c-ab2a-f46875c12bcb.png",
-            "title": "Corporate Offices",
+            "title": "Executive Boardroom Corridors",
             "tag": "",
-            "description": "Sleek, modern floor integration for executive foyers, elevators, and reception areas.",
-            "feature_1": "Executive Foyers",
-            "feature_2": "Noise Reduction",
-            "feature_3": "Anti-Slip"
+            "description": "Quiet tufted acoustic surface pairs cleanly with wood, carpet tile, and brushed-brass reception finishes.",
+            "feature_1": "Executive Palette",
+            "feature_2": "Acoustic Quiet",
+            "feature_3": "Flat Vinyl Edge"
           }
         },
         "location_iHYtRK": {
@@ -69,12 +69,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/retail_aecceeb6-fcce-479f-9edc-e002497be657.png",
-            "title": "Retail",
+            "title": "Luxury Jewellers & Showrooms",
             "tag": "",
-            "description": "Durable moisture trapping for storefronts and boutique retail entrances.",
-            "feature_1": "Storefronts",
-            "feature_2": "Dirt Trapping",
-            "feature_3": "Heavy Duty"
+            "description": "Maintains a crisp visual focal point inside upscale retail doorways without looking like utility industrial matting.",
+            "feature_1": "Boutique Finish",
+            "feature_2": "3.5 L/m² Hold",
+            "feature_3": "Anti-Slip Base"
           }
         },
         "location_BP7Cjk": {
@@ -83,12 +83,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hospital_2dedd6c0-86d8-48fd-9c7f-7795d1784f94.png",
-            "title": "Hospitals",
+            "title": "Dental & Private Wellness Suites",
             "tag": "",
-            "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
-            "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
-            "feature_3": "Wheelchair Safe"
+            "description": "Muted architectural charcoal, mocha, and grey palettes preserve calm clinical interiors while drying soles.",
+            "feature_1": "Low-Profile Fit",
+            "feature_2": "Dry Groove Vacuum",
+            "feature_3": "12 mm Borders"
           }
         },
         "location_G8zkmc": {
@@ -97,12 +97,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/school_c966640d-de7a-4b89-be52-ed431164249c.png",
-            "title": "Schools & Institutions",
+            "title": "Cultural Venues & Galleries",
             "tag": "",
-            "description": "Robust, high-durability protection engineered to withstand constant student activity.",
-            "feature_1": "High Durability",
-            "feature_2": "Scuff Resistant",
-            "feature_3": "Safe & Non-Slip"
+            "description": "Protects museum timber and gallery terrazzo quietly across public exhibition halls and member lounges.",
+            "feature_1": "Timber Floor Safe",
+            "feature_2": "High Dirt Hide",
+            "feature_3": "Custom Lengths"
           }
         },
         "location_JDKMgy": {
@@ -111,12 +111,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/high_traffic_6b5fea48-7d9a-4ddd-b411-30d8d07c890d.png",
-            "title": "High-Traffic Entrances",
+            "title": "Penthouse & Villa Lobbies",
             "tag": "",
-            "description": "Maximum debris retention and water absorption at main building access points.",
-            "feature_1": "Debris Control",
-            "feature_2": "Water Absorbing",
-            "feature_3": "24/7 Endurance"
+            "description": "Bespoke foyer cuts frame grand double timber doors cleanly with reinforced 12 mm perimeter framing.",
+            "feature_1": "Double-Door Sizes",
+            "feature_2": "Clean Perimeters",
+            "feature_3": "4 Colourways"
           }
         }
       },
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where It Performs",
-        "description": "<p>Tailored for luxury retail boutiques, architectural lobbies, corporate reception areas, and premium residences.</p>",
+        "title": "Where UltiSpark Architectural Mats Perform Best",
+        "description": "<p>Sculpted patterned bands deliver discreet interior dirt concealment inside design-led commercial spaces.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -206,7 +206,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After",
+        "title": "Before & After: Architectural Reception Protection",
         "description": "See how UltiSpark protects boutique timber, stone, and marble floors while elevating reception presentation.",
         "font_size": 100,
         "heading_size_desktop": 26,
@@ -352,7 +352,7 @@
         "table_title": "SPECIFICATIONS",
         "col_1_header": "",
         "col_2_header": "",
-        "swatches_title": "AVAILABLE COLORS",
+        "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
         "card_bg_color": "#ffffff",
@@ -370,25 +370,25 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Care & Cleaning Routine",
-        "description": "<p>Practical maintenance to keep UltiSpark performing reliably at busy entrances.</p>",
+        "title": "Preserving UltiSpark Pattern & Sheen",
+        "description": "<p>Keep sculpted geometric grooves free of compacted grit to protect boutique stone and wood interiors.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/ultispark_cleaning_image__converted.webp",
-        "box1_title": "Light & Quick Cleaning Process",
-        "box1_description": "",
+        "box1_title": "Directional Groove Vacuuming",
+        "box1_description": "Run a brush nozzle along patterned valleys twice weekly to remove dry surface dust cleanly.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
-        "box1_meta_1": "Time: 2-3 Mins",
+        "box1_meta_1": "Time: 2–3 Mins",
         "box1_meta_2": "Frequency: Weekly",
         "box2_badge": "",
         "box2_video": "shopify://files/videos/Ultispark.mp4",
         "box2_video_url": "",
-        "box2_title": "Deep Restoration & Cleaning",
-        "box2_description": "",
+        "box2_title": "Low-Moisture Carpet Extraction",
+        "box2_description": "Deep clean periodically with a damp extractor and neutral pH solution to refresh texture contrast.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
@@ -417,20 +417,20 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to Purchase?",
+        "title": "Bring Architectural Texture to Your Lobby",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ultispark_standard_converted.webp",
-        "card1_title": "STANDARD SIZES",
-        "card1_desc": "Explore available standard-size mats for immediate dispatch.",
+        "card1_title": "STANDARD RECEPTION SIZES",
+        "card1_desc": "Ready-cut sizes built for executive suites, designer boutiques, and hotel elevator foyers.",
         "card1_product": "",
         "card1_url": "",
         "card1_btn_label": "Explore Standard Sizes",
         "card2_image": "shopify://shop_images/made_to_measure.png",
-        "card2_title": "MADE TO MEASURE",
-        "card2_desc": "Customize to your exact size or custom architectural layout.",
+        "card2_title": "BESPOKE LOBBY RUNNERS",
+        "card2_desc": "Customise width, length, and colour tone to frame statement doorways and recessed wells.",
         "card2_product": "",
         "card2_url": "/pages/made-to-measure-mats",
-        "card2_btn_label": "Customize To Your Exact Size",
+        "card2_btn_label": "Customise Size Online",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
         "card_border_color": "#e5e7eb",
@@ -458,12 +458,12 @@
           "settings": {
             "product": "ulticlean-carpet-mat-1",
             "url": "",
-            "title": "UltiClean",
-            "tag": "Luxury Look",
-            "description": "Enhances modern office aesthetics with geometric texture.",
-            "feature_1": "Patterned Design",
-            "feature_2": "Medium Traffic",
-            "feature_3": "Easy Maintenance"
+            "title": "UltiClean Carpet Mat",
+            "tag": "Interior Finishing",
+            "description": "Soft polyamide cut-pile surface that catches lingering fine dust and damp footprints inside residential and office doors.",
+            "feature_1": "Fine Dust Lock",
+            "feature_2": "Soft Cut-Pile",
+            "feature_3": "Flush Vinyl Edges"
           }
         },
         "location_RBAK3t": {
@@ -471,12 +471,12 @@
           "settings": {
             "product": "ultimat-custom-size-heavy-duty-vinyl-entrance-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "title": "Ultimat Vinyl Loop Mat",
+            "tag": "Zone 1 Scraper",
+            "description": "Extruded vinyl spaghetti coils scrape coarse mud and gravel while letting grit fall deep beneath the walking surface.",
+            "feature_1": "Weatherproof Vinyl",
+            "feature_2": "Conceals Grit",
+            "feature_3": "Hose-Down Easy"
           }
         },
         "location_RpBt9K": {
@@ -484,12 +484,12 @@
           "settings": {
             "product": "ultizig-made-to-measure-barrier-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "title": "UltiZig Unbacked Drain Mat",
+            "tag": "Wet Areas",
+            "description": "Open Z-web drainage construction lets rainwater pass straight through around poolsides, decks, and open porches.",
+            "feature_1": "Instant Drainage",
+            "feature_2": "Barefoot & Boot Safe",
+            "feature_3": "UV Stabilised"
           }
         },
         "location_2": {
@@ -497,12 +497,12 @@
           "settings": {
             "product": "ultidure-custom-size-antislip-commercial-mat",
             "url": "",
-            "title": "Ultidure",
-            "tag": "",
-            "description": "Combines elegance with practical dirt trapping.",
-            "feature_1": "High Aesthetic",
-            "feature_2": "Non-Slip Grip",
-            "feature_3": "Floor Protection"
+            "title": "UltiDure Made-to-Measure",
+            "tag": "Custom Lobbies",
+            "description": "Bespoke high-traffic polyamide runner cut to fit long commercial foyers, lift lobbies, and main building corridors.",
+            "feature_1": "Custom Lengths",
+            "feature_2": "Machine Washable",
+            "feature_3": "High Moisture Hold"
           }
         }
       },
@@ -514,8 +514,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Explore Complementary Entrance Mats",
-        "description": "<p>Pair UltiSpark indoor reception matting with heavy outdoor barrier mats at building perimeters.</p>",
+        "title": "Match UltiSpark with Heavy Exterior Scrapers",
+        "description": "<p>Pair exterior barrier mats outdoors with UltiSpark inside the vestibule for seamless protection.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -539,27 +539,27 @@
         "faq_1": {
           "type": "faq_item",
           "settings": {
-            "category": "Custom Sizing",
-            "question": "Can I order a custom size mat?",
-            "answer": "<p>Yes. Contact our specification team or order custom Made-to-Measure sizes fitted for recessed matwells and boutique doorways.</p>",
+            "category": "Design & Texture",
+            "question": "How does UltiSpark balance subtle shimmer aesthetics with dirt trapping?",
+            "answer": "<p>Alternating multi-height patterned tufts tuck grit cleanly down into textured channels while keeping the upper visual surface crisp and tailored for hospitality and corporate lobbies.</p>",
             "open_by_default": true
           }
         },
         "faq_2": {
           "type": "faq_item",
           "settings": {
-            "category": "Maintenance",
-            "question": "How do I clean and maintain my barrier mat?",
-            "answer": "<p>Vacuum regularly to keep patterned grooves clear; for periodic deep cleaning, use hot-water extraction or gentle mild-soap washing and let dry fully.</p>",
+            "category": "Care & Cleaning",
+            "question": "Do patterned carpet valleys trap dirt hard to vacuum out?",
+            "answer": "<p>No—regular upright or canister vacuuming lifts dry dust smoothly from the channels, and periodic cold extraction restores full texture contrast.</p>",
             "open_by_default": false
           }
         },
         "faq_3": {
           "type": "faq_item",
           "settings": {
-            "category": "Durability",
-            "question": "What is the expected lifespan in high-traffic commercial areas?",
-            "answer": "<p>Designed for indoor commercial entrances and upscale lobbies, UltiSpark delivers years of crisp presentation with routine vacuuming.</p>",
+            "category": "Applications",
+            "question": "Where is UltiSpark most commonly specified?",
+            "answer": "<p>Interior hotel foyers, corporate boardroom corridors, jewellery and fashion boutiques, and upscale residential lobbies where presentation and dry flooring are equally critical.</p>",
             "open_by_default": false
           }
         }
@@ -579,7 +579,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Questions about custom architectural sizing, textured pattern performance, cleaning, and floor compatibility.",
+        "subheading": "Patterned multi-height tufts, bespoke architectural sizing, and lobby care for UltiSpark.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

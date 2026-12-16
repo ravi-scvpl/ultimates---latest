@@ -41,12 +41,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hotels.png",
-            "title": "Hotels",
+            "title": "Garden & Resort Walkways",
             "tag": "",
-            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
-            "feature_1": "Lobby Entrances",
-            "feature_2": "Elegance Protection",
-            "feature_3": "High Traffic"
+            "description": "Unbacked Z-channels let rainwater drain straight through on wet poolside stone decks and outdoor paths.",
+            "feature_1": "Instant Drainage",
+            "feature_2": "Non-Slip Compound",
+            "feature_3": "All-Weather PVC"
           }
         },
         "location_NL3VD6": {
@@ -55,12 +55,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/Corporate_4a07794f-1208-4eb4-8d28-3b0fc7302a54.png",
-            "title": "Corporate Offices",
+            "title": "Factory & Plant Entrances",
             "tag": "",
-            "description": "Sleek, modern floor integration for executive foyers, elevators, and reception areas.",
-            "feature_1": "Executive Foyers",
-            "feature_2": "Noise Reduction",
-            "feature_3": "Anti-Slip"
+            "description": "Rigid Z-blades shear heavy site mud and coarse stones from industrial boots before shopfloor doorways.",
+            "feature_1": "Boot Tread Scraper",
+            "feature_2": "Chemical Hardy",
+            "feature_3": "Easy Hose Wash"
           }
         },
         "location_gDCAnB": {
@@ -69,12 +69,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/retail.png",
-            "title": "Retail",
+            "title": "Covered Ramps & Loading Doors",
             "tag": "",
-            "description": "Durable moisture trapping for storefronts and boutique retail entrances.",
-            "feature_1": "Storefronts",
-            "feature_2": "Dirt Trapping",
-            "feature_3": "Heavy Duty"
+            "description": "Stable Z-web rib geometry prevents sliding beneath heavy hand trucks and pallet jacks on damp ramps.",
+            "feature_1": "Trolley Friendly",
+            "feature_2": "High Shear Grip",
+            "feature_3": "Bevelled Edges"
           }
         },
         "location_HppEKa": {
@@ -83,12 +83,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hospitals.png",
-            "title": "Hospitals",
+            "title": "Washdown & Locker Corridors",
             "tag": "",
-            "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
-            "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
-            "feature_3": "Wheelchair Safe"
+            "description": "Provides raised wet-floor footing above spilled water around commercial kitchens, locker rooms, and spas.",
+            "feature_1": "Raised Surface Grid",
+            "feature_2": "Washdown Fast",
+            "feature_3": "Drain-Through"
           }
         },
         "location_GTGGB8": {
@@ -97,12 +97,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/schools.png",
-            "title": "Schools & Institutions",
+            "title": "School & Sports Changing Doors",
             "tag": "",
-            "description": "Robust, high-durability protection engineered to withstand constant student activity.",
-            "feature_1": "High Durability",
-            "feature_2": "Scuff Resistant",
-            "feature_3": "Safe & Non-Slip"
+            "description": "Knocks off turf mud and wet grass cleanly at locker-room and stadium field access points.",
+            "feature_1": "Turf Mud Scraper",
+            "feature_2": "Open Web Rinse",
+            "feature_3": "Tough Vinyl"
           }
         },
         "location_jqe7HU": {
@@ -111,12 +111,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/high_traffic.png",
-            "title": "High-Traffic Entrances",
+            "title": "Outdoor Recessed Matwells",
             "tag": "",
-            "description": "Maximum debris retention and water absorption at main building access points.",
-            "feature_1": "Debris Control",
-            "feature_2": "Water Absorbing",
-            "feature_3": "24/7 Endurance"
+            "description": "Order borderless custom Z-web sheets trimmed flush into outdoor stone recesses for clean architectural drainage.",
+            "feature_1": "Custom Matwell Fit",
+            "feature_2": "Multi-Angle Scrape",
+            "feature_3": "Backed or Open"
           }
         }
       },
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where It Performs",
-        "description": "<p>Designed for active commercial main doors, outdoor ramps, industrial entryways, and wet zones.</p>",
+        "title": "Where UltiZig Z-Web Barriers Perform Best",
+        "description": "<p>Peaked Z-shaped chevron ribs scrape mud from every angle while open or backed builds suit wet and dry doors.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -218,7 +218,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After",
+        "title": "Before & After: Z-Web Drainage & Mud Scraping",
         "description": "See how UltiZig Z-web channels stop exterior mud, pebbles, and water before indoor floors.",
         "font_size": 100,
         "heading_size_desktop": 26,
@@ -355,7 +355,7 @@
         "table_title": "SPECIFICATIONS",
         "col_1_header": "",
         "col_2_header": "",
-        "swatches_title": "AVAILABLE COLORS",
+        "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
         "card_bg_color": "#ffffff",
@@ -373,30 +373,30 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Care & Cleaning Routine",
-        "description": "<p>Practical maintenance to keep UltiZig performing reliably at busy entrances.</p>",
+        "title": "UltiZig Fast-Drainage Care",
+        "description": "<p>Peaked Z-web ribs release packed mud cleanly when tapped dry or rinsed with a hose.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/ultizig_dry_cleaning_converted.webp",
-        "box1_title": "Light & Quick Cleaning Process",
-        "box1_description": "",
+        "box1_title": "Sweep or Flip Shake-Out",
+        "box1_description": "Lift the mat weekly and sweep or shake loose gravel dropped through Z-shaped channels.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
-        "box1_meta_1": "Time: 2-3 Mins",
+        "box1_meta_1": "Time: 2 Mins",
         "box1_meta_2": "Frequency: Weekly",
         "box2_badge": "",
         "box2_video": "shopify://files/videos/Ultizig_1.mp4",
         "box2_video_url": "",
-        "box2_title": "Deep Restoration & Cleaning",
-        "box2_description": "",
+        "box2_title": "Pressure Hose Flush",
+        "box2_description": "Flush front and back surfaces with clean water to clear Z-grooves; open-web models drain immediately.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
-        "box2_meta_1": "Time: 10 Mins",
-        "box2_meta_2": "Frequency: Monthly",
+        "box2_meta_1": "Time: 5–8 Mins",
+        "box2_meta_2": "Frequency: Bi-Weekly",
         "section_bg_color": "#f8f9fa",
         "card_bg_color": "#ffffff",
         "card_border_color": "#e9ecef",
@@ -420,19 +420,19 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to Purchase?",
+        "title": "Select Backed or Open-Drain UltiZig",
         "title_font_size": 26,
         "card1_image": "shopify://shop_images/ultizig_standard_converted.webp",
-        "card1_title": "STANDARD SIZES",
-        "card1_desc": "Explore available standard-size mats for immediate dispatch.",
+        "card1_title": "PRE-SIZED SCRAPER MATS",
+        "card1_desc": "Stocked heavy Z-web mats for patios, ramps, kitchens, and industrial entry doors.",
         "card1_product": "",
         "card1_url": "",
         "card1_btn_label": "Explore Standard Sizes",
-        "card2_title": "MADE TO MEASURE",
-        "card2_desc": "Customize to your exact size or custom architectural layout.",
+        "card2_title": "CUSTOM-CUT DRAINAGE MATS",
+        "card2_desc": "Specify exact backed or unbacked lengths, bordered edges, or borderless matwell cuts.",
         "card2_product": "",
         "card2_url": "/pages/made-to-measure-mats",
-        "card2_btn_label": "Customize To Your Exact Size",
+        "card2_btn_label": "Customise Size Online",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
         "card_border_color": "#e5e7eb",
@@ -460,12 +460,12 @@
           "settings": {
             "product": "ulticlean-carpet-mat-1",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "title": "UltiClean Carpet Mat",
+            "tag": "Interior Finishing",
+            "description": "Soft polyamide cut-pile surface that catches lingering fine dust and damp footprints inside residential and office doors.",
+            "feature_1": "Fine Dust Lock",
+            "feature_2": "Soft Cut-Pile",
+            "feature_3": "Flush Vinyl Edges"
           }
         },
         "location_w6ABDN": {
@@ -473,12 +473,12 @@
           "settings": {
             "product": "ultimat-custom-size-heavy-duty-vinyl-entrance-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "title": "Ultimat Vinyl Loop Mat",
+            "tag": "Zone 1 Scraper",
+            "description": "Extruded vinyl spaghetti coils scrape coarse mud and gravel while letting grit fall deep beneath the walking surface.",
+            "feature_1": "Weatherproof Vinyl",
+            "feature_2": "Conceals Grit",
+            "feature_3": "Hose-Down Easy"
           }
         },
         "location_1": {
@@ -487,12 +487,12 @@
             "product": "ulticlean-carpet-mat-1",
             "url": "",
             "image": "shopify://shop_images/floor_mat.png",
-            "title": "Commercial Entrances",
-            "tag": "Multi-angle",
-            "description": "Scrapes off mud and coarse soil regardless of entry direction.",
-            "feature_1": "Chevron Scraping",
-            "feature_2": "High Footfall",
-            "feature_3": "Easy Vacuuming"
+            "title": "UltiClean Carpet Mat",
+            "tag": "Interior Finishing",
+            "description": "Soft polyamide cut-pile surface that catches lingering fine dust and damp footprints inside residential and office doors.",
+            "feature_1": "Fine Dust Lock",
+            "feature_2": "Soft Cut-Pile",
+            "feature_3": "Flush Vinyl Edges"
           }
         },
         "location_2": {
@@ -501,12 +501,12 @@
             "product": "ultidure-anti-slip-commercial-floor-mat-charcoal",
             "url": "",
             "image": "shopify://shop_images/Recessed_UltiGrate_Aluminium_Mats.png",
-            "title": "Transit Corridors",
-            "tag": "",
-            "description": "Sturdy channel structure prevents soil tracking into main halls.",
-            "feature_1": "Soil Interception",
-            "feature_2": "Heavy Duty Base",
-            "feature_3": "Floor Safety"
+            "title": "UltiDure Charcoal Runner",
+            "tag": "Heavy Footfall",
+            "description": "High-twist PA 6.6 polyamide fibre on vulcanised nitrile rubber backing built for airports, corporate lifts, and hotel corridors.",
+            "feature_1": "PA 6.6 Endurance",
+            "feature_2": "Nitrile Rubber Base",
+            "feature_3": "Washable at 50°C"
           }
         }
       },
@@ -518,8 +518,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Explore Complementary Entrance Mats",
-        "description": "<p>Follow outdoor UltiZig Zone 1 barrier mats with indoor absorbent carpet mats to capture fine moisture.</p>",
+        "title": "Follow Z-Web Scraping with Indoor Drying",
+        "description": "<p>Combine UltiZig outside busy thresholds with absorbent interior carpet mats indoors.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -543,36 +543,36 @@
         "faq_1": {
           "type": "faq_item",
           "settings": {
-            "category": "Custom Sizing",
-            "question": "Why UltiZig?",
-            "answer": "<p>UltiZig uses peaked Z-shaped chevron ribs to scrape mud from multiple directions while letting dirt and water fall below the walking surface.</p>",
+            "category": "Tread Action",
+            "question": "Why does UltiZig use peaked Z-shaped chevron ribs?",
+            "answer": "<p>Unlike linear grooves that only scrape across traffic, peaked Z-blades attack mud and gravel from every angle as visitors step and turn across the entrance.</p>",
             "open_by_default": true
           }
         },
         "faq_2": {
           "type": "faq_item",
           "settings": {
-            "category": "Maintenance",
-            "question": "Which backing style do I select - UltiZig with backing or without backing?",
-            "answer": "<p>UltiZig unbacked is recommended for wet areas and other open areas where moisture and dirt can fall through to the floor and be cleaned or drained. Should you require dirt/moisture to remain trapped at the bottom of the mat for subsequent removal and cleaning, use UltiZig with backing.</p>",
+            "category": "Drainage Choice",
+            "question": "How do I decide between unbacked and vinyl-backed UltiZig?",
+            "answer": "<p>Select unbacked UltiZig for outdoor porches, showers, and decks where rainwater must drain straight through. Select vinyl-backed UltiZig indoors to keep swept grit off finished floors.</p>",
             "open_by_default": false
           }
         },
         "faq_item_YcHmTm": {
           "type": "faq_item",
           "settings": {
-            "category": "General",
-            "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
+            "category": "Border Options",
+            "question": "When should I choose bevelled borders vs borderless matwell cuts?",
+            "answer": "<p>Order all-around bevelled borders whenever laying UltiZig onto flat floors to create a smooth transition for carts and feet; choose borderless when dropping flush into a sunken pit.</p>",
             "open_by_default": false
           }
         },
         "faq_3": {
           "type": "faq_item",
           "settings": {
-            "category": "Durability",
-            "question": "Should I order with or without all-around borders?",
-            "answer": "<p>Choose borderless UltiZig when fitting into a recessed matwell. For flat surfaces, choose all-around bevelled borders to reduce trip hazards and finish the edges cleanly.</p>",
+            "category": "Slip Grip",
+            "question": "Does UltiZig stay stable in constantly wet washdown zones?",
+            "answer": "<p>Yes. Its dense PVC compound provides high wet traction underfoot while gripping flat concrete and tile surfaces reliably.</p>",
             "open_by_default": false
           }
         }
@@ -593,7 +593,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 26,
-        "subheading": "Guidance on backed vs unbacked UltiZig selection, bevelled borders, matwell sizing, and cleaning.",
+        "subheading": "Open-grid drainage vs vinyl backing, bevelled borders, and industrial safety for UltiZig.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

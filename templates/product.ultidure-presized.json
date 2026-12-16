@@ -135,13 +135,13 @@
             "font_size": 100,
             "icon_size": 100,
             "background": "background-modal",
-            "feature_title_1": "Color Options",
+            "feature_title_1": "Colour Options",
             "feature_icon_1": "palette",
-            "feature_text_1": "<p>Choose your mat color</p>",
+            "feature_text_1": "<p>Choose your mat colour</p>",
             "feature_link_1": "",
-            "feature_title_2": "Premium Product",
+            "feature_title_2": "Engineered Quality",
             "feature_icon_2": "star",
-            "feature_text_2": "<p>High-quality materials & finishing</p>",
+            "feature_text_2": "<p>Durable materials &amp; finish</p>",
             "feature_link_2": "",
             "feature_title_3": "Made in India",
             "feature_icon_3": "globe",
@@ -176,7 +176,7 @@
             "icon_1": "shield-check",
             "text_1": "No toxic chemicals used",
             "icon_2": "shield-check",
-            "text_2": "REACH and ROHS compliant",
+            "text_2": "REACH and RoHS compliant materials",
             "icon_3": "shield-check",
             "text_3": "100% machine washable",
             "icon_4": "shield-check",
@@ -203,7 +203,7 @@
           "settings": {
             "collapsible_content": true,
             "notes_title": "Shipping & Returns Policy",
-            "notes_text": "<p>Receive free standard shipping within India. We ship via Shiprocket and Delhivery. Dispatch times are 0 -7  days within India.</p><p>Ultimats is committed to delivering high quality products to our customers and we want you to be 100% happy with your online purchase.</p><p>We offer full refund within 7 days if the product does not meet quality standards or if you change your mind. The product should not be used or damaged.</p>",
+            "notes_text": "<p>Free standard shipping across India via Shiprocket and Delhivery. Dispatch and delivery typically take 0–7 working days within India.</p><p>Eligible ready-to-use pre-sized mats carry a 7-day return policy if unused, unwashed, and in original packaging.</p>",
             "page": "",
             "padding_top": 0,
             "padding_bottom": 0
@@ -230,9 +230,9 @@
           "settings": {
             "collapsible_content": true,
             "care_title": "",
-            "care_text_1": "Machine wash",
+            "care_text_1": "For light cleaning: vacuum with a brush attachment or shake off dry grit weekly",
             "care_icon_1": "washing-machine",
-            "care_text_2": "Add care detail",
+            "care_text_2": "For deep cleaning: machine wash up to 50°C with mild detergent and air-dry flat",
             "care_icon_2": "hands-bubbles",
             "care_text_3": "",
             "care_icon_3": "clothes-hanger",
@@ -364,7 +364,8 @@
         "background": "background-modal",
         "padding_top": 44,
         "padding_bottom": 44
-      }
+      },
+      "disabled": true
     },
     "product-recommendations": {
       "type": "product-recommendations",

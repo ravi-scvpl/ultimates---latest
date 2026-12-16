@@ -41,12 +41,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/ultiscrub.png",
-            "title": "Hotels & Hospitality",
+            "title": "Hotel Foyers & Dining",
             "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "description": "Scrapes light garden grit and blots damp footprints simultaneously at covered terrace and foyer doors.",
+            "feature_1": "Dual-Yarn Loops",
+            "feature_2": "Covered Entrances",
+            "feature_3": "Bevelled Grip"
           }
         },
         "location_1": {
@@ -55,12 +55,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/corporate_b04039c5-9a53-48be-b0e8-f9fddf1a716f.png",
-            "title": "Corporate Offices",
+            "title": "Office Park Vestibules",
             "tag": "",
-            "description": "Maintains corporate entryway aesthetic while locking moisture and fine dust particles.",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "description": "Combines Zones 1 and 2 in a compact single threshold where space limits installing two separate mats.",
+            "feature_1": "Single-Zone Combo",
+            "feature_2": "3.2 L/m² Retention",
+            "feature_3": "9 mm Height"
           }
         },
         "location_2": {
@@ -69,12 +69,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/commercial_foyer.png",
-            "title": "Commercial Foyers",
+            "title": "Residential Tower Lobbies",
             "tag": "High Traffic",
-            "description": "Protects interior flooring against daily intense footfall and shoe soil.",
-            "feature_1": "Heavy Scraping",
-            "feature_2": "High Durability",
-            "feature_3": "Non-Slip Grip"
+            "description": "Handles resident, delivery cart, and courier footfall smoothly with double-compressed non-curling borders.",
+            "feature_1": "Pressed Vinyl Edges",
+            "feature_2": "5 Colourways",
+            "feature_3": "Quick Hose Clean"
           }
         }
       },
@@ -85,8 +85,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Where UltiScrub Performs",
-        "description": "",
+        "title": "Where DualTread UltiScrub Performs Best",
+        "description": "<p>Alternating monofilament scraper and drying loops work smoothly across indoor-outdoor covered transitions.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -222,7 +222,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After",
+        "title": "Before & After: DualTread Scrape & Dry Action",
         "description": "Compare doorway cleanliness before and after installing DualTread scraper-dryer loop matting.",
         "font_size": 100,
         "heading_size_desktop": 26,
@@ -376,7 +376,7 @@
         "table_title": "SPECIFICATIONS",
         "col_1_header": "",
         "col_2_header": "",
-        "swatches_title": "AVAILABLE COLORS",
+        "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
         "card_bg_color": "#ffffff",
@@ -394,25 +394,25 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Care & Cleaning Routine",
-        "description": "<p>Practical maintenance to keep UltiScrub performing reliably at busy entrances.</p>",
+        "title": "Maintaining UltiScrub DualTread Loops",
+        "description": "<p>Combined scraping and absorbing loop rows release trapped dirt cleanly with weekly vacuuming and inclined rinsing.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/Ultiscrub_cleaning_converted.webp",
-        "box1_title": "For Light Cleaning",
-        "box1_description": "Dust-off dirt or vacuum regularly to remove collected dirt and debris.",
+        "box1_title": "Weekly Beat or Vacuum",
+        "box1_description": "Tap lightly or vacuum over DualTread loops to clear loose soil trapped between stiff bands.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
-        "box1_meta_1": "Time: 2-3 Mins",
+        "box1_meta_1": "Time: 2–3 Mins",
         "box1_meta_2": "Frequency: Weekly",
         "box2_badge": "",
         "box2_video": "shopify://files/videos/Ultiscrub.mp4",
         "box2_video_url": "",
-        "box2_title": "For Deep Cleaning",
-        "box2_description": "Hose-down dirt with water and soap. Leave at an incline for quick drying",
+        "box2_title": "Inclined Soap & Hose Rinse",
+        "box2_description": "Hose down with diluted mild detergent and prop at an angle so trapped water drains out cleanly.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
@@ -485,20 +485,20 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to Purchase?",
+        "title": "Configure UltiScrub for Commercial Doors",
         "title_font_size": 26,
         "card1_image": "shopify://shop_images/Ultiscrub_standard_converted.webp",
         "card1_title": "STANDARD SIZES",
-        "card1_desc": "Explore available standard-size mats for immediate dispatch and standard entrance dimensions.",
+        "card1_desc": "Stocked DualTread sizes suited to office lobbies, clinic entrances, and apartments.",
         "card1_product": "ultiscrub-made-to-measure-carpet-mat",
         "card1_url": "/products/ultiscrub-carpet-mat-1",
         "card1_btn_label": "Explore Standard Sizes",
         "card2_image": "shopify://shop_images/made_to_measure_1.jpg",
-        "card2_title": "MADE TO MEASURE",
-        "card2_desc": "Customize to your exact size, recessed mat well specs, or custom architectural layouts.",
+        "card2_title": "BESPOKE DIMENSIONS",
+        "card2_desc": "Cut to exact doorway or sunken matwell sizes with 12 mm pressed vinyl borders.",
         "card2_product": "",
         "card2_url": "/pages/made-to-measure-mats",
-        "card2_btn_label": "Customize To Your Exact Size",
+        "card2_btn_label": "Customise Size Online",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
         "card_border_color": "#e5e7eb",
@@ -526,12 +526,12 @@
           "settings": {
             "product": "ulticlean-carpet-mat-1",
             "url": "",
-            "title": "UltiClean",
-            "tag": "",
-            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "UltiClean Carpet Mat",
+            "tag": "Interior Finishing",
+            "description": "Soft polyamide cut-pile surface that catches lingering fine dust and damp footprints inside residential and office doors.",
+            "feature_1": "Fine Dust Lock",
+            "feature_2": "Soft Cut-Pile",
+            "feature_3": "Flush Vinyl Edges"
           }
         },
         "location_pX7bUM": {
@@ -539,12 +539,12 @@
           "settings": {
             "product": "ultidure-custom-size-antislip-commercial-mat",
             "url": "",
-            "title": "UltiDure",
-            "tag": "",
-            "description": "Sleek, modern floor integration for executive foyers, elevators, and reception areas.",
-            "feature_1": "Executive Foyers",
-            "feature_2": "Noise Reduction",
-            "feature_3": "Anti-Slip"
+            "title": "UltiDure Made-to-Measure",
+            "tag": "Custom Lobbies",
+            "description": "Bespoke high-traffic polyamide runner cut to fit long commercial foyers, lift lobbies, and main building corridors.",
+            "feature_1": "Custom Lengths",
+            "feature_2": "Machine Washable",
+            "feature_3": "High Moisture Hold"
           }
         },
         "location_Y66JHH": {
@@ -552,12 +552,12 @@
           "settings": {
             "product": "ultimat-custom-size-heavy-duty-vinyl-entrance-mat",
             "url": "",
-            "title": "Ultimat",
-            "tag": "",
-            "description": "Durable moisture trapping for storefronts and boutique retail entrances.",
-            "feature_1": "Storefronts",
-            "feature_2": "Dirt Trapping",
-            "feature_3": "Heavy Duty"
+            "title": "Ultimat Vinyl Loop Mat",
+            "tag": "Zone 1 Scraper",
+            "description": "Extruded vinyl spaghetti coils scrape coarse mud and gravel while letting grit fall deep beneath the walking surface.",
+            "feature_1": "Weatherproof Vinyl",
+            "feature_2": "Conceals Grit",
+            "feature_3": "Hose-Down Easy"
           }
         },
         "location_gm8YkM": {
@@ -565,12 +565,12 @@
           "settings": {
             "product": "ultiscrape-custom-size-entrance-mat",
             "url": "",
-            "title": "UltiScrape",
-            "tag": "Ideal Location",
-            "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
-            "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitisation",
-            "feature_3": "Wheelchair Safe"
+            "title": "UltiScrape Entrance Mat",
+            "tag": "Exterior Brush",
+            "description": "Stiff polypropylene bristles scour mud, sand, and stone grit off footwear in sheltered and exterior vestibules.",
+            "feature_1": "Stiff Polypropylene",
+            "feature_2": "3.5 L/m² Hold",
+            "feature_3": "Low 10 mm Profile"
           }
         },
         "location_terQfk": {
@@ -578,12 +578,12 @@
           "settings": {
             "product": "ultirake-made-to-measure-carpet-mat-for-entrances",
             "url": "",
-            "title": "UltiRake",
-            "tag": "",
-            "description": "Robust, high-durability protection engineered to withstand constant student activity.",
-            "feature_1": "High Durability",
-            "feature_2": "Scuff Resistant",
-            "feature_3": "Safe & Non-Slip"
+            "title": "UltiRake Ribbed Runner",
+            "tag": "Corridor Scraper",
+            "description": "Deep chevron-channelled polypropylene ribs scrape wet soles in directional corridors and busy retail aisles.",
+            "feature_1": "Ribbed Channels",
+            "feature_2": "Heavy Footfall",
+            "feature_3": "Vinyl Backing"
           }
         },
         "location_iegcxj": {
@@ -591,12 +591,12 @@
           "settings": {
             "product": "ultizig-custom-size-backed-barrier-mat",
             "url": "",
-            "title": "UltiZig",
-            "tag": "Ideal Location",
-            "description": "Maximum debris retention and water absorption at main building access points.",
-            "feature_1": "Debris Control",
-            "feature_2": "Water Absorbing",
-            "feature_3": "24/7 Endurance"
+            "title": "UltiZig Z-Web Barrier",
+            "tag": "Wet & Muddy Zones",
+            "description": "Multi-directional Z-web vinyl blades cut mud from shoe treads cleanly around external doors, ramps, and industrial access points.",
+            "feature_1": "Chevron Z-Blades",
+            "feature_2": "Open or Backed",
+            "feature_3": "Trolley Ready"
           }
         }
       },
@@ -612,7 +612,7 @@
       "settings": {
         "subtitle": "",
         "title": "Explore Complementary Entrance Mats",
-        "description": "<p>Combine UltiScrub with heavy outdoor scraper grates or interior luxury polyamide mats.</p>",
+        "description": "<p>Pair UltiScrub with heavy-duty exterior coils or fine luxury interior wipers across multi-door complexes.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -636,36 +636,36 @@
         "faq_1": {
           "type": "faq_item",
           "settings": {
-            "category": "Custom Sizing",
-            "question": "How does UltiScrub have a combined scraping and drying action?",
-            "answer": "<p>UltiScrub combines two yarn types in one looped pile: stiff monofilament scraping bands brush coarse dirt off shoes, while softer absorbent yarns trap moisture and fine dust.</p>",
+            "category": "Dual-Fibre Design",
+            "question": "How does UltiScrub combine scraping and drying in one mat?",
+            "answer": "<p>Its looped pile pairs coarse polypropylene monofilament rows that dislodge stubborn mud with finer absorbent yarn rows that soak moisture off wet soles.</p>",
             "open_by_default": true
           }
         },
         "faq_2": {
           "type": "faq_item",
           "settings": {
-            "category": "Maintenance",
-            "question": "Is UltiScrub easy to clean?",
-            "answer": "<p>Yes. Tap or vacuum for quick weekly cleaning, or hose down with clean water and mild detergent for a deep wash, then allow it to dry fully.</p>",
+            "category": "Cleaning",
+            "question": "Can UltiScrub handle wet hose washing in monsoon months?",
+            "answer": "<p>Yes. Both the polypropylene loops and solid prime vinyl backing resist rot and mildew—simply hose clean with neutral soap and prop upright to dry.</p>",
             "open_by_default": false
           }
         },
         "faq_item_T6ehhF": {
           "type": "faq_item",
           "settings": {
-            "category": "General",
-            "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
+            "category": "Roll-Over Profile",
+            "question": "Is UltiScrub suitable for wheeled luggage carts and wheelchairs?",
+            "answer": "<p>At 9 mm pile thickness with pressed bevelled borders, it supports light wheeled trolleys and wheelchairs smoothly; verify specific project matwell depth tolerances before fitting.</p>",
             "open_by_default": false
           }
         },
         "faq_3": {
           "type": "faq_item",
           "settings": {
-            "category": "Durability",
-            "question": "Why should a mat have borders?",
-            "answer": "<p>For applications other than a recess or matwell, all commercial mats should have all-around borders. UltiScrub is double-compressed with vinyl borders that help significantly reduce trip and fall accidents, increase mat longevity and are aesthetically more appealing, giving an overall neat and finished appearance.</p>",
+            "category": "Edge Borders",
+            "question": "Why should loose-lay mats have compressed 12 mm vinyl borders?",
+            "answer": "<p>Double-compressed perimeter borders weigh down the outer edge so it stays flat against stone or tile, preventing curled corners, frayed loops, and trip risks.</p>",
             "open_by_default": false
           }
         }
@@ -686,7 +686,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Answers on DualTread loop construction, cleaning, bordered vs matwell sizing, and accessibility guidelines.",
+        "subheading": "DualTread loop yarn construction, 9 mm low-profile clearance, and commercial border care.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

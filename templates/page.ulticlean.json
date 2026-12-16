@@ -41,12 +41,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hotel_9bdf6971-d3de-43d8-9f35-737270613914.png",
-            "title": "Hotels",
+            "title": "Boutique Hotel Suites",
             "tag": "",
-            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
-            "feature_1": "Lobby Entrances",
-            "feature_2": "Elegance Protection",
-            "feature_3": "High Traffic"
+            "description": "Soft plush texture frames suite doorways and inner corridors while blotting damp sole marks silently.",
+            "feature_1": "Quiet Underfoot",
+            "feature_2": "7 mm Door Fit",
+            "feature_3": "Double Borders"
           }
         },
         "location_hqe3Fw": {
@@ -55,12 +55,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/corporate_1.png",
-            "title": "Corporate Offices",
+            "title": "Executive Cabins & Offices",
             "tag": "",
-            "description": "Sleek, modern floor integration for executive foyers, elevators, and reception areas.",
-            "feature_1": "Executive Foyers",
-            "feature_2": "Noise Reduction",
-            "feature_3": "Anti-Slip"
+            "description": "Low-profile vinyl edges sit flush against hardwood and tile floors outside glass cabin doors and studios.",
+            "feature_1": "Flush 12 mm Edge",
+            "feature_2": "Fine Dust Lock",
+            "feature_3": "Compact Sizes"
           }
         },
         "location_BtRP3i": {
@@ -69,12 +69,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/residential.png",
-            "title": "Residential",
+            "title": "Apartments & Residences",
             "tag": "",
-            "description": "Durable moisture trapping for storefronts and boutique retail entrances.",
-            "feature_1": "Storefronts",
-            "feature_2": "Dirt Trapping",
-            "feature_3": "Heavy Duty"
+            "description": "Traps everyday street dust and rainy shoe dampness at flat entrances without obstructing narrow door sweeps.",
+            "feature_1": "Home Door Clearance",
+            "feature_2": "Anti-Slip Base",
+            "feature_3": "Gentle Wash"
           }
         },
         "location_V9bj9a": {
@@ -83,12 +83,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hospitals_eb73fc4b-7748-4592-bf7f-362b50d4979b.png",
-            "title": "Hospitals",
+            "title": "Wellness Clinics & Spas",
             "tag": "",
-            "description": "",
-            "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
-            "feature_3": "Wheelchair Safe"
+            "description": "Keeps indoor consulting suites and spa foyers dust-free with muted colours that blend into timber or stone.",
+            "feature_1": "Muted Finishes",
+            "feature_2": "3.5 L/m² Hold",
+            "feature_3": "Soft Pile"
           }
         },
         "location_rLAPdU": {
@@ -97,12 +97,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/institute_09042ca0-8c6f-4b3f-9392-20dd3e07850d.png",
-            "title": "Schools & Institutions",
+            "title": "Studios & Libraries",
             "tag": "",
-            "description": "Robust, high-durability protection engineered to withstand constant student activity.",
-            "feature_1": "High Durability",
-            "feature_2": "Scuff Resistant",
-            "feature_3": "Safe & Non-Slip"
+            "description": "Reduces tracked fine grit and footsteps noise inside quiet workspaces, galleries, and reading rooms.",
+            "feature_1": "Acoustic Softness",
+            "feature_2": "Non-Fray Borders",
+            "feature_3": "Easy Vacuum"
           }
         }
       },
@@ -116,8 +116,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where It Performs",
-        "description": "<p>Ideal for home front doors, executive office suites, apartment corridors, and indoor reception areas.</p>",
+        "title": "Where UltiClean Excels Indoors",
+        "description": "<p>Soft 7 mm cut-pile comfort designed to catch fine household dust and wet footprints cleanly indoors.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -203,7 +203,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After",
+        "title": "Before & After: Interior Dust & Spill Control",
         "description": "See how UltiClean locks fine dust and wet footprints away from interior marble, tile, and timber flooring.",
         "font_size": 100,
         "heading_size_desktop": 26,
@@ -349,7 +349,7 @@
         "table_title": "SPECIFICATIONS",
         "col_1_header": "",
         "col_2_header": "",
-        "swatches_title": "AVAILABLE COLORS",
+        "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
         "card_bg_color": "#ffffff",
@@ -367,25 +367,25 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Care & Cleaning Routine",
-        "description": "<p>Practical maintenance to keep UltiClean performing reliably at busy entrances.</p>",
+        "title": "Keeping UltiClean Soft & Fresh Indoors",
+        "description": "<p>Gentle care preserves plush interior cut-pile fibres while locking fine household dust away from timber and marble.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/ulticlean_cleaning.png",
-        "box1_title": "Light & Quick Cleaning Process",
-        "box1_description": "",
+        "box1_title": "Gentle Suction Vacuuming",
+        "box1_description": "Vacuum once or twice weekly along the pile direction to lift fine household dust and grit.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
-        "box1_meta_1": "Time: 2-3 Mins",
+        "box1_meta_1": "Time: 2 Mins",
         "box1_meta_2": "Frequency: Weekly",
         "box2_badge": "",
         "box2_video": "shopify://files/videos/Person_washing_mat_with_water_20261008114902.mp4",
         "box2_video_url": "",
-        "box2_title": "Deep Restoration & Cleaning",
-        "box2_description": "",
+        "box2_title": "Cold Mild-Soap Wash & Flat Dry",
+        "box2_description": "Rinse gently with cool water and mild soap, squeeze excess water, and dry flat away from direct glare.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
@@ -414,20 +414,20 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to Purchase?",
+        "title": "Bring UltiClean Inside Your Entryway",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ulticlean_standard.avif",
-        "card1_title": "STANDARD SIZES",
-        "card1_desc": "Explore available standard-size mats for immediate dispatch.",
+        "card1_title": "HOME & OFFICE SIZES",
+        "card1_desc": "Compact indoor sizes designed to sit cleanly behind apartment doors and office suites.",
         "card1_product": "ulticlean-carpet-mat-1",
         "card1_url": "/products/ulticlean-carpet-mat-1",
-        "card1_btn_label": "Explore Standard Sizes",
+        "card1_btn_label": "Shop Ready Sizes",
         "card2_image": "shopify://shop_images/made_to_measure.png",
-        "card2_title": "MADE TO MEASURE",
-        "card2_desc": "Customize to your exact size or custom architectural layout.",
+        "card2_title": "TAILORED FOYER SIZES",
+        "card2_desc": "Customise length and width to fit reception desks, inner vestibules, or bedroom suites.",
         "card2_product": "",
         "card2_url": "/pages/made-to-measure-mats",
-        "card2_btn_label": "Customize To Your Exact Size",
+        "card2_btn_label": "Customise Size Online",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
         "card_border_color": "#e5e7eb",
@@ -455,12 +455,12 @@
           "settings": {
             "product": "ultidure-anti-slip-commercial-floor-mat-charcoal",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "UltiDure Charcoal Runner",
+            "tag": "Heavy Footfall",
+            "description": "High-twist PA 6.6 polyamide fibre on vulcanised nitrile rubber backing built for airports, corporate lifts, and hotel corridors.",
+            "feature_1": "PA 6.6 Endurance",
+            "feature_2": "Nitrile Rubber Base",
+            "feature_3": "Washable at 50°C"
           }
         },
         "location_XwPKwc": {
@@ -468,12 +468,12 @@
           "settings": {
             "product": "ultimat-custom-size-heavy-duty-vinyl-entrance-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "Ultimat Vinyl Loop Mat",
+            "tag": "Zone 1 Scraper",
+            "description": "Extruded vinyl spaghetti coils scrape coarse mud and gravel while letting grit fall deep beneath the walking surface.",
+            "feature_1": "Weatherproof Vinyl",
+            "feature_2": "Conceals Grit",
+            "feature_3": "Hose-Down Easy"
           }
         },
         "location_enPwkp": {
@@ -481,12 +481,12 @@
           "settings": {
             "product": "ultirake-made-to-measure-carpet-mat-for-entrances",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "UltiRake Ribbed Runner",
+            "tag": "Corridor Scraper",
+            "description": "Deep chevron-channelled polypropylene ribs scrape wet soles in directional corridors and busy retail aisles.",
+            "feature_1": "Ribbed Channels",
+            "feature_2": "Heavy Footfall",
+            "feature_3": "Vinyl Backing"
           }
         },
         "location_ynHELG": {
@@ -494,12 +494,12 @@
           "settings": {
             "product": "ultiscrub-made-to-measure-carpet-mat",
             "url": "",
-            "title": "",
-            "tag": "",
-            "description": "",
-            "feature_1": "",
-            "feature_2": "",
-            "feature_3": ""
+            "title": "UltiScrub DualTread Mat",
+            "tag": "Scrape & Dry",
+            "description": "Alternating coarse monofilament and absorbent loop bands handle both mud scraping and rapid indoor shoe drying.",
+            "feature_1": "Dual-Yarn Loop",
+            "feature_2": "Non-Slip Vinyl",
+            "feature_3": "12 mm Borders"
           }
         }
       },
@@ -511,8 +511,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Explore Complementary Entrance Mats",
-        "description": "<p>Combine UltiClean indoors with heavy-duty exterior scraper mats for complete entrance protection.</p>",
+        "title": "Step Up Entrance Defence Before Indoors",
+        "description": "<p>Place a rugged outdoor scraper mat outside your main door so UltiClean keeps interior floors spotless.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -536,27 +536,27 @@
         "faq_1": {
           "type": "faq_item",
           "settings": {
-            "category": "Custom Sizing",
-            "question": "Can I order a custom size mat?",
-            "answer": "<p>Yes. UltiClean is available in both ready-to-use standard sizes and Made-to-Measure dimensions tailored to your doorway width and length.</p>",
+            "category": "Door Clearance",
+            "question": "Will UltiClean clear tight apartment and cabin doors?",
+            "answer": "<p>Yes. At just 7 mm total height with low double-compressed vinyl edges, UltiClean fits smoothly beneath most low-clearance indoor doors without catching.</p>",
             "open_by_default": true
           }
         },
         "faq_2": {
           "type": "faq_item",
           "settings": {
-            "category": "Maintenance",
-            "question": "How do I clean and maintain my barrier mat?",
-            "answer": "<p>Vacuum regularly to remove dry dust. For deeper washes, rinse with cold or lukewarm water and mild soap, then allow the mat to dry completely.</p>",
+            "category": "Placement",
+            "question": "Is UltiClean designed for indoor or outdoor thresholds?",
+            "answer": "<p>UltiClean is an indoor fine-dust and moisture-absorbing mat best placed inside home foyers, hotel corridors, and executive receptions after an outdoor scraper mat.</p>",
             "open_by_default": false
           }
         },
         "faq_3": {
           "type": "faq_item",
           "settings": {
-            "category": "Durability",
-            "question": "What is the expected lifespan in high-traffic commercial areas?",
-            "answer": "<p>Built for residential doorways and light-to-medium commercial corridors, UltiClean delivers years of reliable performance with routine vacuuming and washing.</p>",
+            "category": "Maintenance",
+            "question": "How do I wash soft UltiClean fibres without matting the pile?",
+            "answer": "<p>Vacuum regularly for dry dust, then rinse periodically with cool water and neutral soap—avoid stiff wire brushes or high-temperature drying to preserve its plush texture.</p>",
             "open_by_default": false
           }
         }
@@ -576,7 +576,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Answers to common questions about custom sizing, indoor floor care, and lead times for UltiClean.",
+        "subheading": "Answers on low 7 mm door clearance, plush dust control, and indoor care for UltiClean.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

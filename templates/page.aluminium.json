@@ -44,10 +44,10 @@
             "image": "shopify://shop_images/Emaar_UltiGrate_36978cfd-c9f8-4f23-b187-e78477189adf.jpg",
             "title": "Airports & Railway Terminals",
             "tag": "Max Traffic",
-            "description": "Supports heavy rolling luggage, wheelchairs, and trolley traffic seamlessly.",
-            "feature_1": "600kg Load Rating",
-            "feature_2": "10M Traffic Rating",
-            "feature_3": "ADA Compliant"
+            "description": "High-strength 6063-T6 rails handle continuous luggage trolleys, prams, and up to 10M annual passenger crossings.",
+            "feature_1": "600 kg Load Rating",
+            "feature_2": "Stainless Cables",
+            "feature_3": "5-Year Frame Warranty"
           }
         },
         "location_RqyKa4": {
@@ -56,12 +56,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/UltiGrate_Woman_in_Heels.png",
-            "title": "corporate",
+            "title": "Corporate Headquarters",
             "tag": "",
-            "description": "Maintains luxury foyer aesthetic while protecting floor surface from high guest footfall.",
-            "feature_1": "Luxury Aesthetic",
-            "feature_2": "High Footfall",
-            "feature_3": "Quick Maintenance"
+            "description": "Custom-cut recessed frames sit flush with lobby granite across curved glass facades and revolving-door zones.",
+            "feature_1": "Flush Pit Profile",
+            "feature_2": "Revolving Door Fit",
+            "feature_3": "Modular Infills"
           }
         },
         "location_2": {
@@ -70,12 +70,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/UltiGrate_Mall_Entry.png",
-            "title": "Shopping Malls & Commercial Towers",
+            "title": "Shopping Malls & Hospitals",
             "tag": "Architectural Recessed",
-            "description": "Sits flush with entrance floor finishes for luxury architectural lobbies.",
-            "feature_1": "Flush Matwell Installation",
-            "feature_2": "Replaceable Infill Strips",
-            "feature_3": "5-Year Warranty"
+            "description": "Replaceable brush, serrated rubber, and polyamide infill strips support rapid maintenance without removing the grid.",
+            "feature_1": "Roll-Up Pit Clean",
+            "feature_2": "Replaceable Strips",
+            "feature_3": "Mixed Zone Infills"
           }
         }
       },
@@ -86,8 +86,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Where It Performs",
-        "description": "<p>Built for high-capacity transport hubs, commercial towers, hospitals, and shopping centres.</p>",
+        "title": "Where UltiGrate Aluminium Systems Excel",
+        "description": "<p>Engineered 6063-T6 extruded aluminium profiles built for recessed floor pits, revolving doors, and 600 kg trolley loads.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -207,7 +207,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After",
+        "title": "Before & After: Recessed Aluminium Grate Systems",
         "description": "Compare lobby floor cleanliness before and after installing UltiGrate recessed aluminium entrance grates.",
         "font_size": 100,
         "label_before": "Before",
@@ -229,7 +229,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Material",
-            "value": "Anodized Aluminium 6063T6"
+            "value": "Anodised Aluminium 6063-T6"
           }
         },
         "spec_2": {
@@ -313,7 +313,7 @@
         "layout_position": "specs_first",
         "image": "shopify://shop_images/UltiGrate_Welcome.png",
         "table_title": "SPECIFICATIONS",
-        "swatches_title": "AVAILABLE INFILL COLORS",
+        "swatches_title": "AVAILABLE INFILL COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
         "card_bg_color": "#ffffff",
@@ -331,29 +331,29 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Care & Cleaning Routine",
-        "description": "<p>Practical maintenance to keep UltiGrate performing reliably at busy entrances.</p>",
+        "title": "Roll-Up Matwell & Infill Maintenance",
+        "description": "<p>Linked stainless-cable grates roll aside easily so facility teams can vacuum recessed pits and service strips individually.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
         "box1_video": "shopify://files/videos/dry cleaning.mp4",
         "box1_video_url": "",
-        "box1_title": "Light & Quick Cleaning Process",
-        "box1_description": "",
+        "box1_title": "Daily Infill Surface Vacuuming",
+        "box1_description": "Vacuum brush, rubber, and carpet infill rows on-site each day to clear dry grit from the rails.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
-        "box1_meta_1": "Time: 2-3 Mins",
-        "box1_meta_2": "Frequency: Weekly",
+        "box1_meta_1": "Time: 3 Mins",
+        "box1_meta_2": "Frequency: Daily / Weekly",
         "box2_badge": "",
         "box2_video": "shopify://files/videos/Person_washing_mat_with_water_20261008114902.mp4",
         "box2_video_url": "",
-        "box2_title": "Matwell Vacuum & Roll-Up Clean",
-        "box2_description": "",
+        "box2_title": "Roll-Up Matwell Pit Clean",
+        "box2_description": "Roll back linked aluminium grates monthly to sweep and vacuum the recessed pit cleanly.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
-        "box2_meta_1": "Time: 10 Mins",
+        "box2_meta_1": "Time: 10–15 Mins",
         "box2_meta_2": "Frequency: Monthly",
         "section_bg_color": "#f8f9fa",
         "card_bg_color": "#ffffff",
@@ -378,20 +378,20 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to Purchase?",
+        "title": "Specify UltiGrate for Your Project",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/aluminiummats.png",
-        "card1_title": "STANDARD SIZES",
-        "card1_desc": "Explore available standard-size mats for immediate dispatch.",
+        "card1_title": "STANDARD PROFILE KITS",
+        "card1_desc": "Explore 10 mm and 14 mm extruded aluminium assemblies with carpet, rubber, or brush strips.",
         "card1_product": "",
         "card1_url": "",
-        "card1_btn_label": "Explore Standard Sizes",
+        "card1_btn_label": "Explore Specifications",
         "card2_image": "shopify://shop_images/made_to_measure.png",
-        "card2_title": "MADE TO MEASURE",
-        "card2_desc": "Customize to your exact size or custom architectural matwell specs.",
+        "card2_title": "ARCHITECTURAL CUSTOM FIT",
+        "card2_desc": "Fabricated to match irregular lobby angles, revolving-door arcs, and exact matwell pit depths.",
         "card2_product": "",
         "card2_url": "/pages/made-to-measure-mats",
-        "card2_btn_label": "Customize To Your Exact Size",
+        "card2_btn_label": "Request Custom Cut",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
         "card_border_color": "#e5e7eb",
@@ -419,12 +419,12 @@
           "settings": {
             "product": "ultidure-custom-size-antislip-commercial-mat",
             "url": "",
-            "title": "UltiDure",
-            "tag": "",
-            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
-            "feature_1": "Lobby Entrances",
-            "feature_2": "Elegance Protection",
-            "feature_3": "High Traffic"
+            "title": "UltiDure Made-to-Measure",
+            "tag": "Custom Lobbies",
+            "description": "Bespoke high-traffic polyamide runner cut to fit long commercial foyers, lift lobbies, and main building corridors.",
+            "feature_1": "Custom Lengths",
+            "feature_2": "Machine Washable",
+            "feature_3": "High Moisture Hold"
           }
         },
         "location_tLHc6L": {
@@ -432,12 +432,12 @@
           "settings": {
             "product": "ultimat-custom-size-heavy-duty-vinyl-entrance-mat",
             "url": "",
-            "title": "Ultimat Heavy",
-            "tag": "",
-            "description": "Sleek, modern floor integration for executive foyers, elevators, and reception areas.",
-            "feature_1": "Executive Foyers",
-            "feature_2": "Noise Reduction",
-            "feature_3": "Anti-Slip"
+            "title": "Ultimat Vinyl Loop Mat",
+            "tag": "Zone 1 Scraper",
+            "description": "Extruded vinyl spaghetti coils scrape coarse mud and gravel while letting grit fall deep beneath the walking surface.",
+            "feature_1": "Weatherproof Vinyl",
+            "feature_2": "Conceals Grit",
+            "feature_3": "Hose-Down Easy"
           }
         },
         "location_aXxWih": {
@@ -445,12 +445,12 @@
           "settings": {
             "product": "ulticlean-carpet-mat-1",
             "url": "",
-            "title": "UltiClean",
-            "tag": "",
-            "description": "Durable moisture trapping for storefronts and boutique retail entrances.",
-            "feature_1": "Storefronts",
-            "feature_2": "Dirt Trapping",
-            "feature_3": "Heavy Duty"
+            "title": "UltiClean Carpet Mat",
+            "tag": "Interior Finishing",
+            "description": "Soft polyamide cut-pile surface that catches lingering fine dust and damp footprints inside residential and office doors.",
+            "feature_1": "Fine Dust Lock",
+            "feature_2": "Soft Cut-Pile",
+            "feature_3": "Flush Vinyl Edges"
           }
         },
         "location_MQ8b8j": {
@@ -458,12 +458,12 @@
           "settings": {
             "product": "ultirake-made-to-measure-carpet-mat-for-entrances",
             "url": "",
-            "title": "UltiRake",
-            "tag": "",
-            "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
-            "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitisation",
-            "feature_3": "Wheelchair Safe"
+            "title": "UltiRake Ribbed Runner",
+            "tag": "Corridor Scraper",
+            "description": "Deep chevron-channelled polypropylene ribs scrape wet soles in directional corridors and busy retail aisles.",
+            "feature_1": "Ribbed Channels",
+            "feature_2": "Heavy Footfall",
+            "feature_3": "Vinyl Backing"
           }
         }
       },
@@ -476,8 +476,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Explore Complementary Entrance Mats",
-        "description": "<p>Pair UltiGrate with interior barrier and carpet mats across secondary zones.</p>",
+        "title": "Integrate Secondary Zone Matting Indoors",
+        "description": "<p>Combine UltiGrate outer entrance grids with fine interior dust-control carpets further along your lobby concourse.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -501,36 +501,36 @@
         "faq_1": {
           "type": "faq_item",
           "settings": {
-            "category": "Custom Sizing",
-            "question": "Do I need an aluminium mat product?",
-            "answer": "<p>Aluminium floormats stand out as being at the top of the pyramid when it comes to floor matting systems. They are highly functional first stage dirt-barriers at high-traffic entrances, are low-maintenance and offer premium aesthetics with the longest durability. So if these advantages are what you are looking for, UltiGrate Aluminium Matting System may just be right for you.<br/><br/></p>",
+            "category": "Specification",
+            "question": "When does a building require an extruded aluminium entrance grate?",
+            "answer": "<p>Specify UltiGrate in airports, hospitals, shopping centres, and corporate headquarters experiencing continuous pedestrian volumes and heavy rolling loads (up to 600 kg trolley traffic) where soft mats alone wear prematurely.</p>",
             "open_by_default": true
           }
         },
         "faq_2": {
           "type": "faq_item",
           "settings": {
-            "category": "Maintenance",
-            "question": "What benefits can I expect from Aluminium Matting?",
-            "answer": "<p>Top benefits of installing the UltiGrate aluminium entrance matting system: 1. Protects stone, tile, and timber floor coverings from premature wear. 2. Traps grit and moisture at the threshold to support slip safety and reduce daily cleaning time. 3. Delivers a durable architectural finish suited to busy entrances.</p>",
+            "category": "Installation Options",
+            "question": "Can UltiGrate be installed without chiselling a sunken concrete matwell?",
+            "answer": "<p>Yes. Alongside recessed T-frame installations for 10 mm and 15 mm floor pits, we supply bevelled surface-mounted ramp frames for retrofitting onto finished lobby floors.</p>",
             "open_by_default": false
           }
         },
         "faq_item_gBwhY9": {
           "type": "faq_item",
           "settings": {
-            "category": "General",
-            "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
+            "category": "Infill Mixing",
+            "question": "Can carpet, serrated rubber, and brush strips be combined in one grate?",
+            "answer": "<p>Yes. Facility teams commonly alternate stiff nylon brush or rubber scraper strips at the outer threshold with moisture-absorbing polyamide carpet strips toward the interior edge.</p>",
             "open_by_default": false
           }
         },
         "faq_3": {
           "type": "faq_item",
           "settings": {
-            "category": "Durability",
-            "question": "Do I need to replace the entire aluminium grate when the infills wear out?",
-            "answer": "<p>No. UltiGrate infills can be replaced individually within the existing anodised aluminium rails, extending system service life without replacing the structural frame.</p>",
+            "category": "Lifecycle Value",
+            "question": "Do worn carpet or brush strips require replacing the whole aluminium mat?",
+            "answer": "<p>No. Worn infill strips slide out and can be refurbished independently while retaining the structural anodised aluminium chassis and stainless steel tension cables.</p>",
             "open_by_default": false
           }
         }
@@ -551,7 +551,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Answers to common questions about aluminium grate specification, matwell installation, replaceable infills, and maintenance.",
+        "subheading": "6063-T6 alloy load ratings, recessed pit depth vs surface ramp frames, and replaceable infills.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,
