@@ -75,8 +75,7 @@
     },
     "media_with_text_f6VaAm": {
       "settings": {
-        "image": "shopify://shop_images/Ronit_Final_Behind_Table_M2M.png",
-        "video": null
+        "image": "shopify://shop_images/Ronit_Final_Behind_Table_M2M.png"
       },
       "blocks": {}
     },
@@ -114,6 +113,12 @@
     "contact_form_AVk38w": {
       "disabled": true,
       "settings": {},
+      "blocks": {}
+    },
+    "media_grid_PtbLcK": {
+      "settings": {
+        "text": "Choose a mat product below to configure exact dimensions, borders, and finish."
+      },
       "blocks": {}
     }
   },
