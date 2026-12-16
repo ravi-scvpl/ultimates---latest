@@ -62,7 +62,7 @@
     },
     "custom_liquid_dxgTA": {
       "type": "custom-liquid",
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "custom_liquid": "<style>\n  .custom-cta-section {\n    padding: 36px 20px;\n    max-width: 1000px;\n    margin: auto;\n    color: #333;\n    background-color: #fafafa;\n    border-radius: 12px;\n    line-height: 1.7;\n    text-align: center;\n  }\n  .custom-cta-section h2 {\n    color: #000;\n    font-size: 24px;\n    margin-bottom: 12px;\n  }\n  .custom-cta-section p {\n    font-size: 16px;\n    margin-bottom: 18px;\n  }\n  .custom-cta-section a {\n    display: inline-block;\n    background-color: #000;\n    color: #fff;\n    padding: 12px 24px;\n    border-radius: 6px;\n    font-weight: 600;\n    text-decoration: none;\n  }\n</style>\n<div class=\"custom-cta-section\">\n  <h2>Planning a Multi-Doorway or Recessed Project?</h2>\n  <p>Send us your doorway measurements or architectural drawings for tailored matting samples and a formal quotation.</p>\n  <a href=\"/pages/contact\">Request a Custom Consultation</a>\n</div>",
         "header-1b57e902cdd8255b9d15a954965620ef": null,
