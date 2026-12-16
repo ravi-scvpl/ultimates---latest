@@ -81,6 +81,13 @@
           "settings": {
             "feature_3": "Easy Hose-Down"
           }
+        },
+        "location_gm8YkM": {
+          "settings": {
+            "feature_1": "Stiff Brush-like Fibers",
+            "feature_2": "Dirt-scraper",
+            "feature_3": "Low 9 mm Profile"
+          }
         }
       }
     },
