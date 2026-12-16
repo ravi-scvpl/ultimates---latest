@@ -12,5 +12,28 @@
     "market": "in"
   },
   "parent": "page.ultiscrub.json",
-  "sections": {}
+  "sections": {
+    "catalog_where_it_performs_main": {
+      "settings": {
+        "title": "Where UltiScrub Performs Best",
+        "description": ""
+      },
+      "blocks": {
+        "location_gCXtbU": {
+          "settings": {
+            "title": "Hospitality Entryways",
+            "description": "Scrapes light garden grit and blots damp footprints simultaneously at covered terrace and foyer doors.",
+            "feature_2": "Scrapes & Retains",
+            "feature_3": "Bevelled Grip"
+          }
+        }
+      }
+    },
+    "promise_slider_main": {
+      "settings": {
+        "description": "<p>Alternatiing dual-stiffness looped fibres pair active grit scraping with moisture retention in one heavy-duty mat.</p>"
+      },
+      "blocks": {}
+    }
+  }
 }

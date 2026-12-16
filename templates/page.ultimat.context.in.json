@@ -12,5 +12,12 @@
     "market": "in"
   },
   "parent": "page.ultimat.json",
-  "sections": {}
+  "sections": {
+    "catalog_hero_main": {
+      "settings": {
+        "description": "<p>Heavy-duty vinyl looped barrier matting for high-traffic entrances, walkways and exterior zones.</p>"
+      },
+      "blocks": {}
+    }
+  }
 }
