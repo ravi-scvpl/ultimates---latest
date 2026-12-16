@@ -24,12 +24,14 @@
             "title": "Hospitality Entryways",
             "description": "Scrapes light garden grit and blots damp footprints simultaneously at covered terrace and foyer doors.",
             "feature_2": "Scrapes & Retains",
-            "feature_3": "Bevelled Grip"
+            "feature_3": "Bevelled Grip",
+            "tag": "High Traffic"
           }
         },
         "location_1": {
           "settings": {
-            "feature_2": "3.2 L/m² Moisture Retention"
+            "feature_2": "3.2 L/m² Moisture Retention",
+            "tag": "High Traffic"
           }
         },
         "location_2": {
