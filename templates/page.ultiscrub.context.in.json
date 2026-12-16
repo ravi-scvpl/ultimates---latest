@@ -54,6 +54,12 @@
         "box2_description": "Hose down with diluted mild detergent and prop at an angle to drain-off and dry."
       },
       "blocks": {}
+    },
+    "catalog_purchase_cta_main": {
+      "settings": {
+        "card2_desc": "Custom-built to exact doorway or sunken matwell sizes with all-around vinyl borders."
+      },
+      "blocks": {}
     }
   }
 }
