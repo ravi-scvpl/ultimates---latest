@@ -119,7 +119,12 @@
       "settings": {
         "text": "Choose a mat product below to configure exact dimensions, borders, and finish."
       },
-      "blocks": {}
+      "blocks": {
+        "media_HhBAdx": {
+          "disabled": true,
+          "settings": {}
+        }
+      }
     }
   },
   "order": [
