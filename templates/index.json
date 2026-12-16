@@ -17,6 +17,7 @@
           "settings": {
             "badge": "",
             "title": "Welcome to Ultimats",
+            "heading_tag": "h2",
             "font_size": 93,
             "font_type": "heading-font"
           }
@@ -92,7 +93,7 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/RESIDENTIAL_converted.webp",
-            "card_title": "Floor Mats for Your Home",
+            "card_title": "Mats for Homes",
             "link": "shopify://collections/shop-floormats",
             "background": "#565658",
             "text_color": "#ffffff"
@@ -189,6 +190,7 @@
       ],
       "settings": {
         "title": "Made-to-Measure Floor Mats",
+        "heading_tag": "h1",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
         "text": "Choose your style, colour, and dimensions. Order a floor mat crafted to fit your entrance.",
@@ -198,8 +200,7 @@
         "color_text": "primary-text-1",
         "layout": "right",
         "padding_top": 30,
-        "padding_bottom": 30,
-        "heading_tag": "h1"
+        "padding_bottom": 30
       }
     },
     "three_layer_new": {
@@ -513,6 +514,7 @@
       "name": "t:sections.media-grid.name",
       "settings": {
         "title": "UltiScrape",
+        "heading_tag": "h2",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
         "text": "Heavy-Duty Outdoor Mats That Scrape Away Dirt",
@@ -633,6 +635,7 @@
           "settings": {
             "badge": "",
             "title": "UltiDure",
+            "heading_tag": "h2",
             "font_size": 80,
             "font_type": "heading-font"
           }
@@ -921,6 +924,7 @@
       "name": "t:sections.media-grid.name",
       "settings": {
         "title": "UltiDure",
+        "heading_tag": "h2",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
         "text": "Premium All-Terrain Commercial Floor Mats",
@@ -1241,6 +1245,7 @@
     },
     "featured_blog_qWdxAQ": {
       "type": "featured-blog",
+      "disabled": true,
       "name": "t:sections.featured-blog.presets.name",
       "settings": {
         "title": "Blog posts",
@@ -1260,8 +1265,7 @@
         "show_view_all": true,
         "padding_top": 44,
         "padding_bottom": 44
-      },
-      "disabled": true
+      }
     },
     "multicolumn_BTtBaV": {
       "type": "multicolumn",
