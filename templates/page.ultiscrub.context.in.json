@@ -104,6 +104,11 @@
           "settings": {
             "value": "11 mm"
           }
+        },
+        "spec_4": {
+          "settings": {
+            "value": "4.50 L/m²"
+          }
         }
       }
     },
