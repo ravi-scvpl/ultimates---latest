@@ -26,6 +26,17 @@
             "feature_2": "Scrapes & Retains",
             "feature_3": "Bevelled Grip"
           }
+        },
+        "location_1": {
+          "settings": {
+            "feature_2": "3.2 L/m² Moisture Retention"
+          }
+        },
+        "location_2": {
+          "settings": {
+            "description": "Handles resident, delivery cart, and courier footfalls smoothly with non-curling borders.",
+            "feature_1": "Extended Vinyl Edges"
+          }
         }
       }
     },
