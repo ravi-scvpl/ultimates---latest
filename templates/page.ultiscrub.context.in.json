@@ -22,16 +22,16 @@
         "location_gCXtbU": {
           "settings": {
             "title": "Hospitality Entryways",
+            "tag": "High Traffic",
             "description": "Scrapes light garden grit and blots damp footprints simultaneously at covered terrace and foyer doors.",
             "feature_2": "Scrapes & Retains",
-            "feature_3": "Bevelled Grip",
-            "tag": "High Traffic"
+            "feature_3": "Bevelled Grip"
           }
         },
         "location_1": {
           "settings": {
-            "feature_2": "3.2 L/m² Moisture Retention",
-            "tag": "High Traffic"
+            "tag": "High Traffic",
+            "feature_2": "3.2 L/m² Moisture Retention"
           }
         },
         "location_2": {
@@ -45,6 +45,13 @@
     "promise_slider_main": {
       "settings": {
         "description": "<p>Alternatiing dual-stiffness looped fibres pair active grit scraping with moisture retention in one heavy-duty mat.</p>"
+      },
+      "blocks": {}
+    },
+    "catalog_care_main": {
+      "settings": {
+        "box1_description": "Tap lightly or vacuum over surface loops to clear loose soil trapped within.",
+        "box2_description": "Hose down with diluted mild detergent and prop at an angle to drain-off and dry."
       },
       "blocks": {}
     }
