@@ -77,15 +77,9 @@
     "multicolor-cards": {
       "settings": {},
       "blocks": {
-        "card1": {
-          "settings": {
-            "card_title": "Floor Mats for Your Home"
-          }
-        },
         "card3": {
           "settings": {
-            "card_image": "shopify://shop_images/UltiGrate_Woman_in_Heels.png",
-            "card_title": "Aluminium Entrance Mats"
+            "card_image": "shopify://shop_images/UltiGrate_Woman_in_Heels.png"
           }
         }
       }
