@@ -6,13 +6,12 @@
       "settings": {
         "tagline": "Elegant Home Entrance Solutions",
         "heading": "Luxury and durability for your home entrance.",
-        "description": "High-performance floor matting designed for residential properties, combining elegant design, moisture retention, and easy cleaning.",
+        "description": "Low-profile, stain-resistant matting for apartment thresholds, kitchen runners, utility rooms, and bathrooms—combining everyday comfort underfoot with lasting floor protection.",
         "btn_1_text": "Explore Home Range",
         "btn_1_link": "/collections/all",
         "btn_2_text": "Contact Specialist",
         "btn_2_link": "/pages/contact",
-        "proof_text": "Designed for maximum home comfort and heavy family traffic.",
-        "subheadline": "<p>Low-profile, stain-resistant matting for apartment thresholds, kitchen runners, utility rooms, and bathrooms—combining everyday comfort underfoot with lasting floor protection.</p>"
+        "proof_text": "Designed for maximum home comfort and heavy family traffic."
       }
     },
     "bento": {
@@ -23,7 +22,7 @@
           "settings": {
             "col_span": "8",
             "title": "Main Entrance",
-            "description": "<p>Coarse scraping fibres and dust-trapping channels stop exterior grit at the doorstep.</p>",
+            "description": "Coarse scraping fibres and dust-trapping channels stop exterior grit at the doorstep.",
             "fallback_image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuB2clhdN6SyobB401IvxJ6YY7bKEjRcqoVWByJGYFMIjLfqYnoNlCNpVptwKgENXPYwD479wkeAqeLuzz3PR6Bu3qGUzFzb8lsJchYYbkeslfb4n7zc0WDd-ZiVFJTv173y-lSlzDVuTbjKhKy58Y_X0nOKCJCSU6GyU-TDhSNP_gQbdAKSglhfjFKDYfVhVRueiIDUonLK3OicgpFxaII5DzQO1pG21LXob3NoEi741G3AUNG1wEjEha6HYYOAPMOsOe_9tnhwI2Y"
           }
         },
@@ -32,7 +31,7 @@
           "settings": {
             "col_span": "4",
             "title": "Kitchen & Utility",
-            "description": "<p>Easy-wipe PVC runners and cushioned mats designed for busy cooking and utility zones.</p>",
+            "description": "Easy-wipe PVC runners and cushioned mats designed for busy cooking and utility zones.",
             "fallback_image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCs-oluhPd_s-QKQC7W4qt_ANpjjuSHBRvkASJ9ZB9FQtf3uW0WDay4Xu4ko9QBtp4lDskWiUeUH2ejtq9PbABSujiyTg2M_75WzQkIc19SfbtPsy_C0ObLR0Wb47owSYFd9Jz0lwN4tRO__PPF4q_3lELaGGOGT6uUtMINVHwtXVgw3H0uBxt-Q2oVwj0Iv8QE4cvdqA7g4DR-Ru56mZ7DvSnWmarkmna3D8ER-j1-JxHYHFYTMl5b983UNw61sRAdUawyjTnjRHw"
           }
         },
@@ -41,7 +40,7 @@
           "settings": {
             "col_span": "4",
             "title": "Bath & Washroom",
-            "description": "<p>Quick-draining textured surfaces with reliable grip backing for wet bathroom floors.</p>",
+            "description": "Quick-draining textured surfaces with reliable grip backing for wet bathroom floors.",
             "fallback_image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDI4FTz05BOknFn71ebxOLwa4QeEPZG640K6yKubIl6iD2RVeNok2MRnw0Be426IICCp6oC5-ZchrRUXaeMymg18ZTzeRf4W6VnLTnhyDeJco9CJ9xWBNlSfOkrrVDYx3HCQ0uNHn5DqEFUT0xIa3uOKh43tH9jQrb-DAwn23p_WMLuN1XwH8WT1jOgb5DCVJZ0tPcP5Znq9BxzapNERPHUJg3X04RxA6KD7no6CFlQLlVSlo07GNo-cJXPbM4Gf9bh7KMrFA1gLjo"
           }
         },
@@ -50,7 +49,7 @@
           "settings": {
             "col_span": "8",
             "title": "Balconies & Patios",
-            "description": "<p>Weather-resistant coil and drainage mats built to handle sun, rain, and outdoor dust.</p>",
+            "description": "Weather-resistant coil and drainage mats built to handle sun, rain, and outdoor dust.",
             "fallback_image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAW_t_KcrKu54XLCePp9B3S2aW20o1RAJuWNmroOrTFlGBOELEAE9Q7PsuKc7M-VOXBeNNC1eRf4jA1NtC9fd5plmLesMbdzH3WpJnyftzw7bA-CsRoOTku_3rTwqWfY5e8vtctidh_afZ8p4d3ybDXO2iwUjG8slXMmhUTXo71gWPGaz8ohafPbWoxEwE2OZngC0_XUiCwQnwRkj-7rD-IjVoFkc6oH93ZQ0P3dSXT78wgL2BUyoyYjZViGu_wO4NZ5VyxaC_zRD4"
           }
         }
@@ -80,8 +79,7 @@
           "settings": {
             "icon": "home",
             "title": "Effortless Home Cleaning",
-            "description": "Custom width and length to fit any private entry threshold perfectly.",
-            "text": "<p>Shaking, vacuuming, or quick hosing restores every mat cleanly without trapped odours, making weekly upkeep effortless for busy households.</p>"
+            "description": "Shaking, vacuuming, or quick hosing restores every mat cleanly without trapped odours, making weekly upkeep effortless for busy households."
           }
         },
         "feature_2": {
@@ -89,8 +87,7 @@
           "settings": {
             "icon": "wash",
             "title": "Non-Slip Safety & Curling Resistance",
-            "description": "Easy cleaning support, machine washable up to 50°C.",
-            "text": "<p>Weighted backing and pressed-edge finishes stay flat across polished tiles, marble, and hardwood floors without slipping or curling at corners.</p>"
+            "description": "Weighted backing and pressed-edge finishes stay flat across polished tiles, marble, and hardwood floors without slipping or curling at corners."
           }
         },
         "feature_3": {
@@ -98,8 +95,7 @@
           "settings": {
             "icon": "shield",
             "title": "Modern Finishes in Custom Sizes",
-            "description": "High-grip backing prevents trips and slips on smooth residential tiling.",
-            "text": "<p>Order standard doorway sizes or made-to-measure dimensions in subtle home-friendly colours that complement contemporary interior finishes.</p>"
+            "description": "Order standard doorway sizes or made-to-measure dimensions in subtle home-friendly colours that complement contemporary interior finishes."
           }
         }
       },
