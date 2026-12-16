@@ -23,10 +23,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>ULTIGRATE ALUMINIUM</strong>",
+        "heading": "UltiGrate Aluminium Entrance Grates",
         "heading_size": 48,
         "heading_color": "#ffffff",
-        "description": "<p><strong>Heavy-duty anodized aluminium entrance grate system engineered for extreme commercial traffic & rolling loads.<br/></strong></p>",
+        "description": "Heavy-duty anodised aluminium entrance grate system engineered for busy commercial lobbies and rolling trolley loads.",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -87,7 +87,7 @@
       "settings": {
         "subtitle": "",
         "title": "Where It Performs",
-        "description": "<p>Engineered for high-capacity public transport hubs, commercial towers, and retail complexes.</p>",
+        "description": "<p>Built for high-capacity transport hubs, commercial towers, hospitals, and shopping centres.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -160,7 +160,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Zone 1",
-            "text": "<p>Scraper matting to aggressively remove large dirt particles and also provide slip-protection in case of wet exterior conditions</p>"
+            "text": "<p>Stiff brush and rubber infills scrape away coarse exterior mud and provide wet-weather slip resistance.</p>"
           }
         },
         "card_2": {
@@ -171,7 +171,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Zone 2 (Vestibule)",
-            "text": "<p>Scraper matting for continued dirt removal alongwith carpet matting to retain moisture</p>"
+            "text": "<p>Alternating scraper and carpet infills for vestibules remove lingering grit alongside early moisture absorption.</p>"
           }
         },
         "card_3": {
@@ -182,7 +182,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Zone 3 (Interior)",
-            "text": "<p>High-performance carpet matting for final dirt and moisture removal</p>"
+            "text": "<p>High-absorption polyamide carpet infills capture fine dust and residual moisture before indoor flooring.</p>"
           }
         }
       },
@@ -199,16 +199,16 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 40,
-        "heading": "ULTIGRATE PROPERTIES",
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "heading": "Three-Zone Aluminium Grate System",
+        "description": "<p>Modular aluminium rail and infill options tailored to each stage of your building entrance.</p>"
       }
     },
     "before_after_fxAner": {
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "Compare lobby floor cleanliness before and after installing UltiGrate recessed aluminium entrance grates.",
         "font_size": 100,
         "label_before": "Before",
         "label_after": "After",
@@ -304,10 +304,10 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "TECHNICAL SPECIFICATIONS",
+        "heading": "Technical Specifications",
         "heading_size": 36,
         "heading_color": "#111111",
-        "subheading": "Engineered for international airports, luxury malls, and corporate headquarters.",
+        "subheading": "Designed for international airports, retail complexes, and high-traffic corporate headquarters.",
         "subheading_color": "#666666",
         "header_alignment": "left",
         "layout_position": "specs_first",
@@ -331,8 +331,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Cleaning Process",
-        "description": "<p>Effortless maintenance tailored to keep your UltiGrate mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep UltiGrate performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
@@ -378,7 +378,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/aluminiummats.png",
         "card1_title": "STANDARD SIZES",
@@ -421,7 +421,7 @@
             "url": "",
             "title": "UltiDure",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -462,7 +462,7 @@
             "tag": "",
             "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
             "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
+            "feature_2": "Easy Sanitisation",
             "feature_3": "Wheelchair Safe"
           }
         }
@@ -476,8 +476,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Complete the Entrance Solution",
-        "description": "",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Pair UltiGrate with interior barrier and carpet mats across secondary zones.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -512,7 +512,7 @@
           "settings": {
             "category": "Maintenance",
             "question": "What benefits can I expect from Aluminium Matting?",
-            "answer": "<p>Top three benefits of installing UltiGrate aluminum entrance matting system:</p><p>1. Increases the lifespan of your floor coverings.<br/>‍<br/>2. Our entrance mats, when laid with a walking cross-length between 6 to 15 feet from your doorway, can reduce dirt and moisture throughout your building by over 85%!<br/>‍<br/>‍3.Reduces building cleaning costs by trapping excess dust, dirt, and germs.</p><p>4. All mat inserts are fully replaceable. So you invest only once in the aluminium framework, and only pay for subsequent mat replacements!</p>",
+            "answer": "<p>Top benefits of installing the UltiGrate aluminium entrance matting system: 1. Protects stone, tile, and timber floor coverings from premature wear. 2. Traps grit and moisture at the threshold to support slip safety and reduce daily cleaning time. 3. Delivers a durable architectural finish suited to busy entrances.</p>",
             "open_by_default": false
           }
         },
@@ -521,7 +521,7 @@
           "settings": {
             "category": "General",
             "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>The Americans with Disabilities Act sets specific codes regulations for public and commercial buildings so that people with a wide range of disabilities can freely and easily access all areas of these buildings. The ADA even has very specific guidelines on entrance mats. The best mats for wheelchairs are our recessed metal mats and our surface-mount mats, which ensure easy access to all who enter your facility.</p><p><strong>The ADA has these set of guidelines:</strong></p><p>Carpet must be securely affixed to the ground, have a stiff or no backing at all, and be no more than 12.5mm thick. If the carpet is more than 12.5mm thick, there must be a beveled edge for wheels to effortlessly glide over.<br/></p><p>Recessed entrance grates/mats need to have less than 12.5mm between pieces to prevent wheels or any other movement facilitating equipment to get caught.</p><p>UltiGrate satisfies all ADA regulatory guidelines.</p>",
+            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
             "open_by_default": false
           }
         },
@@ -529,8 +529,8 @@
           "type": "faq_item",
           "settings": {
             "category": "Durability",
-            "question": "Do I need to discard the entire aluminium matting once the mat infills wear-out?",
-            "answer": "<p>No, not when you purchase from Ultimats! Though the mat infills are of high quality with long usage life, once they eventually wear-out, you simply need to reorder the mat infill. And since we manufacture all mat components inhouse in India, we will promptly replace them for you in your existing aluminium mat frames at a fractional cost of your original investment. You may even opt for a change in color and type of the new mat infills, for a refreshing new look!</p>",
+            "question": "Do I need to replace the entire aluminium grate when the infills wear out?",
+            "answer": "<p>No. UltiGrate infills can be replaced individually within the existing anodised aluminium rails, extending system service life without replacing the structural frame.</p>",
             "open_by_default": false
           }
         }
@@ -551,7 +551,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Answers to common questions about aluminium grate specification, matwell installation, replaceable infills, and maintenance.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

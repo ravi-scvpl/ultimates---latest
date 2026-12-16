@@ -69,15 +69,16 @@
         "heading_xKT8RP": {
           "type": "heading",
           "settings": {
-            "title": "",
+            "title": "Shop Ultimats Floor Mat Collections",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h1"
           }
         },
         "text_rRUwgB": {
           "type": "text",
           "settings": {
-            "text": "<p>ULTISCRAPE TOUGHTREAD SCRAPER MAT</p><p>For aggressive removal of tough dirt. Outdoor Use</p><p></p>",
+            "text": "<p>Explore heavy-duty scraper mats, moisture-absorbing carpet mats, vinyl coil runners, and modular aluminium entrance systems—engineered for residential doorways and commercial premises alike.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -120,15 +121,16 @@
         "heading_EjgGkh": {
           "type": "heading",
           "settings": {
-            "title": "",
+            "title": "Made-to-Measure Precision",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_M3LwP8": {
           "type": "text",
           "settings": {
-            "text": "<p>ULTISCRUB HEAVY TRAFFIC DUAL TREAD BARRIER MATS</p><p>First stage barrier heavy duty mat for dirt and moisture removal. Outdoor Use</p><p></p>",
+            "text": "<p>Configure width, length, colour, and border style online to fit awkward alcoves, double doors, and architectural matwells without compromise.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -174,8 +176,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiScrub",
-            "text": "Durable dual-stiffness scraper+dryer style loop-pile matting with vinyl backing and extended vinyl borders in your desired size for use at heavy foot-traffic entrances. 4 color choices.",
+            "title": "UltiScrape",
+            "text": "Heavy-duty scraper cut-pile mat designed for demanding commercial entrances.",
             "link": "shopify://products/ultiscrub-made-to-measure-carpet-mat"
           }
         },
@@ -188,8 +190,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiDure",
-            "text": "A premium polyamide cut-pile carpet matting with rubber nitrile backing and reinforced borders. Machine-washable. Anti-slip. Made-to-measure.",
+            "title": "Ultimat",
+            "text": "Resilient vinyl looped coil matting that scrapes and conceals dirt beneath the surface.",
             "link": "shopify://products/ultidure-custom-size-antislip-commercial-mat"
           }
         },
@@ -202,8 +204,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiWipe",
-            "text": "Dual-stiffness cut-pile pp carpet absorber + dryer matting with extended vinyl borders. Customize to your required size in a choice of 4 colors.",
+            "title": "UltiDure",
+            "text": "High-traffic polypropylene entrance runner built for busy lobbies and corridors.",
             "link": "shopify://products/ultiwipe-custom-size-dirt-trap-absorbent-mat"
           }
         },
@@ -216,8 +218,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiScrape",
-            "text": "Stiff pp fiber scrapper entrance matting with vinyl backing and extended viniyl borders custom-made to your required size. Available in several color options.",
+            "title": "UltiClean",
+            "text": "Plush soft-fibre dust-control carpet mat with durable vinyl backing and borders.",
             "link": "shopify://products/ultiscrape-custom-size-entrance-mat"
           }
         },
@@ -230,8 +232,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "Ultimat Heavy Duty",
-            "text": "A high quality heavy duty vinyl looped mat available in a backing, color and compressed-down borders made to your exact size.",
+            "title": "UltiScrub",
+            "text": "Dual-action polyamide carpet mat combining scraping grit and fast moisture absorption.",
             "link": "shopify://products/ultimat-custom-size-heavy-duty-vinyl-entrance-mat"
           }
         },
@@ -244,8 +246,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiClean",
-            "text": "Soft fibre cut-pile absorber matting in a choice of 4 colors and customized extended vinyl borders",
+            "title": "UltiWipe",
+            "text": "Micro-loop textile mat engineered for fine interior dust and wet shoe wiping.",
             "link": "https://ultimats.com/products/ulticlean-carpet-mat-1"
           }
         },
@@ -258,8 +260,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiRake",
-            "text": "Dual‑stiffness polypropylene scraper + dryer cut‑pile commercial dust-control floor matting with extended vinyl borders",
+            "title": "UltiZig",
+            "text": "Open Z-web PVC scraper mat offering rapid drainage around pools, patios, and ramps.",
             "link": "https://ultimats.com/products/ultirake-carpet-mat"
           }
         },
@@ -272,8 +274,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "Ultimat Medium Duty",
-            "text": "A high quality medium duty vinyl looped matting for medium foot-traffic use available in a choice of backing, color and compressed-down borders made to your exact size.",
+            "title": "UltiSpark",
+            "text": "Sparkle-textured vinyl matting combining heavy dirt trapping with upscale shimmer finish.",
             "link": "shopify://products/ultimat-medium-duty-vinyl-looped-mat"
           }
         },
@@ -286,8 +288,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiZig Unbacked",
-            "text": "Z-construction heavy duty first-stage barrier matting without backing with compressed borders made to your size",
+            "title": "UltiRake",
+            "text": "Deep-channel ribbed carpet mat delivering directional scraping across busy walkways.",
             "link": "shopify://products/ultizig-made-to-measure-barrier-mat"
           }
         },
@@ -300,8 +302,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiZig Backed",
-            "text": "Z-construction heavy duty first-stage barrier matting with backing and compressed borders made to your size",
+            "title": "PVC Vinyl Loop Cushioned",
+            "text": "Cushioned spaghetti coil runner offering slip resistance and comfortable underfoot support.",
             "link": "shopify://products/ultizig-custom-size-backed-barrier-mat"
           }
         },
@@ -314,9 +316,9 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiGrate",
-            "text": "A prestige aluminium matting product for heavy traffice area applications.",
-            "link": "https://1738e4-0a.myshopify.com/pages/aluminium-dust-buster-matting"
+            "title": "PVC Foam Runner",
+            "text": "Washable, stain-resistant cushioned vinyl runner suited to utility, prayer, and work areas.",
+            "link": "/pages/aluminium-dust-buster-mat"
           }
         },
         "media_HhBAdx": {
@@ -328,8 +330,8 @@
             "item_height": 3,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "Made to Measure Mats",
-            "text": "Customize a mat to your type, size and color preference",
+            "title": "Vinyl Dust Control Mat",
+            "text": "Durable moisture-absorbent vinyl-backed carpet mat ideal for residential and office doors.",
             "link": ""
           }
         }
@@ -349,8 +351,8 @@
         "media_HhBAdx"
       ],
       "settings": {
-        "title": "Build your custom mat",
-        "text": "Select a product and click to proceed",
+        "title": "Explore Our Matting Range",
+        "text": "Select any product family below to configure custom dimensions or view standard sizes.",
         "font_size": 80,
         "color_text": "primary-text-1",
         "button_label": "",
@@ -362,7 +364,8 @@
         "description_on_hover": true,
         "text_position": "bottom-left",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     },
     "collapsible_content_VH7H8r": {
@@ -372,8 +375,8 @@
           "type": "collapsible_row",
           "settings": {
             "row_icon": "none",
-            "title": "What are the benefits of using a Made to Measure mat?",
-            "row_content": "<p><strong>Custom Fit</strong>: Made-to-measure entrance mats are tailored to fit the specific dimensions of your entrance area. This ensures maximum coverage and protection against dirt, moisture, and debris tracked into the building.</p><p><strong>Enhanced Appearance</strong>: These mats can be customized in terms of size, shape, color, and design, allowing you to create a welcoming entrance that complements your building's aesthetic.</p><p><strong>Improved Safety</strong>: Properly fitting entrance mats help prevent slips, trips, and falls by providing a stable surface for foot traffic, especially in areas prone to wet or slippery conditions.</p><p><strong>Longevity and Durability</strong>: Custom-made mats are typically constructed with high-quality materials that are selected based on the specific requirements of the entrance area. This ensures durability and longevity, even in high-traffic environments.</p><p><strong>Cost-Effectiveness</strong>: While custom-made mats may have a higher upfront cost compared to standard-sized mats, their tailored fit and enhanced performance can lead to long-term cost savings by reducing cleaning and maintenance expenses, as well as minimizing damage to interior flooring.</p>",
+            "title": "Q1. What are the main benefits of Made-to-Measure Floor Mats?",
+            "row_content": "<p>Custom mats fit your entrance geometry accurately without awkward gaps:</p><ul><li><strong>Edge-to-Edge Coverage:</strong> Captures tracked-in dirt across the entire doorway width.</li><li><strong>Tailored Appearance:</strong> Choose textures, colours, and finishes aligned with your floor scheme.</li><li><strong>Better Floor Safety:</strong> Flat borders eliminate sliding corners and trip points.</li><li><strong>Longer Floor Protection:</strong> Reduces abrasion, scuffs, and wet tracking on interior marble or wood.</li></ul>",
             "page": ""
           }
         },
@@ -381,8 +384,8 @@
           "type": "collapsible_row",
           "settings": {
             "row_icon": "none",
-            "title": "How do I choose and order the right custom mat?",
-            "row_content": "<p>We at Ultimats manufacture thoughtfully developed and a highly effective range of mat products. </p><p>Each individual mat member has a specific function and each mat may be used separately to meet specific needs. However, when these matting partners are used in unison, they become a complete line of defense against mud, moisture, dirt and debris.</p><p>We recommend choosing a <a href=\"https://1738e4-0a.myshopify.com/pages/barrier-matting\" title=\"https://1738e4-0a.myshopify.com/pages/barrier-matting\"><strong>Barrier Mat</strong></a><strong> </strong>for the outside to scrape-off heavy dirt, followed by a water-retaining <a href=\"https://1738e4-0a.myshopify.com/pages/ultidure\" title=\"https://1738e4-0a.myshopify.com/pages/ultidure\"><strong>Carpet Mat</strong></a> that may be placed either outside or inside, to remove moisture and fine dirt. </p>",
+            "title": "Q2. How do I select the right construction for my space?",
+            "row_content": "<p>Choose based on placement and footfall:</p><ul><li><strong>Exterior Barrier &amp; Scraper Mats (Ultimat, UltiZig, UltiScrape):</strong> Placed outdoors or in vestibules to scrape coarse mud, grit, and water off footwear.</li><li><strong>Interior Carpet Mats (UltiScrub, UltiClean, UltiWipe):</strong> Placed inside thresholds to absorb moisture and catch fine dust.</li><li><strong>Heavy Commercial / Wheelchair Zones (Aluminium Systems, UltiDure):</strong> Flush or low-bevel builds designed for high foot traffic and rolling carts.</li></ul><p>Need guidance? Share your dimensions and location via our contact form and we will recommend a tailored specification.</p>",
             "page": ""
           }
         },
@@ -390,8 +393,8 @@
           "type": "collapsible_row",
           "settings": {
             "row_icon": "none",
-            "title": "Why is it important to purchase mats with borders?",
-            "row_content": "<ol><li><strong>Aesthetic Appeal</strong>: Mat borders add a decorative element to the door mat, enhancing its appearance and complementing the overall décor of the entrance area.</li><li><strong>Safety</strong>: Borders create a gradient between the floor and the top-surface of the mat, thus reducing the chance of trip and fall accidents </li><li><strong>Prevents Fraying</strong>: Borders help in preventing the edges of the mat from fraying or unraveling, thereby increasing its durability and lifespan.</li><li><strong>Enhanced Stability</strong>: The border  provides additional weight and stability to the mat, preventing it from slipping or moving around when stepped on.</li><li><strong>Easy Maintenance</strong>: Borders can make it easier to lift and shake off debris from the mat, as they provide a designated area to grip and handle the mat during cleaning.</li></ol><p>We at Ultimats border each mat using our unique double-compression bordering technology to provide the highest level of product satisfaction to the customer.</p>",
+            "title": "Q3. Why does a compressed or bevelled border matter?",
+            "row_content": "<ul><li><strong>Clean Finish:</strong> Frames the mat neatly within lobbies, foyers, and corridors.</li><li><strong>Trip-Free Transition:</strong> Tapered or pressed edges help prevent catching heels and trolley wheels.</li><li><strong>Stronger Perimeter:</strong> Prevents edge fraying or unravelling under heavy foot traffic.</li><li><strong>Flat Floor Grip:</strong> Weighted borders help keep the mat anchored firmly on smooth tile or stone.</li></ul>",
             "page": ""
           }
         },
@@ -399,8 +402,8 @@
           "type": "collapsible_row",
           "settings": {
             "row_icon": "none",
-            "title": "Should a Doormat be Wider than the Door?",
-            "row_content": "<p>A doormat needs to be at least as wide as your front door to be as effective as possible. If your entrance mats are of a smaller width, they will not capture the majority of dirt and moisture that comes through your door. We offer made-to-measure mats that are cut and bordered to the exact size you need, so you can find the perfect one for your premises.</p>",
+            "title": "Q4. Should my custom mat be at least as wide as the doorway?",
+            "row_content": "<p>Yes—ideally match or slightly exceed the width of your door opening and extend deep enough for at least 3 to 5 footsteps (about 1.5 m to 2.5 m). That gives each visitor sufficient contact to leave dirt and moisture at the entrance rather than carrying it indoors.</p>",
             "page": ""
           }
         }
@@ -414,7 +417,7 @@
       "settings": {
         "show_information": false,
         "title": "FAQ",
-        "description": "<p><strong>Customized Entrance Mats</strong></p>",
+        "description": "<p>Everything you need to know before ordering Custom Floor Mats.</p>",
         "email_label": "",
         "email": "",
         "phone_label": "",
@@ -431,7 +434,7 @@
       "type": "contact-form",
       "name": "t:sections.contact-form.presets.name",
       "settings": {
-        "heading": "need product support or a quote?",
+        "heading": "Need Product Support or a Quote?",
         "subtitle": "Our Customer Service Team Will Connect With You",
         "show_email": false,
         "show_phone": false,
@@ -448,7 +451,8 @@
         "font_size": 100,
         "background": "background-modal",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     }
   },

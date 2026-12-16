@@ -53,9 +53,10 @@
     <!-- Section Header -->
     <div class="text-left max-w-4xl mb-12">
       <p class="text-xs tracking-widest uppercase text-[#8C6D4F] font-bold mb-3">Connect With Us</p>
-      <h1 class="text-5xl md:text-6xl font-normal leading-tight mb-4 text-black" style="font-family: 'Playfair Display', serif;">
+      {% assign pc_heading_tag = section.settings.heading_tag | default: 'h2' %}
+      <{{ pc_heading_tag }} class="text-5xl md:text-6xl font-normal leading-tight mb-4 text-black" style="font-family: 'Playfair Display', serif;">
         {{ section.settings.title | default: "Contact Us" }}
-      </h1>
+      </{{ pc_heading_tag }}>
       {% if section.settings.tagline != blank %}
         <p class="text-neutral-600 text-base md:text-lg leading-relaxed max-w-2xl">
           {{ section.settings.tagline }}
@@ -258,6 +259,16 @@
       "id": "title",
       "label": "Section Heading",
       "default": "Contact Us"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "label": "Heading tag (SEO)",
+      "default": "h2",
+      "options": [
+        { "value": "h1", "label": "H1" },
+        { "value": "h2", "label": "H2" }
+      ]
     },
     {
       "type": "textarea",

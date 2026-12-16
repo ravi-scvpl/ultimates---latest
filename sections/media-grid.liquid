@@ -17,7 +17,8 @@
 {% assign icon_style = settings.icons_style %}
 {% assign animation_delay = 0.00 %}
 
-{%- assign media_grid_heading_selector = '#shopify-section-' | append: section.id | append: ' .image-grid__header h2.h0' -%}
+{%- assign mg_heading_tag = section.settings.heading_tag | default: 'h2' -%}
+{%- assign media_grid_heading_selector = '#shopify-section-' | append: section.id | append: ' .image-grid__header ' | append: mg_heading_tag | append: '.h0' -%}
 {%- render 'section-heading-style',
   selector: media_grid_heading_selector,
   desktop_size: section.settings.heading_size_desktop,
@@ -31,7 +32,7 @@
     <div class="image-grid__header {{ section.settings.color_text }} scroll-animate fade-in">
       <div style="--font-section-scale: {{ section.settings.font_size | divided_by: 100.0 }};">
         {% if section.settings.title != blank %}
-          <h2 class="h0">{{ section.settings.title }}</h2>
+          <{{ mg_heading_tag }} class="h0">{{ section.settings.title }}</{{ mg_heading_tag }}>
         {% endif %}
         {% if section.settings.text != blank %}
           <div class="rte rte-setting">
@@ -220,6 +221,16 @@
       "id": "title",
       "label": "t:sections.media-grid.settings.title.label",
       "default": "Image grid title"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "label": "Heading tag (SEO)",
+      "default": "h2",
+      "options": [
+        { "value": "h1", "label": "H1" },
+        { "value": "h2", "label": "H2" }
+      ]
     },
     {
       "type": "range",

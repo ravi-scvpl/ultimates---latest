@@ -70,15 +70,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "",
+            "title": "Architects & Designers",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h1"
           }
         },
         "text_6P6iEr": {
           "type": "text",
           "settings": {
-            "text": "<h1>Architects & Designers</h1><p>Thanks to our 100% in-house manufacturing of floor mats using a wide range of materials, we literally bend our backs to meet the exacting demands of Architects and Interior Designers for colors, materials, shapes and sizes to complement the floor and building designs of your ongoing and upcoming projects.</p>",
+            "text": "<p>Entrance matting plays a decisive role in how a building looks, performs, and stays safe from day one. Ultimats works closely with architects and interior designers to specify matting systems that align with architectural finishes, sub-floor conditions, and traffic loads.</p><p>Whether you are detailing a sunken matwell in a hotel lobby, recessed aluminium framing in an office tower, or custom-profiled runner mats for a retail flagship, our team provides samples, technical drawings, and CAD-ready support from brief through to handover.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -124,15 +125,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "Register your Interest with Us and Benefit",
+            "title": "Bespoke Sizing & Spatial Specification",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_HkDA8i": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>Gain preferred access to our dynamic customization section to plan, visualize and order floormats</li></ul><p></p><p></p><ul><li>Receive a product sample welcome kit on registration!</li></ul><p></p><p></p><ul><li>Get regular updates on new products and innovations from the house of Ultimats</li></ul><p></p><p></p><ul><li>Get instant quotes and preferential execution of your tailor-made orders and referrals</li></ul><p></p><p></p><ul><li>Dedicated Customer Care Manager available at your call</li></ul><p></p>",
+            "text": "<ul><li><strong>Custom Sizes &amp; Colours:</strong> Specify widths, lengths, shapes, colours, and integrated border profiles without forcing architectural spaces into fixed stock sizes.</li><li><strong>3D Mockups &amp; Layout Previews:</strong> Review realistic digital previews of how your selected mat construction, palette, or logo will sit within the entrance before fabrication begins.</li><li><strong>Full-Life Project Support:</strong> Get guidance on matwell depth, drainage, heavy trolley loads, and maintenance planning across residential, hospitality, healthcare, and corporate projects.</li></ul><p>Share your project drawings or schedule requirements below and our specification team will respond with samples and options.</p>",
             "font_size": 120,
             "font_type": "body-font"
           }

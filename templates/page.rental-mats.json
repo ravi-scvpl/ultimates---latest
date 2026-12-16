@@ -70,15 +70,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "",
+            "title": "Ultimats Mat Rental Solutions",
             "font_size": 80,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h1"
           }
         },
         "text_7DkCmb": {
           "type": "text",
           "settings": {
-            "text": "<h1>Ultimats Rental Mat Services!</h1><p>There's no better way to protect, maintain and enhance the appearance of your facility than with our Ultimats Rental Mat Service.</p><p>Our high performance non-slip dust-control rental mats coupled with our dependable clean mat replacement schedule provides 24x7 protection from dirt to keep you covered from the ground-up.</p>",
+            "text": "<h4>Smart Hygiene. Clean Entrances. Zero Capital Expense.</h4><p>Ultimats Managed Mat Rental delivers professionally laundered entrance, corridor, and branded mats on a scheduled exchange cycle. Protect interior flooring, lower cleaning hours, and elevate entrance presentation—without upfront purchase cost.</p>",
             "font_size": 80,
             "font_type": "body-font"
           }
@@ -124,15 +125,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "Why Rent?",
+            "title": "Application Areas",
             "font_size": 80,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_6P6iEr": {
           "type": "text",
           "settings": {
-            "text": "<p>A cross-section of mat-fibers reveals why professionally serviced rental mats are more functional and effective in trapping dirt, compared to purchased mats which lose functionality over time.</p>",
+            "text": "<p>Dust, mud, and wet footprints travel straight from entrances onto lobbies and shopfloors. Our high-absorbency nitrile-backed rental mats trap moisture and grit at the threshold in:</p><ul><li>Corporate offices, tech campuses, and banking halls</li><li>Hotels, restaurants, clinics, and diagnostic centres</li><li>High-footfall showrooms, retail stores, and apartment towers</li><li>Industrial workshops, clean-access corridors, and warehouses</li></ul>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -175,15 +177,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "Professional & Personalized Service",
+            "title": "What Our Rental Programme Includes",
             "font_size": 80,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_jFMqQ7": {
           "type": "text",
           "settings": {
-            "text": "<p>Our customer care executive will assess the foot-traffic condition at your premises and customize a replacement frequency plan for you.</p><p></p><p>Clean and dry mats are then regularly delivered in the required quantities, while soiled ones are taken away for deep-cleaning with anti-bacterial wash-formulae in our professional laundries.</p><p></p><p>This means that clean, dry and bacteria-free mats are available to you all round the year and are constantly and efficiently working at your premises 24 hours a day!</p><p></p><p></p><p></p><p></p>",
+            "text": "<ul><li>Customised rental schedule (weekly, fortnightly, or high-frequency monsoon swaps)</li><li>Professional off-site industrial laundering, sanitisation, and inspection</li><li>Automatic replacement of soiled mats with fresh mats on every scheduled visit</li><li>Predictable monthly service billing with no upfront mat investment</li></ul>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -226,15 +229,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "Informational Video",
+            "title": "Customised Logo Rental Mats",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_zrJ4cH": {
           "type": "text",
           "settings": {
-            "text": "<p>Watch this video on how our Ultimats Rental Mat Service works</p>",
+            "text": "<p>Bring brand identity right to your front door with precision-dyed custom logo mats maintained under our rental exchange service—vibrant colours, flat nitrile borders, and always fresh for visitors.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -329,15 +333,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "Aplication Areas",
+            "title": "A Simple, Managed Exchange Process",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_rRUwgB": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>Hotels</li><li>Airports</li><li>Restaurants</li><li>Offices</li><li>Shops</li><li>Malls</li><li> Universities</li><li> Schools</li></ul>",
+            "text": "<p>On each scheduled service day, our team picks up your used mats and immediately lays down clean, dry replacements—zero downtime, zero housekeeping burden, and consistently tidy thresholds year-round.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -380,15 +385,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "Technology at Work",
+            "title": "Built for Commercial Safety & Durability",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_zHPKhR": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>App-based paperless mat exchange</li></ul><p></p><ul><li>Track deliveries to your premises</li></ul><p></p><ul><li>Reorganize Plans with a few simple clicks</li></ul><p></p><ul><li>Check billing and order history</li></ul><p></p><ul><li>Automated e-invoicing</li></ul>",
+            "text": "<p>Engineered with slip-resistant nitrile rubber backing and high-twist yarns, our rental mats lie flat under heavy pedestrian movement while locking in fine dust and moisture between service visits.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -431,9 +437,9 @@
           "type": "column_feature",
           "settings": {
             "autoplay_video": true,
-            "feature_title": "PERFORMANCE",
+            "feature_title": "Performance",
             "feature_icon": "bullseye-arrow",
-            "feature_text": "<p>- More effective dirt removal</p><p>- High moisture absorption</p><p>- Reduced tracking-in of dirt leads to improved indoor air-quality</p>",
+            "feature_text": "<ul><li>Effective multi-stage dirt removal</li><li>High moisture absorption at doorways</li><li>Reduced dust tracking for cleaner indoor air quality</li></ul>",
             "button_label": "",
             "link": ""
           }
@@ -442,9 +448,9 @@
           "type": "column_feature",
           "settings": {
             "autoplay_video": true,
-            "feature_title": "SAFETY",
+            "feature_title": "Safety",
             "feature_icon": "family",
-            "feature_text": "<p>- Mats are slip-resistant</p><p>- Dirt and disease causing microbes are arrested at the entrance itself</p>",
+            "feature_text": "<ul><li>Flat-lying, slip-resistant nitrile rubber backing</li><li>Traps dirt and contaminants at the building threshold</li></ul>",
             "button_label": "",
             "link": ""
           }
@@ -453,9 +459,9 @@
           "type": "column_feature",
           "settings": {
             "autoplay_video": true,
-            "feature_title": "AESTHETICS",
+            "feature_title": "Presentation",
             "feature_icon": "star",
-            "feature_text": "<p>- Always-clean” mats keep your entrances fresh and inviting</p><p>- Reduced floor-abrasion and shinier floors</p>",
+            "feature_text": "<ul><li>Freshly laundered mats keep entrances smart and inviting</li><li>Reduces floor abrasion and preserves stone or wood shine</li></ul>",
             "button_label": "",
             "link": ""
           }
@@ -464,9 +470,9 @@
           "type": "column_feature",
           "settings": {
             "autoplay_video": true,
-            "feature_title": "AFFORDABLE",
+            "feature_title": "Cost Control",
             "feature_icon": "feather",
-            "feature_text": "<p>- No upfront investment in purchase of mats</p><p>- Reduced floor-cleaning costs</p><p>- Inexpensive rental programs</p>",
+            "feature_text": "<ul><li>No upfront capital expenditure on mat inventory</li><li>Lower daily housekeeping labour and mopping costs</li><li>Predictable scheduled rental programmes</li></ul>",
             "button_label": "",
             "link": ""
           }
@@ -487,7 +493,8 @@
         "button_style": "solid",
         "background": "background-modal",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "title": "Why Choose Ultimats Rental Services"
       }
     },
     "large_media_with_text_box_wcgMWJ": {
@@ -604,8 +611,8 @@
     "contact_form_awRX6D": {
       "type": "contact-form",
       "settings": {
-        "heading": "need product support or a quote?",
-        "subtitle": "Our Customer Service Team Will Connect With You",
+        "heading": "Need Product Support or a Rental Quote?",
+        "subtitle": "Share your facility size, number of entrances, and city—our Rental Team will prepare a tailored plan.",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -621,7 +628,8 @@
         "font_size": 100,
         "background": "main-background",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     }
   },

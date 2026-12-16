@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>UltiClean</strong>",
+        "heading": "UltiClean Soft-Tread Entrance Mat",
         "heading_size": 48,
         "heading_color": "#ffffff",
-        "description": "<p>Plush dual-tone soft fibre carpet matting with durable vinyl backing and double-compressed borders for superior interior dust control.<br/></p>",
+        "description": "Plush dual-tone cut-pile carpet matting with durable vinyl backing and double-compressed borders for fine dust and moisture control.",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -43,7 +43,7 @@
             "image": "shopify://shop_images/hotel_9bdf6971-d3de-43d8-9f35-737270613914.png",
             "title": "Hotels",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -116,8 +116,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where it Performs",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "title": "Where It Performs",
+        "description": "<p>Ideal for home front doors, executive office suites, apartment corridors, and indoor reception areas.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -145,7 +145,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Ultra Soft Dust Locking",
-            "text": ""
+            "text": "<p>Plush dual-tone fibres capture fine household dust and light grit quietly underfoot.</p>"
           }
         },
         "card_2": {
@@ -155,7 +155,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "High Water Absorption",
-            "text": ""
+            "text": "<p>Dense tuft construction absorbs damp footprints to help keep stone, tile, and wooden floors dry.</p>"
           }
         },
         "card_3": {
@@ -165,7 +165,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Double-Compressed Borders",
-            "text": ""
+            "text": "<p>All-around extended vinyl borders prevent fraying and sit flush against interior floors.</p>"
           }
         },
         "card_4": {
@@ -174,8 +174,8 @@
             "video": "shopify://files/videos/UltiClean_USP_2_C3.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Tough Anti-Skid Backing",
-            "text": ""
+            "title": "Anti-Slip Vinyl Backing",
+            "text": "<p>Heavy-duty backing helps anchor the mat securely on smooth polished tiles and marble.</p>"
           }
         }
       },
@@ -193,18 +193,18 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 40,
-        "heading": "Product Features",
+        "heading": "UltiClean Key Features",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "description": "<p>Soft cut-pile polypropylene yarns paired with moisture retention and bevelled safety borders.</p>"
       }
     },
     "before_after_hAgbzg": {
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "See how UltiClean locks fine dust and wet footprints away from interior marble, tile, and timber flooring.",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -338,7 +338,7 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "Technical Specifications&nbsp;",
+        "heading": "Technical Specifications",
         "heading_size": 36,
         "heading_color": "#111111",
         "subheading": "Engineered for luxury homes, executive offices, and hotel interior doors.",
@@ -367,8 +367,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Cleaning Process",
-        "description": "<p>Effortless maintenance tailored to keep your UltiClean mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep UltiClean performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
@@ -414,7 +414,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ulticlean_standard.avif",
         "card1_title": "STANDARD SIZES",
@@ -511,8 +511,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Complete the Entrance Solution",
-        "description": "<p>Engineered for interior residential doors, luxury apartments, and corporate executive suites.</p>",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Combine UltiClean indoors with heavy-duty exterior scraper mats for complete entrance protection.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -538,7 +538,7 @@
           "settings": {
             "category": "Custom Sizing",
             "question": "Can I order a custom size mat?",
-            "answer": "<p>Yes! Most of our commercial barrier mat ranges can be manufactured to your exact dimensions. Specify width and length to the millimeter for a seamless architectural entrance fit.</p>",
+            "answer": "<p>Yes. UltiClean is available in both ready-to-use standard sizes and Made-to-Measure dimensions tailored to your doorway width and length.</p>",
             "open_by_default": true
           }
         },
@@ -547,7 +547,7 @@
           "settings": {
             "category": "Maintenance",
             "question": "How do I clean and maintain my barrier mat?",
-            "answer": "<p>Daily vacuuming removes dry surface dirt. For deeper cleaning, our mats are compatible with injection-extraction cleaning equipment or mild shampoo washing under running water.</p>",
+            "answer": "<p>Vacuum regularly to remove dry dust. For deeper washes, rinse with cold or lukewarm water and mild soap, then allow the mat to dry completely.</p>",
             "open_by_default": false
           }
         },
@@ -556,7 +556,7 @@
           "settings": {
             "category": "Durability",
             "question": "What is the expected lifespan in high-traffic commercial areas?",
-            "answer": "<p>Our commercial-grade matting systems are built for endurance. In busy hotel or corporate lobbies, you can expect 5–7 years of peak performance with regular maintenance.</p>",
+            "answer": "<p>Built for residential doorways and light-to-medium commercial corridors, UltiClean delivers years of reliable performance with routine vacuuming and washing.</p>",
             "open_by_default": false
           }
         }
@@ -576,7 +576,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Answers to common questions about custom sizing, indoor floor care, and lead times for UltiClean.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

@@ -517,10 +517,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>UltiScrape</strong>",
+        "heading": "UltiScrape Heavy-Duty Scraper Carpet Mat",
         "heading_size": 26,
         "heading_color": "#ffffff",
-        "description": "<p>Heavy-duty commercial scraper carpet matting with double-reinforced borders for maximum dirt removal and durability.<br/></p>",
+        "description": "Heavy-duty scraper carpet matting with reinforced vinyl borders for high-traffic entrances, trapping grit and moisture before indoor floors.",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -538,7 +538,7 @@
             "image": "shopify://shop_images/HOTEL_copy.png",
             "title": "Hotels",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -596,8 +596,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where it Performs",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "title": "Where It Performs",
+        "description": "<p>Built for high-footfall entrances, wet walkways, and demanding commercial and residential spaces.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -669,8 +669,8 @@
             "video": "shopify://files/videos/ultiscrape green 1.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "heavy scraping of dirt",
-            "text": ""
+            "title": "Heavy Dirt Scraping",
+            "text": "<p>Stiff tufted polypropylene fibres brush coarse mud and grit from shoe treads cleanly.</p>"
           }
         },
         "card_t4EGCG": {
@@ -679,8 +679,8 @@
             "video": "shopify://files/videos/UltiScrape Texture Video.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Sleek low height design",
-            "text": ""
+            "title": "Low-Profile 10 mm Height",
+            "text": "<p>Low 10 mm profile supports smooth door clearance and wheeled access.</p>"
           }
         },
         "card_d7U4Ce": {
@@ -689,8 +689,8 @@
             "video": "shopify://files/videos/UltiScrape_USP_3_C1.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Extended vinyl borders",
-            "text": ""
+            "title": "Extended Vinyl Borders",
+            "text": "<p>12 mm extended vinyl perimeter borders protect edges and reduce curling.</p>"
           }
         },
         "card_FHXmQH": {
@@ -699,8 +699,8 @@
             "video": "shopify://files/videos/UltiScrape_USP_2_C2.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Tough vinyl backing ",
-            "text": ""
+            "title": "Durable Vinyl Backing",
+            "text": "<p>Prime vinyl backing anchors the mat on smooth concrete, stone, and tiled entrances.</p>"
           }
         }
       },
@@ -718,18 +718,18 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 65,
-        "heading": "Product Features",
+        "heading": "UltiScrape Features",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "description": "<p>Designed to scrape coarse dirt, resist moisture, and stay flat under steady foot traffic.</p>"
       }
     },
     "before_after_yqYQPq": {
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "See how UltiScrape captures grit and surface moisture at the doorway to keep indoor floors cleaner.",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -882,7 +882,7 @@
         "heading": "Technical Specifications",
         "heading_size": 36,
         "heading_color": "#111111",
-        "subheading": "Designed for heavy commercial traffic with precision manufacturing standards.",
+        "subheading": "Built for steady commercial foot traffic with clear material and performance specs.",
         "subheading_color": "#666666",
         "header_alignment": "left",
         "layout_position": "specs_first",
@@ -908,8 +908,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Short AI Visual Cleaning Process",
-        "description": "<p>Effortless maintenance tailored to keep your premium mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep UltiScrape performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
@@ -955,7 +955,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ultiscrape_standard_converted.webp",
         "card1_title": "STANDARD SIZES",
@@ -1053,7 +1053,7 @@
       "settings": {
         "subtitle": "",
         "title": "Complete the Entrance Solution",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "description": "<p>Pair UltiScrape with complementary interior barrier and anti-slip mats across multi-stage zones.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -1079,7 +1079,7 @@
           "settings": {
             "category": "Custom Sizing",
             "question": "Can I order a custom size mat?",
-            "answer": "<p>Yes! Most of our commercial barrier mat ranges can be manufactured to your exact dimensions. Specify width and length to the millimeter for a seamless architectural entrance fit.</p>",
+            "answer": "<p>Yes. Most of our commercial barrier mat ranges can be made to your exact dimensions in millimetres or inches for a tailored entrance fit.</p>",
             "open_by_default": true
           }
         },
@@ -1088,7 +1088,7 @@
           "settings": {
             "category": "Maintenance",
             "question": "How do I clean and maintain my barrier mat?",
-            "answer": "<p>Daily vacuuming removes dry surface dirt. For deeper cleaning, our mats are compatible with injection-extraction cleaning equipment or mild shampoo washing under running water.</p>",
+            "answer": "<p>Vacuum regularly to remove dry grit. For deeper cleaning, use injection-extraction equipment or wash with mild detergent and water, then allow to dry fully.</p>",
             "open_by_default": false
           }
         },
@@ -1097,7 +1097,7 @@
           "settings": {
             "category": "Durability",
             "question": "What is the expected lifespan in high-traffic commercial areas?",
-            "answer": "<p>Our commercial-grade matting systems are built for endurance. In busy hotel or corporate lobbies, you can expect 5–7 years of peak performance with regular maintenance. Residential usage routinely exceeds 10 years.</p>",
+            "answer": "<p>In busy hotel or corporate entrances, UltiScrape typically delivers years of dependable service with regular maintenance, while lighter residential entrances last even longer.</p>",
             "open_by_default": false
           }
         },
@@ -1106,7 +1106,7 @@
           "settings": {
             "category": "Shipping & Delivery",
             "question": "What are your delivery turnaround times?",
-            "answer": "<p>Standard presized orders ship within 24–48 hours. Custom Made to Measure orders are crafted and dispatched within 5–7 business days with tracked delivery.</p>",
+            "answer": "<p>In-stock pre-sized orders dispatch promptly (typically delivered within 0–7 working days). Custom Made-to-Measure mats are crafted to specification before dispatch.</p>",
             "open_by_default": false
           }
         }
@@ -1127,7 +1127,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Practical answers on Made-to-Measure sizing, cleaning, durability, and dispatch lead times.",
         "enable_search": false,
         "search_placeholder": "Search questions (e.g., custom size, cleaning, warranty)...",
         "enable_categories": false,

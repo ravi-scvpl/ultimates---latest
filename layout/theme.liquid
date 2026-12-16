@@ -100,9 +100,8 @@
     display: none !important;
 }
 </style>
-    {%- if page_description -%}
-      <meta name="description" content="{{ page_description | escape }}">
-    {%- endif -%}
+    {%- assign resolved_meta_desc = page_description | default: shop.description | default: 'Ultimats manufactures engineered entrance mats, carpet floor mats, aluminium dust-buster systems, and made-to-measure matting solutions for homes and commercial spaces.' -%}
+    <meta name="description" content="{{ resolved_meta_desc | escape }}">
 
     {% render 'meta-tags' %}
 <link rel="stylesheet" href="{{ 'sc-style.css' | asset_url }}" media="print" onload="this.media='all'">

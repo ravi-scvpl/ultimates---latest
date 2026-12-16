@@ -70,15 +70,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "",
+            "title": "Careers at Ultimats",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h1"
           }
         },
         "text_6P6iEr": {
           "type": "text",
           "settings": {
-            "text": "<h1>Join Us</h1><p>Embark upon an enriching journey to build your career with us. At Ultimats, we believe in fostering a culture of growth, learning and innovation, where your talents can flourish and make a meaningful impact.</p><p>Joining our team means being part of a dynamic community that values diversity, collaboration, and continuous development. Whether you're just starting your career or looking to take the next step, we offer a range of exciting opportunities across various departments and disciplines.</p><p>Come, be a part of our mission and let's shape the future together and create value.</p>",
+            "text": "<p>We are building specialist floor matting solutions for homes, hotels, campuses, healthcare, and industrial facilities across India and beyond. Our team brings together manufacturing craft, custom fabrication, B2B specification, and digital commerce.</p><p>If you take pride in clear execution, long-term customer relationships, and practical problem-solving, we would like to hear from you.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -121,15 +122,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "Assistant Sales Manager (institutional sales)",
+            "title": "Current Opening: Assistant Sales Manager (Institutional Sales)",
             "font_size": 80,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_HkDA8i": {
           "type": "text",
           "settings": {
-            "text": "<p>Job responsibilities:  - Ensure presence of Ultimats Brand in each segment such as Hotels / Hospitals/ Institutions, etc. in your area of operation. - Prospect & identify opportunities and convert them into business. - Maintain and enhance relationship with customers by providing support, information and guidance. - Visit existing customers to strengthen relationship.</p>",
+            "text": "<p>We are hiring an energetic Sales Executive / Assistant Sales Manager to drive B2B and institutional growth across hotels, hospitals, corporate offices, and retail chains.</p><ul><li><strong>Key Responsibilities:</strong> Identify and build relationships with architects, facility managers, procurement heads, and contractors; present Ultimats solutions, arrange samples, close commercial quotations, and maintain disciplined pipeline tracking.</li><li><strong>Requirements:</strong> 1–5 years of B2B, building materials, institutional, or interior products sales experience; strong communication and site-consultation skills; comfort with regular field travel and CRM reporting.</li><li><strong>What We Offer:</strong> Competitive fixed pay with performance incentives, hands-on product training, and clear career progression.</li></ul><p>Send your CV and cover note to <a href=\"mailto:info@ultimats.com\">info@ultimats.com</a> or use the enquiry form below.</p>",
             "font_size": 90,
             "font_type": "body-font"
           }
@@ -168,8 +170,8 @@
     "contact_form_JykDrL": {
       "type": "contact-form",
       "settings": {
-        "heading": "Apply now",
-        "subtitle": "",
+        "heading": "Submit Your Interest",
+        "subtitle": "Share your background or reach us at info@ultimats.com.",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -181,11 +183,12 @@
         "show_twitter": false,
         "handle_twitter": "Find us on Twitter",
         "operation": "",
-        "response_time": "Thank you for contacting us. We will respond within 2 business days.",
+        "response_time": "Thank you for applying. Our hiring team will review your details shortly.",
         "font_size": 100,
         "background": "main-background",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     }
   },

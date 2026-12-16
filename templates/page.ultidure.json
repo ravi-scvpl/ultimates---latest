@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>Ultidure</strong>",
+        "heading": "UltiDure Commercial Barrier Mat",
         "heading_size": 48,
         "heading_color": "#ffffff",
-        "description": "<p>High-twist heat-set polyamide carpet matting with anti-skid nitrile rubber backing for extreme footfall resilience.<br/></p>",
+        "description": "High-twist PA 6.6 polyamide cut-pile carpet matting with anti-slip nitrile rubber backing for high-footfall commercial entrances.",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -43,7 +43,7 @@
             "image": "shopify://shop_images/hotel_2cbbe2bf-acbb-4e99-b0f1-812eb213aa6b.png",
             "title": "Hotels",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where it Performs",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "title": "Where It Performs",
+        "description": "<p>Engineered for busy corporate lobbies, airports, hotels, and all-weather entrance foyers.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -160,7 +160,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Extreme Traffic Endurance",
-            "text": ""
+            "text": "<p>High-twist PA 6.6 fibres resist crushing under heavy daily pedestrian traffic and rolling loads.</p>"
           }
         },
         "card_2": {
@@ -170,7 +170,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "High Water Retention",
-            "text": ""
+            "text": "<p>Open-tuft carpet architecture holds significant moisture and fine silt deep below shoe level.</p>"
           }
         },
         "card_3": {
@@ -180,7 +180,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Nitrile Rubber Backing",
-            "text": ""
+            "text": "<p>Flexible vulcanised nitrile rubber base lies flat, resists cracking, and grips polished commercial floors.</p>"
           }
         },
         "card_4": {
@@ -190,7 +190,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Machine Washable",
-            "text": ""
+            "text": "<p>Withstands commercial laundry washing at up to 50°C without losing pile resilience or border integrity.</p>"
           }
         }
       },
@@ -208,18 +208,18 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 75,
-        "heading": "Ultidure Properties",
+        "heading": "UltiDure Properties",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "description": "<p>Heat-set polyamide yarn tufted into an open-dirt structure with vulcanised nitrile rubber backing.</p>"
       }
     },
     "before_after_LEkwhC": {
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "See how UltiDure keeps high-traffic lobbies dry and reduces slip hazards across rainy and dusty seasons.",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -371,8 +371,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Cleaning Process",
-        "description": "<p>Effortless maintenance tailored to keep your UltiDure mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep UltiDure performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
@@ -462,7 +462,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ultidure_standard.png",
         "card1_title": "STANDARD SIZES",
@@ -623,8 +623,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "complete the Entrance Solution",
-        "description": "<p>Engineered for high-footfall public facilities, luxury hotels, and commercial buildings.</p>",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Pair UltiDure interior barrier runners with exterior scraper matting across multi-stage commercial entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -650,7 +650,7 @@
           "settings": {
             "category": "Custom Sizing",
             "question": "How is UltiDure a premium carpet matting product?",
-            "answer": "<ul><li>The carpet is tufted from PA 6.6, renowned for its durability, making it the ideal yarn for floor matting</li><li>The yarn is tightly twisted and heat-set - a process that effectively hides footprints on the carpet surface</li><li>The backing is composed of nitrile rubber, known for its exceptional flexibility and grip, which empowers the mat with a 100% anti-skid feature.</li><li>Mat borders are reinforced with extra nitrile rubber ensuring they are non-tearable</li></ul>",
+            "answer": "<p>UltiDure is tufted from high-twist PA 6.6 polyamide yarn—valued in commercial matting for abrasion resistance, bounce-back, and moisture retention.</p>",
             "open_by_default": true
           }
         },
@@ -677,7 +677,7 @@
           "settings": {
             "category": "Durability",
             "question": "Is UltiDure really so tough that it can be thrown in a washing-machine for cleaning?",
-            "answer": "<p>Yes. UltiDure is 100% machine-washable and can withstand over 150 commercial laundry wash-cycles.</p>",
+            "answer": "<p>Yes. Its vulcanised nitrile rubber backing and reinforced borders are designed to withstand repeated commercial laundry cycles (up to 50°C) when washed per care guidelines.</p>",
             "open_by_default": false
           }
         }
@@ -698,7 +698,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Answers on UltiDure PA 6.6 yarn construction, plain vs nibbed nitrile backing, machine washing, and custom sizing.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

@@ -1,1 +1,19 @@
-{"context":{"market":"in"},"parent":"page.corporate-resellers.json","sections":{"contact_form_JykDrL":{"settings":{"custom_address":"1007369","heading":"Connect With Us","subtitle":"Our Marketing Manager will get in touch with you"},"blocks":{}}}}
+{
+  "context": {
+    "market": "in"
+  },
+  "parent": "page.corporate-resellers.json",
+  "sections": {
+    "contact_form_JykDrL": {
+      "settings": {
+        "heading": "Connect With Our Corporate Sales Team",
+        "heading_tag": "h2",
+        "subtitle": "Tell us about your territory and customer sectors to get started.",
+        "show_address": false,
+        "custom_address": "",
+        "response_time": "Thank you for reaching out. Our Corporate Sales Team will respond within 1 business day."
+      },
+      "blocks": {}
+    }
+  }
+}

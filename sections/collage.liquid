@@ -16,7 +16,8 @@
 
 {% assign icon_style = settings.icons_style %}
 
-{%- assign collage_heading_selector = '#shopify-section-' | append: section.id | append: ' .collage__content h1.h0' -%}
+{%- assign collage_heading_tag = section.settings.heading_tag | default: 'h1' -%}
+{%- assign collage_heading_selector = '#shopify-section-' | append: section.id | append: ' .collage__content ' | append: collage_heading_tag | append: '.h0' -%}
 {%- render 'section-heading-style',
   selector: collage_heading_selector,
   desktop_size: section.settings.heading_size_desktop,
@@ -32,7 +33,7 @@
       style="--font-section-scale: {{ section.settings.font_size | divided_by: 100.0 }};"
     >
       {% if section.settings.title != blank %}
-        <h1 class="h0">{{ section.settings.title }}</h1>
+        <{{ collage_heading_tag }} class="h0">{{ section.settings.title }}</{{ collage_heading_tag }}>
       {% endif %}
       {% if section.settings.text != blank %}
         <div class="rte rte-setting">
@@ -216,6 +217,16 @@
       "id": "title",
       "label": "t:sections.collage.settings.title.label",
       "default": "Collage title"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "label": "Heading tag (SEO)",
+      "default": "h1",
+      "options": [
+        { "value": "h1", "label": "H1" },
+        { "value": "h2", "label": "H2" }
+      ]
     },
     {
       "type": "range",

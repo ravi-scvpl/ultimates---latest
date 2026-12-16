@@ -1,1 +1,69 @@
-{"sections":{"faq-header":{"type":"faq-header","settings":{"subtitle":"Have questions? We have answers."}},"faq_1":{"type":"collapsible-content","blocks":{"collapsible_row_1":{"type":"collapsible_row","settings":{"title":"What size should I buy?","row_content":"<p>If you’re not quite sure which size is right for you, refer to our size guides. They’re located on each product page.<\/p>"}},"collapsible_row_2":{"type":"collapsible_row","settings":{"title":"Can I cancel my order?","row_content":"<p>Depending on the status of your order, it may be possible to cancel the order.<\/p>"}}},"block_order":["collapsible_row_1","collapsible_row_2"],"settings":{"show_information":false,"title":"Orders"}},"faq_2":{"type":"collapsible-content","blocks":{"collapsible_row_1":{"type":"collapsible_row","settings":{"title":"What is your return policy?","row_content":"<p>We want to make sure you love what you buy! We offer free returns for 30 days on all eligible items and free exchanges for 90 days. Items must be unopened with all tags attached.<\/p>"}},"collapsible_row_2":{"type":"collapsible_row","settings":{"title":"How can I start a return?","row_content":"<p>Please navigate to our Returns Portal and enter your order number and zip code. Follow the instructions on the screen to request a prepaid return label.<\/p>"}}},"block_order":["collapsible_row_1","collapsible_row_2"],"settings":{"show_information":false,"title":"Returns"}}},"order":["faq-header","faq_1","faq_2"]}
+{
+  "sections": {
+    "faq-header": {
+      "type": "faq-header",
+      "settings": {
+        "subtitle": "Answers on sizing, custom orders, delivery timelines, and returns."
+      }
+    },
+    "faq_1": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_1": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "What size floor mat should I buy?",
+            "row_content": "<p>For most doorways, choose a mat at least as wide as your door opening so both feet make contact as people walk in. Check our ready-to-use size options on each product page, or use our <a href=\"/pages/made-to-measure-page\">Made-to-Measure guide</a> for bespoke widths and lengths.</p>"
+          }
+        },
+        "collapsible_row_2": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "How long does shipping take and can I cancel my order?",
+            "row_content": "<p>Domestic orders across India are normally dispatched and delivered within 0–7 working days (unless otherwise agreed at order confirmation) via Shiprocket and Delhivery. If you need to change or cancel an order before dispatch, contact us promptly at <a href=\"mailto:info@ultimats.com\">info@ultimats.com</a> or WhatsApp <strong>85955 88680</strong>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_1",
+        "collapsible_row_2"
+      ],
+      "settings": {
+        "show_information": false,
+        "title": "Orders"
+      }
+    },
+    "faq_2": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_1": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "What is your return policy?",
+            "row_content": "<p>We offer a <strong>7-day return policy</strong> on ready-to-use pre-sized Ultimats products. Items must be unused, unwashed, and in their original condition and packaging. Please note that <strong>Made-to-Measure</strong> custom-cut mats cannot be returned or cancelled once cut, except in cases of a manufacturing defect or an incorrect cut size.</p>"
+          }
+        },
+        "collapsible_row_2": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "How do I start a return or report an issue?",
+            "row_content": "<p>To initiate an eligible return or report damaged or incorrect goods (within 7 days of delivery), message us on WhatsApp at <strong>85955 88680</strong> or email <a href=\"mailto:info@ultimats.com\">info@ultimats.com</a> with your order number and photos of the product. Full details are set out in our <a href=\"/policies/refund-policy\">Refund Policy</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_1",
+        "collapsible_row_2"
+      ],
+      "settings": {
+        "show_information": false,
+        "title": "Returns & Exchanges"
+      }
+    }
+  },
+  "order": [
+    "faq-header",
+    "faq_1",
+    "faq_2"
+  ]
+}

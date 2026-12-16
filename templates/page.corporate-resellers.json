@@ -70,15 +70,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "",
+            "title": "Corporate Resellers & Channel Partners",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h1"
           }
         },
         "text_6P6iEr": {
           "type": "text",
           "settings": {
-            "text": "<h1>Corporate Resellers</h1><p>We are a market leader in the matting industry worldwide, and our brands are well-recognized and highly successful for functionality, lasting performance and aesthetics.</p><p> With our Company's vision of playing an instrumental role in promoting a clean and dust-free environment, we are looking for Business Partners in your city for Corporate Sales.</p>",
+            "text": "<p>Ultimats partners with facility supply houses, institutional distributors, and regional resellers across India and export markets. By working with a specialist matting manufacturer, partners can offer reliable stock availability, consistent build quality, and both standard and made-to-measure product lines.</p><p>From office campuses and hotels to hospitals and industrial estates, every commercial facility needs durable entrance protection—giving resellers recurring demand alongside clear margin structures and technical backing.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -124,15 +125,16 @@
           "type": "heading",
           "settings": {
             "badge": "",
-            "title": "The Ultimats Corporate Reseller Program",
+            "title": "Partner with Ultimats",
             "font_size": 100,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h2"
           }
         },
         "text_HkDA8i": {
           "type": "text",
           "settings": {
-            "text": "<h4><strong>What can I sell?</strong></h4><p>As an Ultimats Corporate Reseller, you will have preferred access to our full range of customized matting products for sale to corporates and institutions.</p><h4><strong>How can I make money?</strong></h4><p>You will receive commission for every mat you sell. Your commissions increase as your total sales increase. For every confirmed order, Ultimats will custom-manufacture the mats, invoice and dispatch the same to you or your corporate customer. So you do not need to invest in stocks, maintain a warehouse, or carry any delivery hassles. And should you prefer Ultimats to directly invoice the customer, you are also relieved from registering yourself with the GST Authorities.</p><p>Simple, isn't it? Just meet our eligibility criteria, book orders and start earning money from today itself.</p><h4><strong>Who should join the program?</strong></h4><p>Marketing firms, interior designers, project consultants, vendors to corporates and institutions, freelance mat sellers, housekeeping firms, dynamic individuals or any firm that provides complementary products and services. </p><p>If you have the solutions and reseller experience to deliver true customer value marketing information, the Ultimats Corporate Reseller Programme may just be right for you.</p>",
+            "text": "<p>Joining our reseller network gives your sales team direct access to product training, physical sample kits, quotation support, and flexible fulfilment options—from drop-ship custom orders to stocked pre-sized packs.</p><p>Submit your company details below and our Corporate Sales Team will share onboarding documentation and commercial terms.</p>",
             "font_size": 90,
             "font_type": "body-font"
           }
@@ -171,8 +173,8 @@
     "contact_form_JykDrL": {
       "type": "contact-form",
       "settings": {
-        "heading": "Get in Touch with Us",
-        "subtitle": "Our Customer Service Manager will connect with you",
+        "heading": "Apply to Become a Reseller",
+        "subtitle": "Our Corporate Sales Team will get in touch within 1 business day.",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -184,11 +186,12 @@
         "show_twitter": false,
         "handle_twitter": "Find us on Twitter",
         "operation": "",
-        "response_time": "Thank you for contacting us. We will respond within 2 business days.",
+        "response_time": "Thank you for your enquiry. Our Corporate Sales Team will reply within 1 business day.",
         "font_size": 100,
         "background": "main-background",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     }
   },

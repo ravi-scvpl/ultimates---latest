@@ -3,7 +3,9 @@
   "sections": {
     "hero": {
       "type": "premium-commercial-hero",
-      "settings": {}
+      "settings": {
+        "subheadline": "<p>Custom-engineered entrance systems designed to protect stone, timber, and terrazzo floors, trap dirt at the threshold, and uphold visitor safety across demanding commercial estates.</p>"
+      }
     },
     "bento": {
       "type": "premium-commercial-bento",
@@ -67,24 +69,27 @@
           "type": "feature_item",
           "settings": {
             "icon": "architecture",
-            "title": "Bulk Sizing Support",
-            "description": "Custom widths up to 12m for expansive airport and mall entrances."
+            "title": "All-Weather Moisture Control",
+            "description": "Custom widths up to 12m for expansive airport and mall entrances.",
+            "text": "<p>Two-stage scraping and high-twist absorption zones intercept mud, grit, and monsoon rainwater before it enters the lobby, helping cut housekeeping effort and slip incidents.</p>"
           }
         },
         "feature_2": {
           "type": "feature_item",
           "settings": {
             "icon": "branding_watermark",
-            "title": "Custom Branding",
-            "description": "Inlaid logos with laser-precision cutting for corporate identity."
+            "title": "Bespoke Sizing & Logo Integration",
+            "description": "Inlaid logos with laser-precision cutting for corporate identity.",
+            "text": "<p>Fabricated to fit sunken matwells and extra-wide doorways seamlessly, with optional brand emblem inlay and heavy-duty borders engineered for sustained foot and trolley traffic.</p>"
           }
         },
         "feature_3": {
           "type": "feature_item",
           "settings": {
             "icon": "build",
-            "title": "Maintenance Guidance",
-            "description": "Comprehensive schedules to ensure 10+ year product lifespan."
+            "title": "Wheelchair & Cart Friendly Profiles",
+            "description": "Comprehensive schedules to ensure 10+ year product lifespan.",
+            "text": "<p>Low-profile bevelled edges and stable rollable aluminium or reinforced vinyl frames provide smooth passage for wheelchairs, strollers, luggage trolleys, and pallet carts.</p>"
           }
         }
       },
@@ -94,12 +99,15 @@
         "feature_3"
       ],
       "settings": {
-        "fallback_author_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAaLtvLp_eZjPqgrWR-fJzWOxYJX8VB99Uf3hNsXKCna5tYRm99L6BfpbFfnda2nrRTXiDzp-W0ZkS0638FQFHNg5ls8wZOjwkfHnTNfoXpynZuQuC9pqWp2xPHsRbqQN5gAZ_oATWiGx448xKklMjJOLxlYIszpmEUVyAldpPubXua_Dr_tUGN9E69CpsQZBgwA-9NGxuu_Y77Jn0Jc_ewUdbIWQQ7NoPxIRh-5clFVZI-ue6iCaYphKZd7u6cJq6HkwtkXel2YXE"
+        "fallback_author_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAaLtvLp_eZjPqgrWR-fJzWOxYJX8VB99Uf3hNsXKCna5tYRm99L6BfpbFfnda2nrRTXiDzp-W0ZkS0638FQFHNg5ls8wZOjwkfHnTNfoXpynZuQuC9pqWp2xPHsRbqQN5gAZ_oATWiGx448xKklMjJOLxlYIszpmEUVyAldpPubXua_Dr_tUGN9E69CpsQZBgwA-9NGxuu_Y77Jn0Jc_ewUdbIWQQ7NoPxIRh-5clFVZI-ue6iCaYphKZd7u6cJq6HkwtkXel2YXE",
+        "heading": "Designed for Heavy-Traffic Estates"
       }
     },
     "enquiry": {
       "type": "premium-commercial-enquiry",
-      "settings": {}
+      "settings": {
+        "subtitle": "<p>Share your architectural drawings, entrance dimensions, or volume schedule for specialist product recommendations, sample packs, and project pricing.</p>"
+      }
     }
   },
   "order": [

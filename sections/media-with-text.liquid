@@ -37,13 +37,14 @@
                         {{ block.settings.badge | escape }}
                       </div>
                     {%- endif -%}
-                    <h2
+                    {% assign mwt_heading_tag = block.settings.heading_tag | default: 'h2' %}
+                    <{{ mwt_heading_tag }}
                       class="h2 {{ block.settings.font_type }} feature-row__title"
                       style="--font-section-scale: {{ block.settings.font_size | divided_by: 100.0 }};"
                       {{ block.shopify_attributes }}
                     >
                       {{ block.settings.title | escape }}
-                    </h2>
+                    </{{ mwt_heading_tag }}>
                   {%- when 'text' -%}
                     <div
                       class="rte rte-setting featured-row__subtext {{ block.settings.font_type }}"
@@ -480,6 +481,16 @@
           "id": "title",
           "label": "t:sections.media-with-text.blocks.heading.settings.title.label",
           "default": "Image with text"
+        },
+        {
+          "type": "select",
+          "id": "heading_tag",
+          "label": "Heading tag (SEO)",
+          "default": "h2",
+          "options": [
+            { "value": "h1", "label": "H1" },
+            { "value": "h2", "label": "H2" }
+          ]
         },
         {
           "type": "range",

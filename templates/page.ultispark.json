@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>Ultispark</strong>",
+        "heading": "UltiSpark Architectural Entrance Mat",
         "heading_size": 48,
         "heading_color": "#ffffff",
-        "description": "<p>Luxury patterned architectural entrance matting engineered for high aesthetic appeal and dirt trapping.<br/></p>",
+        "description": "Patterned architectural entrance matting combining refined interior aesthetics with practical dirt and moisture trapping.",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -43,7 +43,7 @@
             "image": "shopify://shop_images/hotel_27d897f0-a5de-4a61-8fec-68804284c009.png",
             "title": "Hotels",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -132,7 +132,7 @@
       "settings": {
         "subtitle": "",
         "title": "Where It Performs",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "description": "<p>Tailored for luxury retail boutiques, architectural lobbies, corporate reception areas, and premium residences.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -160,7 +160,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Architectural Pattern Design",
-            "text": "<p>Alternate loops of stiff and soft fibers for dual action of scraping and drying</p>"
+            "text": "<p>Alternating textured bands provide subtle visual rhythm alongside dual scraping and drying action.</p>"
           }
         },
         "card_2": {
@@ -170,7 +170,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "High Dirt Retention",
-            "text": "<p>Extended vinyl borders for stability and neat looks</p>"
+            "text": "<p>Dense multi-height fibres hide grit below the walking surface to maintain a clean entrance look.</p>"
           }
         },
         "card_3": {
@@ -180,7 +180,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Double-Compressed Borders",
-            "text": ""
+            "text": "<p>Double-compressed perimeter vinyl borders resist edge wear and sit neatly on finished floors.</p>"
           }
         }
       },
@@ -196,18 +196,18 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 40,
-        "heading": "Ultispark ProProperties&nbsp;",
+        "heading": "UltiSpark Properties",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "description": "<p>Textured architectural surface construction built to welcome guests while capturing tracked-in dust and dampness.</p>"
       }
     },
     "before_after_dU69HD": {
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "See how UltiSpark protects boutique timber, stone, and marble floors while elevating reception presentation.",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -341,7 +341,7 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "Technical Specification&nbsp;",
+        "heading": "Technical Specifications",
         "heading_size": 36,
         "heading_color": "#111111",
         "subheading": "Engineered for luxury commercial entrances and boutique office buildings.",
@@ -370,8 +370,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Cleaning Process",
-        "description": "<p>Effortless maintenance tailored to keep your UltiSpark mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep UltiSpark performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
@@ -417,7 +417,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ultispark_standard_converted.webp",
         "card1_title": "STANDARD SIZES",
@@ -458,7 +458,7 @@
           "settings": {
             "product": "ulticlean-carpet-mat-1",
             "url": "",
-            "title": "Ulticlean",
+            "title": "UltiClean",
             "tag": "Luxury Look",
             "description": "Enhances modern office aesthetics with geometric texture.",
             "feature_1": "Patterned Design",
@@ -514,8 +514,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Complete the Entrance Solution",
-        "description": "<p>Engineered for high-end boutique entrances, showrooms, and luxury commercial spaces.</p>",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Pair UltiSpark indoor reception matting with heavy outdoor barrier mats at building perimeters.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -541,7 +541,7 @@
           "settings": {
             "category": "Custom Sizing",
             "question": "Can I order a custom size mat?",
-            "answer": "<p>Yes! Most of our commercial barrier mat ranges can be manufactured to your exact dimensions. Specify width and length to the millimeter for a seamless architectural entrance fit.</p>",
+            "answer": "<p>Yes. Contact our specification team or order custom Made-to-Measure sizes fitted for recessed matwells and boutique doorways.</p>",
             "open_by_default": true
           }
         },
@@ -550,7 +550,7 @@
           "settings": {
             "category": "Maintenance",
             "question": "How do I clean and maintain my barrier mat?",
-            "answer": "<p>Daily vacuuming removes dry surface dirt. For deeper cleaning, our mats are compatible with injection-extraction cleaning equipment or mild shampoo washing under running water.</p>",
+            "answer": "<p>Vacuum regularly to keep patterned grooves clear; for periodic deep cleaning, use hot-water extraction or gentle mild-soap washing and let dry fully.</p>",
             "open_by_default": false
           }
         },
@@ -559,7 +559,7 @@
           "settings": {
             "category": "Durability",
             "question": "What is the expected lifespan in high-traffic commercial areas?",
-            "answer": "<p>Our commercial-grade matting systems are built for endurance. In busy hotel or corporate lobbies, you can expect 5–7 years of peak performance with regular maintenance.</p>",
+            "answer": "<p>Designed for indoor commercial entrances and upscale lobbies, UltiSpark delivers years of crisp presentation with routine vacuuming.</p>",
             "open_by_default": false
           }
         }
@@ -579,7 +579,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Questions about custom architectural sizing, textured pattern performance, cleaning, and floor compatibility.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

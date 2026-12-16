@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "Ultimat",
+        "heading": "Ultimat Heavy-Duty Vinyl Loop Mat",
         "heading_size": 68,
         "heading_color": "#ffffff",
-        "description": "<p>Premium quality vinyl looped barrier matting<br/><br/></p>",
+        "description": "Heavy-duty vinyl looped barrier matting for high-traffic entrances, wet walkways, and exterior zones.",
         "description_size": 25,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -43,7 +43,7 @@
             "image": "shopify://shop_images/hotel.png",
             "title": "Hotels",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where it Performs",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "title": "Where It Performs",
+        "description": "<p>Built for high-footfall entrances, wet walkways, poolsides, and demanding commercial and residential spaces.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -160,7 +160,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "All-Weather Vinyl Coils",
-            "text": "<p>backing holds collected debris from floor for subsequent removal</p>"
+            "text": "<p>Extruded vinyl loops scrape and trap grit and moisture from footwear across changing weather.</p>"
           }
         },
         "card_2": {
@@ -169,8 +169,8 @@
             "video": "shopify://files/videos/ultimat property 1.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Conceals Massive Dirt",
-            "text": "<p>Ultimat Unbacked: Open bottom allows debris and moisture to fall-through to the floor</p>"
+            "title": "Conceals Dirt & Moisture",
+            "text": "<p>Open-grid loop structure conceals debris below the walking surface and aids rapid drainage on unbacked options.</p>"
           }
         },
         "card_3": {
@@ -179,8 +179,8 @@
             "video": "shopify://files/videos/ultimat property 2.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Easy Hose-Down Wash",
-            "text": "<p>Ultimat with borders: for flat surfaces with all-around compressed beveled edges</p>"
+            "title": "Easy Hose-Down Cleaning",
+            "text": "<p>Rinse away trapped mud and grime quickly with a standard garden hose or pressure washdown.</p>"
           }
         },
         "card_4": {
@@ -189,8 +189,8 @@
             "video": "shopify://files/videos/ultimat-property 4.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Safety Beveled Edges",
-            "text": "<p>Ultimat without borders: to place in recessed areas/matwells</p>"
+            "title": "Bevelled Safety Borders",
+            "text": "<p>Optional all-around bevelled edges reduce trip hazards on loose-lay flat floors; borderless fits recessed matwells.</p>"
           }
         }
       },
@@ -208,18 +208,18 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 65,
-        "heading": "Ultimat Properties&nbsp;",
+        "heading": "Ultimat Properties",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "description": "<p>Designed for reliable dirt trapping, drainage, and everyday outdoor durability.</p>"
       }
     },
     "before_after_fVKLNh": {
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "See how Ultimat traps surface grit and drains moisture to keep indoor floors cleaner between cleans.",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -360,7 +360,7 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "Technical Specifications&nbsp;",
+        "heading": "Technical Specifications",
         "heading_size": 36,
         "heading_color": "#111111",
         "subheading": "Engineered for outdoor exterior building entrances, poolsides, and wet walkways.",
@@ -389,8 +389,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Cleaning Process",
-        "description": "<p>Effortless maintenance tailored to keep your UltiMat mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep Ultimat performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
@@ -480,7 +480,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ultimat_standard_converted.webp",
         "card1_title": "STANDARD SIZES",
@@ -655,8 +655,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Where it Performs",
-        "description": "<p>Engineered for outdoor building perimeters, industrial entryways, and poolsides.</p>",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Follow outdoor Ultimat scraper loops with indoor wiper mats for multi-zone dirt and moisture control.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -691,7 +691,7 @@
           "settings": {
             "category": "Maintenance",
             "question": "Should I order Ultimat with or without borders?",
-            "answer": "<p>if you are placing the mat in a matwell or recessed area, you should pick our product without borders. If however, the mat will be laid loose on a flat floor, we recommend our all-around compressed borders as they significantly reduce trip and fall accidents, increase mat longevity and are aesthetically more appealing, giving an overall neat and finished appearance.<br/><br/></p>",
+            "answer": "<p>If you are placing the mat in a recessed matwell, choose the borderless option. If laying the mat loose on a flat floor, choose all-around bevelled borders to help reduce trip hazards, protect edges, and create a neat finish.</p>",
             "open_by_default": false
           }
         },
@@ -700,7 +700,7 @@
           "settings": {
             "category": "Durability",
             "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>The Americans with Disabilities Act sets specific codes regulations for public and commercial buildings so that people with a wide range of disabilities can freely and easily access all areas of these buildings. The ADA even has very specific guidelines on entrance mats. The best mats for wheelchairs are our recessed metal mats and our surface-mount mats. Ensure easy access to all who enter your facility.</p><p><strong>The ADA has these set of guidelines:</strong></p><p>Carpet must be securely affixed to the ground, have a stiff or no backing at all, and be no more than 12.5mm thick. If the carpet is more than 12.5mm thick, there must be a beveled edge for wheels to effortlessly glide over.<br/></p><p>Recessed entrance grates/mats need to have less than 12.5mm between pieces to prevent wheels or any other movement facilitating equipment to get caught.</p><p>Ultimat satisfies all ADA regulatory guidelines.</p>",
+            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
             "open_by_default": false
           }
         }
@@ -720,7 +720,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Practical answers on backed vs unbacked Ultimat coils, bordered vs matwell sizing, and care.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

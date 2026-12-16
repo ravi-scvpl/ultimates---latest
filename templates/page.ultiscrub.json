@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>Ultiscrub</strong>",
+        "heading": "UltiScrub DualTread Barrier Mat",
         "heading_size": 62,
         "heading_color": "#ffffff",
-        "description": "<p>High-performance scraper-dryer commercial matting</p>",
+        "description": "High-performance DualTread scraper-and-dryer commercial loop-pile matting with reinforced vinyl borders.",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -85,7 +85,7 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Application Area",
+        "title": "Where UltiScrub Performs",
         "description": "",
         "header_alignment": "center",
         "title_font_size": 26,
@@ -159,7 +159,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Intensive Dirt Scraping",
-            "text": "<p>Loops of stiff and soft fibers for dual action of scraping and retention&nbsp;</p>"
+            "text": "<p>Alternating stiff and soft polypropylene loops scrape stubborn dirt while trapping moisture below foot level.</p>"
           }
         },
         "card_2": {
@@ -168,7 +168,7 @@
             "video": "shopify://files/videos/UltiScrub_USP_2_C1.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Anti-slip Backing",
+            "title": "Anti-Slip Vinyl Backing",
             "text": "<p>Strong vinyl backing for stability and durability</p>"
           }
         },
@@ -196,10 +196,10 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 60,
-        "heading": "Why UltiScrub?&nbsp;",
+        "heading": "Why UltiScrub?",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p>Powerful Cleaning. Uncompromising Durability. Superior Aesthetics.</p>"
+        "description": "<p>Dual-stiffness looped fibres pair active grit scraping with moisture absorption in one heavy-duty mat.</p>"
       }
     },
     "three_layer_feature_main": {
@@ -222,8 +222,8 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "Compare doorway cleanliness before and after installing DualTread scraper-dryer loop matting.",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -365,7 +365,7 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "Technical Specifications&nbsp;",
+        "heading": "Technical Specifications",
         "heading_size": 26,
         "heading_color": "#111111",
         "subheading": "Designed for heavy commercial traffic with precision manufacturing standards.",
@@ -394,8 +394,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Cleaning & Maintenance",
-        "description": "<p>Effortless maintenance tailored to keep your UltiScrub mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep UltiScrub performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "box1_badge": "",
@@ -485,7 +485,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 26,
         "card1_image": "shopify://shop_images/Ultiscrub_standard_converted.webp",
         "card1_title": "STANDARD SIZES",
@@ -526,9 +526,9 @@
           "settings": {
             "product": "ulticlean-carpet-mat-1",
             "url": "",
-            "title": "Ulticlean",
+            "title": "UltiClean",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "",
             "feature_2": "",
             "feature_3": ""
@@ -565,11 +565,11 @@
           "settings": {
             "product": "ultiscrape-custom-size-entrance-mat",
             "url": "",
-            "title": "Ultiscrape",
+            "title": "UltiScrape",
             "tag": "Ideal Location",
             "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
             "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
+            "feature_2": "Easy Sanitisation",
             "feature_3": "Wheelchair Safe"
           }
         },
@@ -591,7 +591,7 @@
           "settings": {
             "product": "ultizig-custom-size-backed-barrier-mat",
             "url": "",
-            "title": "Ultizig",
+            "title": "UltiZig",
             "tag": "Ideal Location",
             "description": "Maximum debris retention and water absorption at main building access points.",
             "feature_1": "Debris Control",
@@ -611,8 +611,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Complete the Entrance Solution",
-        "description": "",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Combine UltiScrub with heavy outdoor scraper grates or interior luxury polyamide mats.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -638,7 +638,7 @@
           "settings": {
             "category": "Custom Sizing",
             "question": "How does UltiScrub have a combined scraping and drying action?",
-            "answer": "<p>Yes! Most of our commercial barrier mat ranges can be manufactured to your exact dimensions. Specify width and length to the millimeter for a seamless architectural entrance fit.<br/><br/></p>",
+            "answer": "<p>UltiScrub combines two yarn types in one looped pile: stiff monofilament scraping bands brush coarse dirt off shoes, while softer absorbent yarns trap moisture and fine dust.</p>",
             "open_by_default": true
           }
         },
@@ -647,7 +647,7 @@
           "settings": {
             "category": "Maintenance",
             "question": "Is UltiScrub easy to clean?",
-            "answer": "<p>Yes. UltiScrub is 100% washable and quick-drying. Tap or vacuum for light cleaning or hose-down with water for deep-cleaning</p>",
+            "answer": "<p>Yes. Tap or vacuum for quick weekly cleaning, or hose down with clean water and mild detergent for a deep wash, then allow it to dry fully.</p>",
             "open_by_default": false
           }
         },
@@ -656,7 +656,7 @@
           "settings": {
             "category": "General",
             "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>The Americans with Disabilities Act sets specific codes regulations for public and commercial buildings so that people with a wide range of disabilities can freely and easily access all areas of these buildings. The ADA even has very specific guidelines on entrance mats. The best mats for wheelchairs are our recessed metal mats and our surface-mount mats. Ensure easy access to all who enter your facility.</p><p><strong>The ADA has these set of guidelines:</strong></p><p>Carpet must be securely affixed to the ground, have a stiff or no backing at all, and be no more than 12.5mm thick. If the carpet is more than 12.5mm thick, there must be a beveled edge for wheels to effortlessly glide over.<br/></p><p>Recessed entrance grates/mats need to have less than 12.5mm between pieces to prevent wheels or any other movement facilitating equipment to get caught.</p><p>UltiScrub satisfies all ADA regulatory guidelines.</p>",
+            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
             "open_by_default": false
           }
         },
@@ -686,7 +686,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Answers on DualTread loop construction, cleaning, bordered vs matwell sizing, and accessibility guidelines.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

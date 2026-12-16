@@ -43,8 +43,8 @@
       ],
       "name": "t:sections.media-grid.name",
       "settings": {
-        "title": "",
-        "text": "",
+        "title": "Floor Mats for Your Home",
+        "text": "Practical, custom-fit doorway, kitchen, utility, and balcony mats built for clean, slip-safe modern homes.",
         "font_size": 100,
         "color_text": "primary-text-1",
         "button_label": "",
@@ -56,7 +56,8 @@
         "description_on_hover": true,
         "text_position": "bottom-left",
         "padding_top": 20,
-        "padding_bottom": 20
+        "padding_bottom": 20,
+        "heading_tag": "h1"
       }
     },
     "media_grid_W8PRT": {
@@ -127,7 +128,7 @@
       ],
       "name": "t:sections.media-grid.name",
       "settings": {
-        "title": "CHOOSE THE RIGHT MAT",
+        "title": "Choose the Right Mat for Each Area",
         "text": "Because every space is different, your mat should be too.",
         "font_size": 80,
         "color_text": "primary-text-1",
@@ -140,7 +141,8 @@
         "description_on_hover": true,
         "text_position": "bottom-left",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     },
     "featured_shops_YNaGt": {
@@ -184,7 +186,7 @@
       ],
       "name": "t:sections.featured-shops.presets.name",
       "settings": {
-        "title": "WHERE TO USE",
+        "title": "Where Ultimats Performs at Home",
         "font_size": 100,
         "color_text": "primary-text-1",
         "circle_size": 200,
@@ -314,11 +316,11 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Proof, Not Promises",
-        "description": "Slide to compare life before and after Ultimats protect your entrances.",
+        "title": "Compare Cleanliness at Your Doorstep",
+        "description": "Slide to see the difference structured entrance matting makes to floor dust and moisture.",
         "font_size": 100,
         "label_before": "Without Ultimats",
-        "label_after": "With ULTIMATS",
+        "label_after": "With Ultimats",
         "initial_position": 50,
         "button_label": "",
         "button_link": "",
@@ -533,7 +535,7 @@
       ],
       "name": "t:sections.collection-list.presets.name",
       "settings": {
-        "title": "MAINTENANCE IS EASY",
+        "title": "Easy Everyday Maintenance",
         "subheading": "",
         "color_text": "primary-text-1",
         "font_size": 100,
@@ -551,7 +553,7 @@
       "type": "featured-collection",
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
-        "title": "Featured collection",
+        "title": "Popular Home Mats",
         "font_size": 100,
         "color_text": "primary-text-1",
         "collection": "shop-floormats",
@@ -704,11 +706,11 @@
         "title": "FAQ",
         "description": "<p>Choosing the right mat can be challenging. Explore our FAQs to find the perfect fit—Ultimats has a solution for every need.</p>",
         "email_label": "Email",
-        "email": "support@archercommerce.com",
+        "email": "info@ultimats.com",
         "phone_label": "Phone",
-        "phone": "(212) 555-1000",
-        "hours_label": "Average response time",
-        "hours": "2 hours",
+        "phone": "+91 79828 15749",
+        "hours_label": "Response Time",
+        "hours": "Within 1 business day (Mon–Sat)",
         "font_size": 100,
         "background": "background-modal",
         "padding_top": 44,
@@ -718,7 +720,7 @@
     "contact_form_tXTktH": {
       "type": "contact-form",
       "settings": {
-        "heading": "need product support or a quote?",
+        "heading": "Need Product Support or a Quote?",
         "subtitle": "Our Customer Service Team Will Connect With You",
         "show_email": false,
         "show_phone": false,
@@ -731,11 +733,12 @@
         "show_twitter": false,
         "handle_twitter": "Find us on Twitter",
         "operation": "",
-        "response_time": "Thank you for contacting us. We will respond within 2 working days",
+        "response_time": "Thank you for contacting us. We will reply within 1 business day.",
         "font_size": 100,
         "background": "main-background",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     }
   },

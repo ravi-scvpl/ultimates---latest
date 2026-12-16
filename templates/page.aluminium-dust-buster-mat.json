@@ -14,8 +14,8 @@
       "type": "premium-hero",
       "settings": {
         "tagline": "ALUMINIUM ENTRANCE GRATES",
-        "heading": "Robust. Architectural. _Indestructible._",
-        "subheading": "Top-of-the-line aluminium entrance matting systems designed to endure the most challenging high-traffic environments.",
+        "heading": "Architectural. Modular. _Built to Last._",
+        "subheading": "Anodised aluminium entrance matting systems designed for demanding commercial lobbies, hospitals, and transport hubs.",
         "image": "shopify://shop_images/Entrance.png",
         "btn_1_text": "Configure Mat",
         "btn_1_link": "#technical",
@@ -23,7 +23,7 @@
         "btn_2_link": "#contact",
         "show_proof_widget": true,
         "proof_icon": "verified",
-        "proof_label": "RATED #1",
+        "proof_label": "COMMERCIAL GRADE",
         "proof_value": "Architect-Approved 5 Year Warranty"
       }
     },
@@ -42,7 +42,7 @@
           "type": "media_card",
           "settings": {
             "image": "shopify://shop_images/Brush_Rub_Side.png",
-            "title": "Look inside",
+            "title": "Brush & Rubber Hybrid",
             "text": "Alternate brush and ribbed rubber infills for heavy scraping with slip protection (Zone 1)."
           }
         },
@@ -51,7 +51,7 @@
           "settings": {
             "image": "shopify://shop_images/Screenshot_2024-02-18_at_11.57.25_AM.png",
             "title": "UltiRub",
-            "text": "Heavy duty rubber ribs for scraping and slip protection (Zone 1 & 2)."
+            "text": "Heavy-duty ribbed rubber strips for aggressive scraping and wet slip resistance (Zones 1 & 2)."
           }
         }
       },
@@ -61,8 +61,8 @@
         "card_3"
       ],
       "settings": {
-        "heading": "CHOICE OF MAT INSERTS",
-        "subheading": "Customizable mat inserts in configurations best-suited to your application."
+        "heading": "Choice of Mat Inserts",
+        "subheading": "Configure infill strips—carpet, ribbed rubber, or brush—to suit your entrance zone and footfall."
       }
     },
     "collage_styles": {
@@ -107,7 +107,7 @@
       "type": "premium-technical-specs",
       "settings": {
         "heading": "Technical Specifications",
-        "description": "UltiGrate satisfies all regulatory guidelines, including ADA accessibility requirements.",
+        "description": "Confirm exact matwell depth, wheelchair threshold clearances, and applicable local accessibility standards before specifying.",
         "spec_1_title": "Material Composition",
         "spec_1_content": "<ul><li><strong>Frame:</strong> 6063T6 Anodized Aluminium.</li><li><strong>Base:</strong> TPR Anti-slip Rubber.</li><li><strong>Infill Options:</strong> Brush, Rubber, Ribbed Carpet, PA Carpet.</li></ul>",
         "spec_2_title": "Durability & Traffic",
@@ -192,18 +192,19 @@
     "contact": {
       "type": "premium-contact",
       "settings": {
-        "title": "Need product support?",
-        "tagline": "Our Customer Service Team Will Connect With You",
+        "title": "Need a Custom Quote or Specification Help?",
+        "tagline": "Our commercial team can advise on matwell sizing, infill selection, and installation.",
         "address": "Ultimate Industries Limited, Plot 32, Naharpur Nawada Road, Sector 81, Gurgaon 122004, Haryana, INDIA",
         "hours": "<p>Monday - Saturday<br>8am - 5pm</p>",
         "email": "info@ultimats.com",
         "phone": "+91 79828 15749",
         "payment_title": "Online Direct Payment Link",
         "payment_desc": "Use this payment link for making direct online payments for specific offline transactions.",
-        "payment_button_label": "Direct Payment",
+        "payment_button_label": "Pay Online",
         "payment_button_link": "https://pages.razorpay.com/ultimats_payments",
         "map_embed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5228.7760392511145!2d76.9364451410703!3d28.38886693384552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d3de63fcdd98f%3A0x478c2588f9e4ea77!2sUltimate%20Industries%20Limited!5e0!3m2!1sen!2sin!4v1708343809942!5m2!1sen!2sin\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>",
-        "contact_image": "shopify://shop_images/sara (2).png"
+        "contact_image": "shopify://shop_images/sara (2).png",
+        "heading_tag": "h2"
       }
     },
     "contained_video_box": {
@@ -227,8 +228,8 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "See how recessed aluminium entrance grates reduce tracked-in grit and wet footprints at busy thresholds.",
         "font_size": 100,
         "label_before": "Before",
         "label_after": "After",
@@ -248,9 +249,9 @@
           "settings": {
             "product": "ulticlean-carpet-mat-1",
             "url": "",
-            "title": "Ulticlean",
+            "title": "UltiClean",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "",
             "feature_2": "",
             "feature_3": ""
@@ -287,11 +288,11 @@
           "settings": {
             "product": "ultiscrape-custom-size-entrance-mat",
             "url": "",
-            "title": "Ultiscrape",
+            "title": "UltiScrape",
             "tag": "Ideal Location",
             "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
             "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
+            "feature_2": "Easy Sanitisation",
             "feature_3": "Wheelchair Safe"
           }
         },
@@ -313,7 +314,7 @@
           "settings": {
             "product": "ultizig-custom-size-backed-barrier-mat",
             "url": "",
-            "title": "Ultizig",
+            "title": "UltiZig",
             "tag": "Ideal Location",
             "description": "Maximum debris retention and water absorption at main building access points.",
             "feature_1": "Debris Control",
@@ -333,8 +334,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Complete the Entrance Solution",
-        "description": "",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Pair aluminium grates with secondary indoor wiper and carpet mats for complete multi-zone protection.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,

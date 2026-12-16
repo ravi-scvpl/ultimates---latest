@@ -79,13 +79,13 @@
       "blocks": {
         "card1": {
           "settings": {
-            "card_title": "Mats for Home"
+            "card_title": "Floor Mats for Your Home"
           }
         },
         "card3": {
           "settings": {
             "card_image": "shopify://shop_images/UltiGrate_Woman_in_Heels.png",
-            "card_title": "Aluminium Matting"
+            "card_title": "Aluminium Entrance Mats"
           }
         }
       }
@@ -107,7 +107,7 @@
     },
     "promise_slider_new": {
       "settings": {
-        "description": "<p>Distinct Solutions. Proven Performance. From high-traffic entrances to demanding environments, Ultimats offers purpose-built matting solutions engineered for specific needs. </p>"
+        "description": "<p>Find the right mat for your space, from home doorways to high-traffic commercial environments.</p>"
       },
       "blocks": {}
     },

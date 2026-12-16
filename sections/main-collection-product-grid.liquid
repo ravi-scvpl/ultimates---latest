@@ -22,6 +22,10 @@
   endpaginate
 %}
 
+{%- if collection.title != blank -%}
+  <h1 class="visually-hidden">{{ collection.title | escape }}</h1>
+{%- endif -%}
+
 {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
   {{ 'component-facets.css' | asset_url | stylesheet_tag }}
   <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>

@@ -92,7 +92,7 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/RESIDENTIAL_converted.webp",
-            "card_title": "Mats for Homes",
+            "card_title": "Floor Mats for Your Home",
             "link": "shopify://collections/shop-floormats",
             "background": "#565658",
             "text_color": "#ffffff"
@@ -102,7 +102,7 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/006.png",
-            "card_title": "Commercial Mats",
+            "card_title": "Commercial Floor Mats",
             "link": "shopify://collections/commercial-floormats",
             "background": "#565658",
             "text_color": "#ffffff"
@@ -112,7 +112,7 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/002.png",
-            "card_title": "Aluminium Dust Mats",
+            "card_title": "Aluminium Entrance Mats",
             "link": "shopify://pages/aluminium-dust-buster-mat",
             "background": "#565658",
             "text_color": "#ffffff"
@@ -122,7 +122,7 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/008.png",
-            "card_title": "Anti-Skid Floor Mats",
+            "card_title": "Anti-Slip Floor Mats",
             "link": "shopify://products/ultidure-anti-slip-commercial-floor-mat-charcoal",
             "background": "#565658",
             "text_color": "#ffffff"
@@ -188,17 +188,18 @@
         "media4"
       ],
       "settings": {
-        "title": "Made to Measure",
+        "title": "Made-to-Measure Floor Mats",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "text": "Customize your Floor Mat in your Preferred Style and Color -  Tailor-made to your Exact Size",
-        "button_label": "Shop Customized Mats",
+        "text": "Choose your style, colour, and dimensions. Order a floor mat crafted to fit your entrance.",
+        "button_label": "Explore Custom Mats",
         "button_link": "shopify://pages/made-to-measure-mats",
         "font_size": 90,
         "color_text": "primary-text-1",
         "layout": "right",
         "padding_top": 30,
-        "padding_bottom": 30
+        "padding_bottom": 30,
+        "heading_tag": "h1"
       }
     },
     "three_layer_new": {
@@ -209,10 +210,10 @@
         "video": "shopify://files/videos/WhatsApp Video 2026-09-04 at 2.57.29 PM.mp4",
         "video_url": "",
         "asset_video_name": "",
-        "heading": "Three Layers. One Purpose",
+        "heading": "Three Layers. One Purpose.",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p><strong>SCRAPE. RETAIN. GRIP</strong></p><p>Three engineered layers work in sequence to remove dirt, hold it deep within the mat, and keep the mat firmly in place - stopping dirt at the entrance.</p>"
+        "description": "<p>Scrape. Retain. Grip.</p><p>Three engineered layers scrape dirt off shoes, trap grit and moisture within the mat, and help keep the mat firmly in place at the entrance.</p>"
       }
     },
     "featured-shops": {
@@ -224,7 +225,7 @@
             "icon": "none",
             "image": "shopify://shop_images/UltiScrape_Red_at_Door_at_angle_1000_40ce38b8-7eed-466f-a498-10d4507bd510.png",
             "icon_size": 100,
-            "slide_title": "Home Entrance",
+            "slide_title": "Home Entrances",
             "shop_text_size": 15,
             "shop_text_color": "",
             "shop_text_weight": "section",
@@ -238,7 +239,7 @@
             "icon": "none",
             "image": "shopify://shop_images/UltiClean_Brown_Walk_Over_final.png",
             "icon_size": 100,
-            "slide_title": "Indoor/Outdoor",
+            "slide_title": "Indoor & Outdoor Mats",
             "shop_text_size": 15,
             "shop_text_color": "",
             "shop_text_weight": "section",
@@ -252,7 +253,7 @@
             "icon": "none",
             "image": "shopify://shop_images/UltiWipe_Front_Feet_Grey_Image.png",
             "icon_size": 100,
-            "slide_title": "Light Commercial Use",
+            "slide_title": "Light-Traffic Commercial",
             "shop_text_size": 15,
             "shop_text_color": "",
             "shop_text_weight": "section",
@@ -266,7 +267,7 @@
             "icon": "none",
             "image": "shopify://shop_images/UltiScrub_Grey_Foot_Enlarge_view.png",
             "icon_size": 130,
-            "slide_title": "Heavy Commercial Use",
+            "slide_title": "High-Traffic Commercial",
             "shop_text_size": 15,
             "shop_text_color": "",
             "shop_text_weight": "section",
@@ -280,7 +281,7 @@
             "icon": "none",
             "image": "shopify://shop_images/UltiDure_Mall_Legs.png",
             "icon_size": 100,
-            "slide_title": "All Terrain Mat",
+            "slide_title": "All-Terrain Mats",
             "shop_text_size": 15,
             "shop_text_color": "",
             "shop_text_weight": "section",
@@ -294,7 +295,7 @@
             "icon": "none",
             "image": "shopify://shop_images/aluminiummats.png",
             "icon_size": 100,
-            "slide_title": "Extreme High Traffic",
+            "slide_title": "Very High-Traffic Entrances",
             "shop_text_size": 15,
             "shop_text_color": "",
             "shop_text_weight": "section",
@@ -312,7 +313,7 @@
         "shop_4fHa8C"
       ],
       "settings": {
-        "title": "Shop By Application",
+        "title": "Shop by Application",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
         "font_size": 80,
@@ -343,8 +344,8 @@
             "video": "shopify://files/videos/3rd.mp4",
             "video_url": "",
             "asset_video_name": "3rd.mp4",
-            "title": "ULtidure",
-            "text": "<p>Anti Slip, All Terrain Commercial Mats</p>"
+            "title": "UltiDure",
+            "text": "<p>Anti-Slip, All-Terrain Commercial Mats</p>"
           }
         },
         "card_6": {
@@ -354,7 +355,7 @@
             "video_url": "",
             "asset_video_name": "6th.mp4",
             "title": "UltiScrub",
-            "text": "<p>Dual Tread Barrier Matting</p>"
+            "text": "<p>DualTread Barrier Mats</p>"
           }
         },
         "card_5": {
@@ -364,7 +365,7 @@
             "video_url": "",
             "asset_video_name": "5th.mp4",
             "title": "UltiWipe",
-            "text": "<p>Clean scrape + Wetness Lock Floormats</p>"
+            "text": "<p>CleanScrape Mats for Dirt and Moisture Control</p>"
           }
         },
         "card_2": {
@@ -373,8 +374,8 @@
             "video": "shopify://files/videos/Outdoor dirt video (cut shorter).mp4",
             "video_url": "",
             "asset_video_name": "2nd.mp4",
-            "title": "ULTISCRAPE",
-            "text": "<p>Dirt-Scraper Outdoor Mats</p>"
+            "title": "UltiScrape",
+            "text": "<p>Outdoor Dirt-Scraper Mats</p>"
           }
         },
         "card_4": {
@@ -383,8 +384,8 @@
             "video": "shopify://files/videos/4th.mp4",
             "video_url": "",
             "asset_video_name": "4th.mp4",
-            "title": "Ultimat Heavy Duty",
-            "text": "<p>Vinyl Looped Entrance Matting with Borders</p>"
+            "title": "Ultimat Heavy-Duty",
+            "text": "<p>Vinyl Loop Entrance Mats with Borders</p>"
           }
         },
         "card_1": {
@@ -394,7 +395,7 @@
             "video_url": "",
             "asset_video_name": "1st.mp4",
             "title": "UltiClean",
-            "text": "<p>Dust and Moisture Trapping Doormats</p>"
+            "text": "<p>Dust- and Moisture-Trapping Doormats</p>"
           }
         },
         "card_Y7UbqT": {
@@ -402,8 +403,8 @@
           "settings": {
             "video_url": "",
             "asset_video_name": "",
-            "title": "hybrid",
-            "text": "<p>Dual-Zone Smart Doormats for Homes</p>"
+            "title": "Hybrid",
+            "text": "<p>Dual-Zone Doormats for Homes</p>"
           }
         }
       },
@@ -425,7 +426,7 @@
         "heading": "Explore the Ultimats Range",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p>Discover how our floormats combine innovative engineering, superior materials and exceptional craftsmanship to deliver lasting performance at every entrance.</p>"
+        "description": "<p>Find the right mat for your space, from home doorways to high-traffic commercial environments.</p>"
       }
     },
     "media_grid_pKd9B9": {
@@ -441,7 +442,7 @@
             "show_scrim": true,
             "scrim_lightness": 0,
             "title": "UltiScrape",
-            "text": "Outdoor Floor Mat for Aggressive Scraping of Dirt",
+            "text": "Built for coarse outdoor dirt and heavy footfall",
             "link": "shopify://products/ultiscrape-1"
           }
         },
@@ -483,7 +484,7 @@
             "show_scrim": true,
             "scrim_lightness": 0,
             "title": "",
-            "text": "Neat & Aesthetic Borders",
+            "text": "Neatly Finished Borders",
             "link": "shopify://products/ultiscrape"
           }
         },
@@ -497,7 +498,7 @@
             "show_scrim": true,
             "scrim_lightness": 0,
             "title": "",
-            "text": "Easy to Clean. 100% Washable",
+            "text": "Easy to Clean and Wash",
             "link": "shopify://products/ultiscrape"
           }
         }
@@ -511,10 +512,10 @@
       ],
       "name": "t:sections.media-grid.name",
       "settings": {
-        "title": "Ultiscrape",
+        "title": "UltiScrape",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "text": "Outdoor Floor Mat for Aggressive Scraping of Dirt",
+        "text": "Heavy-Duty Outdoor Mats That Scrape Away Dirt",
         "font_size": 100,
         "color_text": "primary-text-1",
         "button_label": "",
@@ -747,7 +748,7 @@
       "type": "shop-by-collection",
       "name": "Product Carousel",
       "settings": {
-        "title": "Featured Collection",
+        "title": "Explore Our Floor Mats",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
         "featured_collection": "shop-floormats",
@@ -770,8 +771,8 @@
     "before-after": {
       "type": "before-after",
       "settings": {
-        "title": "Outdoor & Indoor Mats",
-        "description": "Suited for all application areas",
+        "title": "Indoor & Outdoor Floor Mats",
+        "description": "Matting Solutions for Every Space",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -795,7 +796,7 @@
           "settings": {
             "collection": "commercial-floormats",
             "collection_image": "shopify://shop_images/made_to_measure_final.jpg",
-            "title": "Made to Measure Mats"
+            "title": "Made-to-Measure Mats"
           }
         },
         "featured_collection_dXgjH6": {
@@ -803,7 +804,7 @@
           "settings": {
             "collection": "shop-floormats",
             "collection_image": "shopify://shop_images/UltiDure_Brown_Mat_at_Entrance.png",
-            "title": "Pre Sized Floor Mats"
+            "title": "Ready-to-Use Floor Mats"
           }
         },
         "featured_collection_XWCWnY": {
@@ -919,10 +920,10 @@
       ],
       "name": "t:sections.media-grid.name",
       "settings": {
-        "title": "Ultidure",
+        "title": "UltiDure",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "text": "All Terrain Premium Commercial Floor Mats",
+        "text": "Premium All-Terrain Commercial Floor Mats",
         "font_size": 100,
         "color_text": "primary-text-1",
         "button_label": "",
@@ -972,7 +973,7 @@
       ],
       "name": "t:sections.video-column.presets.name",
       "settings": {
-        "title": "Shop With Us",
+        "title": "Shop Ultimats",
         "description": "",
         "play_onload": false,
         "social_handle": "",
@@ -1126,7 +1127,7 @@
       ],
       "name": "Client Logo Marquee",
       "settings": {
-        "heading": "Trusted by the Best",
+        "heading": "Brands That Choose Ultimats",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0
       }
@@ -1134,7 +1135,7 @@
     "featured_blog_mMxPbi": {
       "type": "featured-blog",
       "settings": {
-        "title": "Latest from our blog",
+        "title": "Floor Mat Buying Guides & Advice",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
         "color_text": "primary-text-1",
@@ -1259,7 +1260,8 @@
         "show_view_all": true,
         "padding_top": 44,
         "padding_bottom": 44
-      }
+      },
+      "disabled": true
     },
     "multicolumn_BTtBaV": {
       "type": "multicolumn",
@@ -1268,8 +1270,8 @@
           "type": "feature",
           "settings": {
             "icon": "truck-fast",
-            "title": "Fast Shipping",
-            "text": "<p>All orders ship within 24-72 hours with priority shipping.</p>",
+            "title": "Quick Dispatch",
+            "text": "<p>Standard orders dispatch promptly, with delivery typically within 7 working days across India.</p>",
             "link": ""
           }
         },
@@ -1277,8 +1279,8 @@
           "type": "feature",
           "settings": {
             "icon": "box-check",
-            "title": "Hassle-free Returns",
-            "text": "<p>Not happy with your purchase? We offer prompt returns on unused presized products for 7 days.</p>",
+            "title": "7-Day Returns",
+            "text": "<p>Request a return within 7 days for eligible, unused ready-to-use mats. Custom mats are non-returnable.</p>",
             "link": ""
           }
         },
@@ -1286,8 +1288,8 @@
           "type": "feature",
           "settings": {
             "icon": "arrow-right-arrow-left",
-            "title": "Easy Exchanges",
-            "text": "<p>Love the style but not the size? Exchange any item within 7 days.</p>",
+            "title": "7-Day Exchanges",
+            "text": "<p>Need a different ready-to-use size? Request an exchange within 7 days for eligible products.</p>",
             "link": ""
           }
         },
@@ -1295,8 +1297,8 @@
           "type": "feature",
           "settings": {
             "icon": "phone-volume",
-            "title": "World-Class Support",
-            "text": "<p>Need help? We're here. We offer fast and friendly human customer support. No AI bots.</p>",
+            "title": "Expert, Human Support",
+            "text": "<p>Speak directly with our support team for help choosing, ordering, or caring for your mat.</p>",
             "link": ""
           }
         }

@@ -106,24 +106,25 @@
         "media_8FhCdy"
       ],
       "settings": {
-        "title": "Distribution & Import",
+        "title": "Distribution & Import Partnerships",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
-        "text": "We offer a wide array of doormats and matting runners for distribution and sale in your region.\n\n\nWe are versatile to flexibly respond to your varying demand.\n\n\nWith over 3,500 sq.m of production area, multiple production lines and an organized set-up, we ensure that your orders are processed and shipped efficiently on time.",
-        "button_label": "",
+        "text": "Supplying specialty matting wholesalers, facility distributors, and international importers. Ultimats manufactures export-grade barrier, scraper, coil, and modular entrance systems ready for bulk and custom-roll distribution.",
+        "button_label": "Enquire for Trade Supply",
         "button_link": "",
         "font_size": 120,
         "color_text": "primary-text-1",
         "layout": "left",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h1"
       }
     },
     "contact_form_JykDrL": {
       "type": "contact-form",
       "settings": {
-        "heading": "Get in Touch with Us",
-        "subtitle": "",
+        "heading": "Start a Trade or Import Enquiry",
+        "subtitle": "Tell us about your market, volume requirements, and product mix.",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -135,11 +136,12 @@
         "show_twitter": false,
         "handle_twitter": "Find us on Twitter",
         "operation": "",
-        "response_time": "Thank you for contacting us. We will respond within 2 business days.",
+        "response_time": "Thank you for your trade enquiry. Our export & distribution desk will respond within 1 business day.",
         "font_size": 100,
         "background": "main-background",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     }
   },

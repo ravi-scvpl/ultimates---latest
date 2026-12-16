@@ -69,15 +69,16 @@
         "heading_nG9xjU": {
           "type": "heading",
           "settings": {
-            "title": "",
+            "title": "Exterior & Barrier Entrance Mats",
             "font_size": 80,
-            "font_type": "heading-font"
+            "font_type": "heading-font",
+            "heading_tag": "h1"
           }
         },
         "text_6P6iEr": {
           "type": "text",
           "settings": {
-            "text": "<h1>Barrier Matting</h1><p>Barrier mats act as a first line of defence against heavy mud, dirt and moisture getting tracked into into your facility while also helping prevent slip and fall accidents. The secondary benefit of being able to track contaminants is to stop the spread of germs and allergens through the building to create a healthier workplace for everyone.</p><p>At Ultimats, we present our three warrior heroes:<br/></p><ul><li><strong>UltiZig</strong>: Open Z-construction matting </li><li><strong>Ultimat</strong>: vinyl looped matting</li><li><strong>UltiScrape</strong>: stiff yarn scraper matting</li></ul><p>all designed to barricade your premises against heavy debris and mud.</p>",
+            "text": "<h3>Stop Dirt, Grit, and Mud Before It Crosses the Threshold</h3><p>Coarse scraping fibres and structured vinyl profiles strip heavy soil and wet grit from shoe soles right at the doorway. Ultimats barrier mats protect interior marble, timber, and vinyl floors while maintaining safe footing in exposed and sheltered entrances.</p>",
             "font_size": 100,
             "font_type": "body-font"
           }
@@ -159,14 +160,15 @@
       "custom_css": [],
       "settings": {
         "title": "UltiZig",
-        "text": "Z-web structure heavy duty matting with all around compressed borders available with and without backing",
+        "text": "Open Z-web PVC structure with perimeter pressed borders, available with or without backing for fast drainage.",
         "button_label": "More Details",
-        "button_link": "https://1738e4-0a.myshopify.com/pages/ultizig",
+        "button_link": "/pages/ultizig",
         "font_size": 100,
         "color_text": "primary-text-1",
         "layout": "right",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     },
     "collage_Aizhwg": {
@@ -213,14 +215,15 @@
       ],
       "settings": {
         "title": "Ultimat",
-        "text": "Premium vinyl looped coil matting with all around compressed borders in a choice of two thicknesses and backing styles",
+        "text": "Cushioned vinyl loop coil matting with compressed perimeter borders in two gauge options and open or solid backing.",
         "button_label": "More Details",
-        "button_link": "https://1738e4-0a.myshopify.com/pages/ultimat",
+        "button_link": "/pages/ultimat",
         "font_size": 100,
         "color_text": "primary-text-1",
         "layout": "left",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     },
     "collage_wP8bcb": {
@@ -266,15 +269,16 @@
         "media_jVg8md"
       ],
       "settings": {
-        "title": "Ultiscrape",
-        "text": "Stiff‑fibre scraper cut‑pile commercial entrance barrier matting with double‑reinforced borders",
+        "title": "UltiScrape",
+        "text": "Stiff-fibre scraper cut-pile commercial entrance barrier matting with double-reinforced borders.",
         "button_label": "More Details",
-        "button_link": "https://1738e4-0a.myshopify.com/pages/ultiscrape",
+        "button_link": "/pages/ultiscrape",
         "font_size": 100,
         "color_text": "primary-text-1",
         "layout": "left",
         "padding_top": 44,
-        "padding_bottom": 44
+        "padding_bottom": 44,
+        "heading_tag": "h2"
       }
     },
     "checklist_iP6XbV": {
@@ -607,7 +611,7 @@
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "custom_liquid": "<style>\nh1, h2{font-size:20px;}\np{font-size:14px;}\nsection.entrance-mats {\n    max-width: 1130px;\n    margin: 0 auto;\n}\n</style>\n<section class=\"entrance-mats\">\n  <h1>Entrance Door Mats & Outdoor Mats – Durable, Stylish, and Weather-Resistant by Ultimats</h1>\n  \n  <p>Ultimats is a recognized name in high-quality entrance door mats and outdoor mats. We provide quality, durable and stylish mats for both residential and \n    commercial environments. Our mats are designed to stop dirt and grime at the door, absorb moisture and reduce slips; and in doing so, create a cleaner, \n    safer, more inviting space. Whether you need a heavy duty outdoor mat for a high-traffic environment or a beautiful entrance door mat in a colour \n    coordinated to your decor, Ultimats for doormats and mats provides exceptional performance and quality. Functionality meets design with Ultimats \n    expert matting solutions for every doorway.</p>\n  \n  <h2>Benefits of Entrance & Outdoor Mats</h2>\n  <p>It will be no surprise that entrance door mats and outdoor mats have so many good things going for them that are both functional and aesthetics. These mats\n     are good for safety because they help reduce the risk of slipping on wet or muddy surface. They also help trap dirt, debris, and moisture at the door,\n      which will help prevent indoor floor surfaces from being scratched, scuffed, or damaged. \n    Many entrance door mats and outdoor mats are made to last for a long time regardless of the negative effects of nature. An outdoor mat will also add to the\n     overall appearance of a homes or businesses outside curb appeal. Entrance door mats and outdoor mats are easy to look after and clean, and best of all, \n     they are a sensible, low effort way to keep your entrance looking clean and neat and welcoming and safe for the 365 days of the year. </p>\n  \n  <h2>Features of Ultimats Entrance Door & Outdoor Mats</h2>\n  <p>Ultimat entryway mats and outdoor mats are made to handle tough weather conditions with heavy-duty construction and all-weather durability. Each mat has\n     a non-slip backing for added stability and safety. Ultimats use only fade-resistant, UV-stable materials that hold up to the test of time. \n    Ultimats are offered in an extensive variety of colors, configurations, and custom sizes, and can accommodate entrances anywhere, in a residential\n     or commercial space - offering style and durability to withstand the rigors of any entrance.</p>\n  \n  <h2>Why Entrance Door Mats & Outdoor Mats Are Essential</h2>\n  <p>Entry door mats and outdoor mats are an important part of protecting your indoor floors from dirt, grit and moisture. Entry mats will extend the lifespan \n    of your flooring as well as provide a more sanitary living and working surface for all. \n    In a commercial situation countertop floor matting is the first contact customers encounter and has important first impressions. Ultimately entry\n     mats and outdoor door mats provide additional safety and protection for your family, employees or guests. So, entry mats are a great way to protect \n     your investment!</p>\n  \n  <h2>Why Choose Ultimats</h2>\n  <p>Ultimats is a reliable brand you can trust for entrance door mats and outdoor mats because our mats are durable, fast shipping options, customer service \n    that responds quickly, customizable mats for all needs, priced competitively, proven to perform in a variety of residential and commercial spacesury in \n    the entry ways where residents and users first come into contact with a space. \n    You God's Mizing Compromises in durable door mats - for design, quality, and longevity #! think less about performance and more life style issue Because \n    we stick to what we do best - providing entrance door mats and outdoor mats you don't have to think about. Check out our range of entrance door mats and\n     outdoor mats!</p>\n</section>",
+        "custom_liquid": "<style>\nh2, h3 { font-size: 20px; margin-top: 24px; margin-bottom: 10px; }\np { font-size: 14px; line-height: 1.7; }\nsection.entrance-mats { max-width: 1130px; margin: 0 auto; padding: 24px 16px; }\n</style>\n<section class=\"entrance-mats\">\n  <h2>Exterior &amp; Entrance Barrier Mats Built for Indian Conditions</h2>\n  <p>First-stage barrier mats sit outside or immediately inside building doorways to scrape mud, sand, and rainwater before foot traffic carries abrasion across interior floors. Ultimats supplies heavy-duty barrier systems sized accurately for homes, offices, hotels, and industrial sites.</p>\n  <h3>Key Functional Benefits</h3>\n  <p>Structured scraping surfaces capture coarse debris below shoe level while non-slip backings keep the mat anchored during wet weather—helping protect polished stone and wood surfaces while lowering daily cleaning effort.</p>\n  <h3>Custom Finishes &amp; Weather Resistance</h3>\n  <p>UV-stabilised vinyl and tough synthetic yarns resist fading, tearing, and temperature swings across sun-exposed porches and sheltered foyers, with made-to-measure sizing available across every barrier range.</p>\n</section>",
         "padding_top": 21,
         "padding_bottom": 0
       }
@@ -616,8 +620,8 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Barrier Performance Comparison",
+        "description": "Slide to compare wet, mud-tracked stone versus entrances protected by coarse exterior barrier matting.",
         "font_size": 100,
         "label_before": "Before",
         "label_after": "After",
@@ -639,7 +643,7 @@
             "url": "",
             "title": "Ulticlean",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "",
             "feature_2": "",
             "feature_3": ""
@@ -722,8 +726,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Complete the Entrance Solution",
-        "description": "",
+        "title": "Where Barrier Mats Perform Best",
+        "description": "Built for exposed exteriors, portico steps, factory thresholds, pool surrounds, and high-traffic vestibules.",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,

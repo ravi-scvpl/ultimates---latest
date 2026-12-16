@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>Ultiwipe</strong>",
+        "heading": "UltiWipe CleanScrape Entrance Mat",
         "heading_size": 48,
         "heading_color": "#ffffff",
-        "description": "<p>Ultra-absorbent microfiber & polypropylene entrance matting designed for rapid moisture absorption and fine dust drying.<br/></p>",
+        "description": "Ultra-absorbent cut-pile scraper-and-wiper matting designed for rapid monsoon moisture control and fine dust trapping.",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -43,7 +43,7 @@
             "image": "shopify://shop_images/hotel_482cc98c-c2bc-465b-ba57-5fcec57ee409.png",
             "title": "Hotels",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -132,7 +132,7 @@
       "settings": {
         "subtitle": "",
         "title": "Where It Performs",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "description": "<p>Built for wet-weather building foyers, secondary vestibule zones, and moisture-prone doorways.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -160,7 +160,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Ultra Moisture Wiping",
-            "text": "<p>Alternate bands of tough and soft cut-pile fibers in for scraping and drying action</p>"
+            "text": "<p>Alternating tough and soft cut-pile bands dry wet soles quickly while brushing fine dust away.</p>"
           }
         },
         "card_2": {
@@ -170,7 +170,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Fine Dust Interception",
-            "text": "<p>Extended vinyl borders for stability and neat looks</p>"
+            "text": "<p>Dense cut-pile tufts capture fine dust particles and moisture before they track across interior tiles.</p>"
           }
         },
         "card_3": {
@@ -179,8 +179,8 @@
             "video": "shopify://files/videos/Ultiwipe property video3.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Double-Compressed Borders",
-            "text": "<p>Tough vinyl backing for grip and resilence</p>"
+            "title": "Double-Compressed Borders & Grip",
+            "text": "<p>Extended double-compressed vinyl borders and tough backing deliver stability and edge resilience.</p>"
           }
         }
       },
@@ -197,18 +197,18 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 40,
-        "heading": "Ultiwipe Properties",
+        "heading": "UltiWipe Properties",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "description": "<p>Dual-action cut-pile bands combining coarse scraping rows with dense moisture-locking tufts.</p>"
       }
     },
     "before_after_YgaX3t": {
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "See how UltiWipe dries wet monsoon footprints and stops fine dust from spreading across interior lobbies.",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -346,7 +346,7 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "Technical Specification",
+        "heading": "Technical Specifications",
         "heading_size": 26,
         "heading_color": "#111111",
         "subheading": "Engineered for rainy seasons, main building entrances, and high-moisture zones.",
@@ -375,8 +375,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Cleaning Process",
-        "description": "<p>Effortless maintenance tailored to keep your UltiWipe mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep UltiWipe performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
@@ -422,7 +422,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ultiwipe_standard_converted.webp",
         "card1_title": "STANDARD SIZES",
@@ -465,7 +465,7 @@
             "url": "",
             "title": "Hotels",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -506,7 +506,7 @@
             "tag": "",
             "description": "Hygienic, easy-to-sanitize matting solutions for sterile and medical corridors.",
             "feature_1": "Hygienic Clean",
-            "feature_2": "Easy Sanitization",
+            "feature_2": "Easy Sanitisation",
             "feature_3": "Wheelchair Safe"
           }
         },
@@ -534,8 +534,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Complete the Entrance Solution",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Use UltiWipe inside vestibules paired with UltiScrape or UltiMat outdoors for total moisture protection.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -561,7 +561,7 @@
           "settings": {
             "category": "Custom Sizing",
             "question": "Why UltiWipe?",
-            "answer": "<ul><li>Stiff-fibres scrape-off tough dirt</li><li>Soft-fibers retain moisture</li><li>Our USP: Double-compressed borders add style, longevity and neat looks</li><li>Dual-tone looks add elegance to your entrance</li><li>UltiWipe is a sleek design 8mm low-height product that allows unhindered door-movement over the mat</li></ul>",
+            "answer": "<p>UltiWipe pairs stiff scraping fibres to loosen dirt with soft moisture-locking fibres and double-compressed borders for edge durability and slip stability.</p>",
             "open_by_default": true
           }
         },
@@ -579,7 +579,7 @@
           "settings": {
             "category": "General",
             "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>The Americans with Disabilities Act sets specific codes regulations for public and commercial buildings so that people with a wide range of disabilities can freely and easily access all areas of these buildings. The ADA even has very specific guidelines on entrance mats. The best mats for wheelchairs are our recessed metal mats and our surface-mount mats. Ensure easy access to all who enter your facility.</p><p><strong>The ADA has these set of guidelines:</strong></p><p>Carpet must be securely affixed to the ground, have a stiff or no backing at all, and be no more than 12.5mm thick. If the carpet is more than 12.5mm thick, there must be a beveled edge for wheels to effortlessly glide over.<br/></p><p>Recessed entrance grates/mats need to have less than 12.5mm between pieces to prevent wheels or any other movement facilitating equipment to get caught.</p><p>UltiWipe satisfies all ADA regulatory guidelines.</p>",
+            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
             "open_by_default": false
           }
         },
@@ -588,7 +588,7 @@
           "settings": {
             "category": "Durability",
             "question": "How do I clean UltiWipe?",
-            "answer": "<p>UltiWipe is 100% washable and quick-drying. Tap or vacuum for light cleaning or hose-down with water for deep-cleaning</p>",
+            "answer": "<p>Tap or vacuum weekly for dry dust, or hose down with clean water and mild detergent for a thorough wash, allowing the mat to dry completely.</p>",
             "open_by_default": false
           }
         }
@@ -609,7 +609,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Answers on CleanScrape moisture performance, monsoon drying, custom sizing, and care.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,

@@ -44,7 +44,8 @@
   <div class="contact-template page-width page-width--without-padding">
     <div class="contact-template__box {{ section.settings.background }} scroll-animate fade-in" style="--font-section-scale: {{ section.settings.font_size | divided_by: 100.0 }};">
       <div class="contact-template__header text-center">
-        <h2 class="h2">{{ section.settings.heading }}</h2>
+        {% assign cf_heading_tag = section.settings.heading_tag | default: 'h2' %}
+        <{{ cf_heading_tag }} class="h2">{{ section.settings.heading }}</{{ cf_heading_tag }}>
         <p>{{ section.settings.subtitle }}</p>
       </div>
       <div class="contact-template__content">
@@ -236,6 +237,16 @@
       "id": "subtitle",
       "label": "t:sections.contact-form.settings.subtitle.label",
       "default": "Contact our Customer Service Team"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "label": "Heading tag (SEO)",
+      "default": "h2",
+      "options": [
+        { "value": "h1", "label": "H1" },
+        { "value": "h2", "label": "H2" }
+      ]
     },
     {
       "type": "checkbox",

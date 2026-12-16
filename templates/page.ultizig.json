@@ -22,10 +22,10 @@
         "content_position": "bottom-center",
         "text_alignment": "center",
         "mobile_text_alignment": "center",
-        "heading": "<strong>Ultizig</strong>",
+        "heading": "UltiZig Z-Web Barrier Mat",
         "heading_size": 62,
         "heading_color": "#ffffff",
-        "description": "<p>Z-web structure heavy duty vinyl barrier matting designed to remove and allow heavy dirt and debris to get trapped and fall through, while helping to prevent tracking of dirt into the premises.</p>",
+        "description": "Heavy-duty Z-web vinyl barrier matting engineered to scrape coarse mud and drain moisture cleanly away from shoe soles.",
         "description_size": 22,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -43,7 +43,7 @@
             "image": "shopify://shop_images/hotels.png",
             "title": "Hotels",
             "tag": "",
-            "description": "Enhances grand grand entranceways and lobbies with clean, non-slip luxury protection.",
+            "description": "Enhances grand entranceways and lobbies with clean, non-slip luxury protection.",
             "feature_1": "Lobby Entrances",
             "feature_2": "Elegance Protection",
             "feature_3": "High Traffic"
@@ -132,7 +132,7 @@
       "settings": {
         "subtitle": "",
         "title": "Where It Performs",
-        "description": "<p>Engineered for excellence across diverse high-demanding environments and architecturally refined spaces.</p>",
+        "description": "<p>Designed for active commercial main doors, outdoor ramps, industrial entryways, and wet zones.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -160,7 +160,7 @@
             "video_url": "",
             "asset_video_name": "",
             "title": "Multi-Directional Scraping",
-            "text": "<p>UltiZig Unbacked:&nbsp;open- bottom allows dirt and debris to fall through to the floor</p>"
+            "text": "<p>Peaked Z-web chevron ribs scrape heavy dirt and mud from footwear approaching from any angle.</p>"
           }
         },
         "card_2": {
@@ -169,8 +169,8 @@
             "video": "shopify://files/videos/3_41e251dc-ff2c-4cda-ac19-64196343ebe3.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Chevron Dirt Channels",
-            "text": "<p>UltiZig Backed: backing holds collected debris from floor for subsequent removal</p>"
+            "title": "Open Drain or Backed Retention",
+            "text": "<p>Choose unbacked open-grid drainage for wet washdown areas or vinyl-backed debris retention indoors.</p>"
           }
         },
         "card_3": {
@@ -179,8 +179,8 @@
             "video": "shopify://files/videos/4_db35d83b-0bde-4a13-a706-6ca9eeb51ed8.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Double-Compressed Borders",
-            "text": "<p><a href=\"https://ultimats.com/pages/ultizig\">UltiZig With Borders: for flat surfaces with all-around compressed beveled edges</a></p>"
+            "title": "Bevelled Borders or Matwell Fit",
+            "text": "<p>Order with all-around compressed bevelled borders for flat floors, or borderless for recessed matwells.</p>"
           }
         },
         "card_4": {
@@ -189,8 +189,8 @@
             "video": "shopify://files/videos/2_b429e28d-3666-4640-a662-80a23c5e3151.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Tough Non-Slip Backing",
-            "text": "<p>UltiZig Without Borders: to place in recessed areas/matwells</p>"
+            "title": "Tough Non-Slip Stability",
+            "text": "<p>High-grip vinyl formulation resists slipping and withstands heavy trolleys and pedestrian traffic.</p>"
           }
         }
       },
@@ -208,18 +208,18 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 40,
-        "heading": "Ultizig Properties&nbsp;",
+        "heading": "UltiZig Properties",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p>We vow to meticulously ensure that each thread of your product is crafted with the highest precision!</p>"
+        "description": "<p>Peaked Z-web chevron edges scrape multi-directional foot traffic while maintaining wet-floor drainage.</p>"
       }
     },
     "before_after_aibrNx": {
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & after",
-        "description": "Add a product feature or answer a common questions about your products.",
+        "title": "Before & After",
+        "description": "See how UltiZig Z-web channels stop exterior mud, pebbles, and water before indoor floors.",
         "font_size": 100,
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
@@ -344,7 +344,7 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "Technical Specifications&nbsp;",
+        "heading": "Technical Specifications",
         "heading_size": 26,
         "heading_color": "#111111",
         "subheading": "Engineered for active commercial doors, ramps, and main entrances.",
@@ -373,8 +373,8 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Cleaning Process",
-        "description": "<p>Effortless maintenance tailored to keep your UltiZig mats in pristine condition using advanced cleaning steps.</p>",
+        "title": "Care & Cleaning Routine",
+        "description": "<p>Practical maintenance to keep UltiZig performing reliably at busy entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "box1_badge": "",
@@ -420,7 +420,7 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Looking to purchase?",
+        "title": "Looking to Purchase?",
         "title_font_size": 26,
         "card1_image": "shopify://shop_images/ultizig_standard_converted.webp",
         "card1_title": "STANDARD SIZES",
@@ -518,8 +518,8 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Where it Performs",
-        "description": "<p>Engineered for high-traffic corridors, office main doors, and commercial facilities.</p>",
+        "title": "Explore Complementary Entrance Mats",
+        "description": "<p>Follow outdoor UltiZig Zone 1 barrier mats with indoor absorbent carpet mats to capture fine moisture.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -545,7 +545,7 @@
           "settings": {
             "category": "Custom Sizing",
             "question": "Why UltiZig?",
-            "answer": "<ul><li>Peaked Z-shaped edges scrape-off dirt more effectively</li><li>Balanced 50% open structure allows all dirt and moisture to fall through</li><li>UltiZig is made using non-toxic prime grade vinyl materials that are REACH and ROHS compliant</li></ul>",
+            "answer": "<p>UltiZig uses peaked Z-shaped chevron ribs to scrape mud from multiple directions while letting dirt and water fall below the walking surface.</p>",
             "open_by_default": true
           }
         },
@@ -563,7 +563,7 @@
           "settings": {
             "category": "General",
             "question": "Are there any regulatory guidelines on commercial entrance matting?",
-            "answer": "<p>The Americans with Disabilities Act sets specific codes regulations for public and commercial buildings so that people with a wide range of disabilities can freely and easily access all areas of these buildings. The ADA even has very specific guidelines on entrance mats. The best mats for wheelchairs are our recessed metal mats and our surface-mount mats. Ensure easy access to all who enter your facility.</p><p><strong>The ADA has these set of guidelines:</strong></p><p>Carpet must be securely affixed to the ground, have a stiff or no backing at all, and be no more than 12.5mm thick. If the carpet is more than 12.5mm thick, there must be a beveled edge for wheels to effortlessly glide over.<br/></p><p>Recessed entrance grates/mats need to have less than 12.5mm between pieces to prevent wheels or any other movement facilitating equipment to get caught.</p><p>UltiZig satisfies all ADA regulatory guidelines.</p>",
+            "answer": "<p>Verify applicable accessibility, slip-resistance, and matwell depth guidelines (such as ADA surface-height thresholds of up to 12.5 mm or bevelled edges for wheelchair access) with your project specification team before installation.</p>",
             "open_by_default": false
           }
         },
@@ -572,7 +572,7 @@
           "settings": {
             "category": "Durability",
             "question": "Should I order with or without all-around borders?",
-            "answer": "<p>If you are placing the mat in a matwell or recessed area, you should pick our product without borders. If however, the mat will be laid loose on a flat floor, we recommend our all-around compressed borders as they significantly reduce trip and fall accidents, increase mat longevity and are aesthetically more appealing, giving an overall neat and finished appearance.</p>",
+            "answer": "<p>Choose borderless UltiZig when fitting into a recessed matwell. For flat surfaces, choose all-around bevelled borders to reduce trip hazards and finish the edges cleanly.</p>",
             "open_by_default": false
           }
         }
@@ -593,7 +593,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 26,
-        "subheading": "Find answers to common inquiries about custom sizing, commercial barrier matting, installation, and care maintenance.",
+        "subheading": "Guidance on backed vs unbacked UltiZig selection, bevelled borders, matwell sizing, and cleaning.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,
