@@ -106,6 +106,12 @@
           }
         }
       }
+    },
+    "catalog_hero_main": {
+      "settings": {
+        "description": "<p>High-performance DualTread scraper-and-dryer commercial loop-pile matting with vinyl borders.</p>"
+      },
+      "blocks": {}
     }
   }
 }
