@@ -123,6 +123,7 @@
           "settings": {
             "badge": "",
             "title": "UltiScrape Performance",
+            "heading_tag": "h2",
             "font_size": 100,
             "font_type": "heading-font"
           }
@@ -175,6 +176,7 @@
           "settings": {
             "badge": "",
             "title": "",
+            "heading_tag": "h2",
             "font_size": 100,
             "font_type": "heading-font"
           }
@@ -227,6 +229,7 @@
           "settings": {
             "badge": "",
             "title": "",
+            "heading_tag": "h2",
             "font_size": 100,
             "font_type": "heading-font"
           }
@@ -406,6 +409,7 @@
           "settings": {
             "badge": "",
             "title": "Technical specifications",
+            "heading_tag": "h2",
             "font_size": 80,
             "font_type": "heading-font"
           }
@@ -767,7 +771,7 @@
         "spec_item_nni6fL": {
           "type": "spec_item",
           "settings": {
-            "label": "Construction",
+            "label": "Surface Material",
             "value": "Stiff Polypropylene",
             "value_2": ""
           }
@@ -776,7 +780,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Height",
-            "value": "10 mm",
+            "value": "9 mm",
             "value_2": ""
           }
         },
@@ -792,7 +796,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Water Retention",
-            "value": "3.50 L/m²",
+            "value": "3.0 Kgs/m2",
             "value_2": ""
           }
         },
@@ -800,23 +804,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Pedestrian annual traffic",
-            "value": "Up to 0.8 Million steps/year",
-            "value_2": ""
-          }
-        },
-        "spec_item_y3TkGM": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Backing",
-            "value": "Prime vinyl",
-            "value_2": ""
-          }
-        },
-        "spec_item_W9iibB": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Border",
-            "value": "12 mm extended vinyl",
+            "value": "Up to 0.8 Million",
             "value_2": ""
           }
         },
@@ -824,7 +812,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Warranty",
-            "value": "15 months",
+            "value": "12 months",
             "value_2": ""
           }
         },
@@ -867,8 +855,6 @@
         "spec_item_QRGxYP",
         "spec_item_jaqTkn",
         "spec_item_GYre4C",
-        "spec_item_y3TkGM",
-        "spec_item_W9iibB",
         "spec_item_qq8QcB",
         "swatch_item_VidNep",
         "swatch_item_DAppFU",
