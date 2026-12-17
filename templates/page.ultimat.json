@@ -185,6 +185,7 @@
         },
         "card_3": {
           "type": "card",
+          "disabled": true,
           "settings": {
             "video": "shopify://files/videos/ultimat property 2.mp4",
             "video_url": "",
