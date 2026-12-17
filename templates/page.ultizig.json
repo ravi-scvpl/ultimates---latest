@@ -246,14 +246,6 @@
             "value_2": "Backed"
           }
         },
-        "spec_item_ew4irp": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Flammability Din 9239-1",
-            "value": "CFL-S1",
-            "value_2": ""
-          }
-        },
         "spec_1": {
           "type": "spec_item",
           "settings": {
@@ -270,22 +262,6 @@
             "value_2": "11 mm"
           }
         },
-        "spec_3": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Carpet Style",
-            "value": "Chevron Ribbed Interceptor",
-            "value_2": ""
-          }
-        },
-        "spec_4": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Water Retention",
-            "value": "3.20 L/m²",
-            "value_2": ""
-          }
-        },
         "spec_5": {
           "type": "spec_item",
           "settings": {
@@ -294,11 +270,11 @@
             "value_2": "1.5 million"
           }
         },
-        "spec_7": {
+        "spec_item_ew4irp": {
           "type": "spec_item",
           "settings": {
-            "label": "Border",
-            "value": "12 mm extended vinyl",
+            "label": "Flammability Din 9239-1",
+            "value": "CFL-S1",
             "value_2": ""
           }
         },
@@ -337,13 +313,10 @@
       },
       "block_order": [
         "spec_item_hNybtw",
-        "spec_item_ew4irp",
         "spec_1",
         "spec_2",
-        "spec_3",
-        "spec_4",
         "spec_5",
-        "spec_7",
+        "spec_item_ew4irp",
         "spec_8",
         "swatch_1",
         "swatch_2",
