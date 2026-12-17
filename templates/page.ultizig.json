@@ -252,8 +252,8 @@
           "type": "spec_item",
           "settings": {
             "label": "Material ",
-            "value": "100% Prime PVC",
-            "value_2": ""
+            "value": "Prime PVC",
+            "value_2": "Prime PVC"
           }
         },
         "spec_2": {
