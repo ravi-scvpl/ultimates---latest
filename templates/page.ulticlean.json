@@ -239,6 +239,14 @@
             "value_2": ""
           }
         },
+        "spec_6": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Backing",
+            "value": "Prime vinyl",
+            "value_2": ""
+          }
+        },
         "spec_2": {
           "type": "spec_item",
           "settings": {
@@ -260,14 +268,6 @@
           "settings": {
             "label": "Pedestrian annual traffic",
             "value": "Up to 0.5 Million steps/year",
-            "value_2": ""
-          }
-        },
-        "spec_6": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Backing",
-            "value": "Prime vinyl",
             "value_2": ""
           }
         },
@@ -324,10 +324,10 @@
       "block_order": [
         "spec_1",
         "spec_3",
+        "spec_6",
         "spec_2",
         "spec_4",
         "spec_5",
-        "spec_6",
         "spec_7",
         "spec_8",
         "swatch_1",
