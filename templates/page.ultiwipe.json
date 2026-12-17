@@ -35,20 +35,6 @@
     "catalog_where_it_performs_DjTAXK": {
       "type": "catalog-where-it-performs",
       "blocks": {
-        "location_WkpQMY": {
-          "type": "location",
-          "settings": {
-            "product": "",
-            "url": "",
-            "image": "shopify://shop_images/hotel_482cc98c-c2bc-465b-ba57-5fcec57ee409.png",
-            "title": "Resort & Rain-Facing Entrances",
-            "tag": "",
-            "description": "Thirsty microfibre bands strip monsoon rainwater fast before guests cross into glossy marble atrium halls.",
-            "feature_1": "4.00 L/m² Capacity",
-            "feature_2": "Rapid Blotting",
-            "feature_3": "Micro-Loop Tufts"
-          }
-        },
         "location_wnrWXJ": {
           "type": "location",
           "settings": {
@@ -91,6 +77,20 @@
             "feature_3": "12 mm Borders"
           }
         },
+        "location_WkpQMY": {
+          "type": "location",
+          "settings": {
+            "product": "",
+            "url": "",
+            "image": "shopify://shop_images/hotel_482cc98c-c2bc-465b-ba57-5fcec57ee409.png",
+            "title": "Resort & Rain-Facing Entrances",
+            "tag": "",
+            "description": "Thirsty microfibre bands strip monsoon rainwater fast before guests cross into glossy marble atrium halls.",
+            "feature_1": "4.00 L/m² Capacity",
+            "feature_2": "Rapid Blotting",
+            "feature_3": "Micro-Loop Tufts"
+          }
+        },
         "location_NPpJBG": {
           "type": "location",
           "settings": {
@@ -121,10 +121,10 @@
         }
       },
       "block_order": [
-        "location_WkpQMY",
         "location_wnrWXJ",
         "location_XmCair",
         "location_RWP8Mr",
+        "location_WkpQMY",
         "location_NPpJBG",
         "location_dCiwcM"
       ],
