@@ -257,40 +257,8 @@
         "spec_1": {
           "type": "spec_item",
           "settings": {
-            "label": "Construction",
-            "value": "High-Twist Polyamide 6.6",
-            "value_2": ""
-          }
-        },
-        "spec_2": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Height",
-            "value": "9 mm",
-            "value_2": ""
-          }
-        },
-        "spec_3": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Carpet Style",
-            "value": "High-Twist Heat-Set Cut Pile",
-            "value_2": ""
-          }
-        },
-        "spec_4": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Water Retention",
-            "value": "4.50 L/m²",
-            "value_2": ""
-          }
-        },
-        "spec_5": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Pedestrian annual traffic",
-            "value": "Up to 8.0 Million steps/year",
+            "label": "Surface Material",
+            "value": "Polyamide high-twist heat-set frieze carpet",
             "value_2": ""
           }
         },
@@ -298,7 +266,31 @@
           "type": "spec_item",
           "settings": {
             "label": "Backing",
-            "value": "100% Nitrile Rubber",
+            "value": "Nitrile Rubber",
+            "value_2": ""
+          }
+        },
+        "spec_2": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Height",
+            "value": "7 mm",
+            "value_2": ""
+          }
+        },
+        "spec_4": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Water Retention",
+            "value": "4.0 l/m2",
+            "value_2": ""
+          }
+        },
+        "spec_5": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Pedestrian annual traffic",
+            "value": "Up to 1 Million steps/year",
             "value_2": ""
           }
         },
@@ -306,7 +298,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Border",
-            "value": "Reinforced Rubber Border",
+            "value": "18 mm reinforced nbr",
             "value_2": ""
           }
         },
@@ -314,7 +306,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Warranty",
-            "value": "24 months",
+            "value": "1.5 years",
             "value_2": ""
           }
         },
@@ -329,11 +321,10 @@
       },
       "block_order": [
         "spec_1",
+        "spec_6",
         "spec_2",
-        "spec_3",
         "spec_4",
         "spec_5",
-        "spec_6",
         "spec_7",
         "spec_8",
         "swatch_1"
