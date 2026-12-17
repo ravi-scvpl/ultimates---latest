@@ -226,16 +226,8 @@
         "spec_1": {
           "type": "spec_item",
           "settings": {
-            "label": "Construction",
-            "value": "Soft Polyamide Cut-Pile",
-            "value_2": ""
-          }
-        },
-        "spec_2": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Height",
-            "value": "7 mm",
+            "label": "Surface Material",
+            "value": "Soft Polypropylene Fibers",
             "value_2": ""
           }
         },
@@ -243,7 +235,15 @@
           "type": "spec_item",
           "settings": {
             "label": "Carpet Style",
-            "value": "Plush Soft Tufted",
+            "value": "Tufted Cut-pile Dual-tone Fibre",
+            "value_2": ""
+          }
+        },
+        "spec_2": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Height",
+            "value": "9 mm",
             "value_2": ""
           }
         },
@@ -273,6 +273,7 @@
         },
         "spec_7": {
           "type": "spec_item",
+          "disabled": true,
           "settings": {
             "label": "Border",
             "value": "12 mm extended vinyl",
@@ -322,8 +323,8 @@
       },
       "block_order": [
         "spec_1",
-        "spec_2",
         "spec_3",
+        "spec_2",
         "spec_4",
         "spec_5",
         "spec_6",
