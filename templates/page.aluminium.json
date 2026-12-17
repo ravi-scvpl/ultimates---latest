@@ -46,7 +46,7 @@
             "tag": "Max Traffic",
             "description": "High-strength 6063-T6 rails handle continuous luggage trolleys, prams, and up to 10M annual passenger crossings.",
             "feature_1": "600 kg Load Rating",
-            "feature_2": "Stainless Cables",
+            "feature_2": "Sleek Design",
             "feature_3": "5-Year Frame Warranty"
           }
         },
@@ -87,7 +87,7 @@
       "settings": {
         "subtitle": "",
         "title": "Where UltiGrate Aluminium Systems Excel",
-        "description": "<p>Engineered 6063-T6 extruded aluminium profiles built for recessed floor pits, revolving doors, and 600 kg trolley loads.</p>",
+        "description": "",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
@@ -200,6 +200,8 @@
         "padding_bottom": 100,
         "overlay_opacity": 40,
         "heading": "Three-Zone Aluminium Grate System",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "description": "<p>Modular aluminium rail and infill options tailored to each stage of your building entrance.</p>"
       }
     },
@@ -210,6 +212,8 @@
         "title": "Before & After: Recessed Aluminium Grate Systems",
         "description": "Compare lobby floor cleanliness before and after installing UltiGrate recessed aluminium entrance grates.",
         "font_size": 100,
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "label_before": "Before",
         "label_after": "After",
         "initial_position": 50,
@@ -229,56 +233,64 @@
           "type": "spec_item",
           "settings": {
             "label": "Material",
-            "value": "Anodised Aluminium 6063-T6"
+            "value": "Anodised Aluminium 6063-T6",
+            "value_2": ""
           }
         },
         "spec_2": {
           "type": "spec_item",
           "settings": {
             "label": "Profile Height",
-            "value": "10 mm / 14 mm"
+            "value": "10 mm / 14 mm",
+            "value_2": ""
           }
         },
         "spec_3": {
           "type": "spec_item",
           "settings": {
             "label": "Infill Options",
-            "value": "Heavy Brush / Carpet / Rubber"
+            "value": "Heavy Brush / Carpet / Rubber",
+            "value_2": ""
           }
         },
         "spec_4": {
           "type": "spec_item",
           "settings": {
             "label": "Matwell Depth",
-            "value": "10 mm / 15 mm"
+            "value": "10 mm / 15 mm",
+            "value_2": ""
           }
         },
         "spec_5": {
           "type": "spec_item",
           "settings": {
             "label": "Pedestrian annual traffic",
-            "value": "Up to 10.0 Million steps/year"
+            "value": "Up to 10.0 Million steps/year",
+            "value_2": ""
           }
         },
         "spec_6": {
           "type": "spec_item",
           "settings": {
             "label": "Trolley Load Capacity",
-            "value": "Max 600 Kgs"
+            "value": "Max 600 Kgs",
+            "value_2": ""
           }
         },
         "spec_7": {
           "type": "spec_item",
           "settings": {
             "label": "Assembly",
-            "value": "Stainless steel tension cable"
+            "value": "Stainless steel tension cable",
+            "value_2": ""
           }
         },
         "spec_8": {
           "type": "spec_item",
           "settings": {
             "label": "Warranty",
-            "value": "5 Years"
+            "value": "5 Years",
+            "value_2": ""
           }
         },
         "swatch_3": {
@@ -313,6 +325,8 @@
         "layout_position": "specs_first",
         "image": "shopify://shop_images/UltiGrate_Welcome.png",
         "table_title": "SPECIFICATIONS",
+        "col_1_header": "",
+        "col_2_header": "",
         "swatches_title": "AVAILABLE INFILL COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
@@ -329,6 +343,7 @@
     },
     "catalog_care_main": {
       "type": "catalog-care",
+      "disabled": true,
       "settings": {
         "subtitle": "",
         "title": "Roll-Up Matwell & Infill Maintenance",
@@ -376,6 +391,7 @@
     },
     "catalog_purchase_cta_main": {
       "type": "catalog-purchase-cta",
+      "disabled": true,
       "settings": {
         "subtitle": "",
         "title": "Specify UltiGrate for Your Project",
@@ -502,9 +518,18 @@
           "type": "faq_item",
           "settings": {
             "category": "Specification",
-            "question": "When does a building require an extruded aluminium entrance grate?",
-            "answer": "<p>Specify UltiGrate in airports, hospitals, shopping centres, and corporate headquarters experiencing continuous pedestrian volumes and heavy rolling loads (up to 600 kg trolley traffic) where soft mats alone wear prematurely.</p>",
+            "question": "Do I need an aluminium mat product?",
+            "answer": "<p>Aluminium floormats stand out as being at the top of the pyramid when it comes to floor matting systems. They are highly functional first stage dirt-barriers at high-traffic entrances, are low-maintenance and offer premium aesthetics with the longest durability. So if these advantages are what you are looking for, UltiGrate Aluminium Matting System may just be right for you.</p>",
             "open_by_default": true
+          }
+        },
+        "faq_item_FN4xTT": {
+          "type": "faq_item",
+          "settings": {
+            "category": "General",
+            "question": "What benefits can I expect from Aluminium Matting?",
+            "answer": "<p>Top three benefits of installing UltiGrate aluminum entrance matting system:</p><p>1. Increases the lifespan of your floor coverings.<br/>‍<br/>2. Our entrance mats, when laid with a walking cross-length between 6 to 15 feet from your doorway, can reduce dirt and moisture throughout your building by over 85%!<br/>‍<br/>‍3.Reduces building cleaning costs by trapping excess dust, dirt, and germs.</p><p>4. All mat inserts are fully replaceable. So you invest only once in the aluminium framework, and only pay for subsequent mat replacements!</p>",
+            "open_by_default": false
           }
         },
         "faq_2": {
@@ -512,7 +537,7 @@
           "settings": {
             "category": "Installation Options",
             "question": "Can UltiGrate be installed without chiselling a sunken concrete matwell?",
-            "answer": "<p>Yes. Alongside recessed T-frame installations for 10 mm and 15 mm floor pits, we supply bevelled surface-mounted ramp frames for retrofitting onto finished lobby floors.</p>",
+            "answer": "<p>Yes. Alongside recessed T-frame installations for 11 mm floor pits, we supply bevelled surface-mounted ramp frames for retrofitting onto finished lobby floors.</p>",
             "open_by_default": false
           }
         },
@@ -530,16 +555,27 @@
           "settings": {
             "category": "Lifecycle Value",
             "question": "Do worn carpet or brush strips require replacing the whole aluminium mat?",
-            "answer": "<p>No. Worn infill strips slide out and can be refurbished independently while retaining the structural anodised aluminium chassis and stainless steel tension cables.</p>",
+            "answer": "<p>No, not when you purchase from Ultimats! Though the mat infills are of high quality with long usage life, once they eventually wear-out, you simply need to reorder the mat infill. And since we manufacture all mat components inhouse in India, we will promptly replace them for you in your existing aluminium mat frames at a fractional cost of your original investment. You may even opt for a change in color and type of the new mat infills, for a refreshing new look!</p>",
+            "open_by_default": false
+          }
+        },
+        "faq_item_CD7qDb": {
+          "type": "faq_item",
+          "settings": {
+            "category": "General",
+            "question": "Are there regulatory guidelines on commercial entrance matting?",
+            "answer": "<p>The Americans with Disabilities Act sets specific codes regulations for public and commercial buildings so that people with a wide range of disabilities can freely and easily access all areas of these buildings. The ADA&nbsp;even has very specific guidelines on entrance mats. The best mats for wheelchairs are our recessed metal mats and our surface-mount mats, which ensure easy access to all who enter your facility.</p><p><strong>The ADA has these set of guidelines:</strong></p><p>Carpet must be securely affixed to the ground, have a stiff or no backing at all, and be no more than 12.5mm thick. If the carpet is more than 12.5mm thick, there must be a beveled edge for wheels to effortlessly glide over.<br/></p><p>Recessed entrance grates/mats need to have less than 12.5mm between pieces to prevent wheels or any other movement facilitating equipment to get caught.</p><p>UltiGrate satisfies all ADA regulatory guidelines.</p>",
             "open_by_default": false
           }
         }
       },
       "block_order": [
         "faq_1",
+        "faq_item_FN4xTT",
         "faq_2",
         "faq_item_gBwhY9",
-        "faq_3"
+        "faq_3",
+        "faq_item_CD7qDb"
       ],
       "name": "Premium Expert FAQ",
       "settings": {
@@ -551,7 +587,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "6063-T6 alloy load ratings, recessed pit depth vs surface ramp frames, and replaceable infills.",
+        "subheading": "",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,
