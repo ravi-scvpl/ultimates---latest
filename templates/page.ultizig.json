@@ -41,12 +41,12 @@
             "product": "",
             "url": "",
             "image": "shopify://shop_images/hotels.png",
-            "title": "Garden & Resort Walkways",
+            "title": "Commercial Entryways",
             "tag": "",
-            "description": "Unbacked Z-channels let rainwater drain straight through on wet poolside stone decks and outdoor paths.",
+            "description": "Unbacked peaked Z-channels trap and allow debris and moisture to drain through, keeping the surface clean and fresh.",
             "feature_1": "Instant Drainage",
-            "feature_2": "Non-Slip Compound",
-            "feature_3": "All-Weather PVC"
+            "feature_2": "Non-Slip Construction",
+            "feature_3": "All-Weather Prime Vinyl"
           }
         },
         "location_NL3VD6": {
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where UltiZig Z-Web Barriers Perform Best",
-        "description": "<p>Peaked Z-shaped chevron ribs scrape mud from every angle while open or backed builds suit wet and dry doors.</p>",
+        "title": "Performance Where It Matters Most",
+        "description": "",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
