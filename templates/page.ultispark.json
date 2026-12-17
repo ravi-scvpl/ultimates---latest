@@ -274,6 +274,14 @@
             "value_2": ""
           }
         },
+        "spec_item_Rg7eTG": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Backing",
+            "value": "12mm extended vinyl",
+            "value_2": ""
+          }
+        },
         "spec_8": {
           "type": "spec_item",
           "settings": {
@@ -322,6 +330,7 @@
         "spec_2",
         "spec_4",
         "spec_5",
+        "spec_item_Rg7eTG",
         "spec_8",
         "swatch_1",
         "swatch_2",
