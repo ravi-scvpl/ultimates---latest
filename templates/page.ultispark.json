@@ -415,6 +415,7 @@
     },
     "catalog_purchase_cta_main": {
       "type": "catalog-purchase-cta",
+      "disabled": true,
       "settings": {
         "subtitle": "",
         "title": "Bring Architectural Texture to Your Lobby",
@@ -514,7 +515,7 @@
       ],
       "settings": {
         "subtitle": "",
-        "title": "Explore Our Other Commercial Mats",
+        "title": "Related Products",
         "description": "<p>Discover our full range of matting solutions designed for different spaces, needs and levels of foot traffic.</p>",
         "header_alignment": "center",
         "title_font_size": 36,
