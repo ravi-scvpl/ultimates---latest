@@ -74,7 +74,7 @@
             "description": "High-twist PA 6.6 resists crush paths at anchor store doors while keeping aisles dry in heavy rain.",
             "feature_1": "Anti-Crush PA 6.6",
             "feature_2": "Monsoon Dry",
-            "feature_3": "Custom Lengths"
+            "feature_3": "Customizable Sizes"
           }
         },
         "location_zGcjVF": {
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where UltiDure Commercial Runners Perform Best",
-        "description": "<p>High-twist PA 6.6 polyamide yarn and nitrile rubber backing stand up to millions of annual commercial steps.</p>",
+        "title": "Ideal Applications",
+        "description": "",
         "header_alignment": "center",
         "title_font_size": 36,
         "columns_desktop": 3,
