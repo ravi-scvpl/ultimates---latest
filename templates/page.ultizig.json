@@ -35,20 +35,6 @@
     "catalog_where_it_performs_xQ96Uq": {
       "type": "catalog-where-it-performs",
       "blocks": {
-        "location_kREw8k": {
-          "type": "location",
-          "settings": {
-            "product": "",
-            "url": "",
-            "image": "shopify://shop_images/hotels.png",
-            "title": "Commercial Entryways",
-            "tag": "",
-            "description": "Unbacked peaked Z-channels trap and allow debris and moisture to drain through, keeping the surface clean and fresh.",
-            "feature_1": "Instant Drainage",
-            "feature_2": "Non-Slip Construction",
-            "feature_3": "All-Weather Prime Vinyl"
-          }
-        },
         "location_NL3VD6": {
           "type": "location",
           "settings": {
@@ -61,6 +47,20 @@
             "feature_1": "Boot Tread Scraper",
             "feature_2": "Chemical Hardy",
             "feature_3": "Easy Hose Wash"
+          }
+        },
+        "location_kREw8k": {
+          "type": "location",
+          "settings": {
+            "product": "",
+            "url": "",
+            "image": "shopify://shop_images/hotels.png",
+            "title": "Commercial Entryways",
+            "tag": "",
+            "description": "Unbacked peaked Z-channels trap and allow debris and moisture to drain through, keeping the surface clean and fresh.",
+            "feature_1": "Instant Drainage",
+            "feature_2": "Non-Slip Construction",
+            "feature_3": "All-Weather Prime Vinyl"
           }
         },
         "location_gDCAnB": {
@@ -121,8 +121,8 @@
         }
       },
       "block_order": [
-        "location_kREw8k",
         "location_NL3VD6",
+        "location_kREw8k",
         "location_gDCAnB",
         "location_HppEKa",
         "location_GTGGB8",
