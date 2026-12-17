@@ -173,16 +173,6 @@
             "text": "<p>Open-grid loop structure conceals debris below the walking surface and aids rapid drainage on unbacked options.</p>"
           }
         },
-        "card_3": {
-          "type": "card",
-          "settings": {
-            "video": "shopify://files/videos/ultimat property 2.mp4",
-            "video_url": "",
-            "asset_video_name": "",
-            "title": "Easy Hose-Down Cleaning",
-            "text": "<p>Rinse away trapped mud and grime quickly with a standard garden hose or pressure washdown.</p>"
-          }
-        },
         "card_4": {
           "type": "card",
           "settings": {
@@ -192,13 +182,23 @@
             "title": "Bevelled Safety Borders",
             "text": "<p>Optional all-around bevelled edges reduce trip hazards on loose-lay flat floors; borderless fits recessed matwells.</p>"
           }
+        },
+        "card_3": {
+          "type": "card",
+          "settings": {
+            "video": "shopify://files/videos/ultimat property 2.mp4",
+            "video_url": "",
+            "asset_video_name": "",
+            "title": "Compressed Borders",
+            "text": "<p>Precision-compressed borders for superior strength, lasting shape retention and a refined finish.</p>"
+          }
         }
       },
       "block_order": [
         "card_1",
         "card_2",
-        "card_3",
-        "card_4"
+        "card_4",
+        "card_3"
       ],
       "name": "Promise Slider",
       "settings": {
