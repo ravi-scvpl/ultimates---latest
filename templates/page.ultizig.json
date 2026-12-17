@@ -54,7 +54,7 @@
           "settings": {
             "product": "",
             "url": "",
-            "image": "shopify://shop_images/hotels.png",
+            "image": "shopify://shop_images/retail.png",
             "title": "Commercial Entryways",
             "tag": "",
             "description": "Unbacked peaked Z-channels trap and allow debris and moisture to drain through, keeping the surface clean and fresh.",
@@ -65,6 +65,7 @@
         },
         "location_gDCAnB": {
           "type": "location",
+          "disabled": true,
           "settings": {
             "product": "",
             "url": "",
