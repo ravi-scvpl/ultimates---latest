@@ -244,8 +244,8 @@
           "type": "spec_item",
           "settings": {
             "label": "Model",
-            "value": "Unbacked",
-            "value_2": "Backed"
+            "value": "HD Unbacked",
+            "value_2": "MD Unbacked"
           }
         },
         "spec_1": {
@@ -260,24 +260,24 @@
           "type": "spec_item",
           "settings": {
             "label": "Height",
-            "value": "10 mm",
-            "value_2": "11 mm"
+            "value": "9 mm",
+            "value_2": "5 mm"
           }
         },
         "spec_5": {
           "type": "spec_item",
           "settings": {
             "label": "Pedestrian annual traffic",
-            "value": "0.8 million",
-            "value_2": "1.5 million"
+            "value": "1.5 million",
+            "value_2": "0.8 million"
           }
         },
         "spec_item_ew4irp": {
           "type": "spec_item",
           "settings": {
             "label": "Flammability Din 9239-1",
-            "value": "CFL-S1",
-            "value_2": ""
+            "value": "Cfl-S1",
+            "value_2": "Cfl-S1"
           }
         },
         "spec_8": {
@@ -285,7 +285,7 @@
           "settings": {
             "label": "Warranty",
             "value": "18 months",
-            "value_2": "24 months"
+            "value_2": "12 months"
           }
         },
         "swatch_1": {
