@@ -250,6 +250,14 @@
             "value_2": ""
           }
         },
+        "spec_item_E7DBET": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Carpet Style",
+            "value": "Tufted loop pile",
+            "value_2": ""
+          }
+        },
         "spec_6": {
           "type": "spec_item",
           "settings": {
@@ -348,6 +356,7 @@
       },
       "block_order": [
         "spec_1",
+        "spec_item_E7DBET",
         "spec_6",
         "spec_2",
         "spec_4",
