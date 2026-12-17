@@ -267,8 +267,8 @@
           "type": "spec_item",
           "settings": {
             "label": "Material ",
-            "value": "",
-            "value_2": "100% Prime PVC"
+            "value": "Prime PVC",
+            "value_2": "Prime PVC"
           }
         },
         "spec_2": {
@@ -292,7 +292,7 @@
           "settings": {
             "label": "flammability Din 5239-1",
             "value": "CFL-S1",
-            "value_2": ""
+            "value_2": "CFL-S1"
           }
         },
         "spec_5": {
