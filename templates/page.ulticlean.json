@@ -35,34 +35,6 @@
     "catalog_where_it_performs_cn9mUQ": {
       "type": "catalog-where-it-performs",
       "blocks": {
-        "location_rXqxdA": {
-          "type": "location",
-          "settings": {
-            "product": "",
-            "url": "",
-            "image": "shopify://shop_images/hotel_9bdf6971-d3de-43d8-9f35-737270613914.png",
-            "title": "Boutique Hotel Suites",
-            "tag": "",
-            "description": "Soft plush texture frames suite doorways and inner corridors while blotting damp sole marks silently.",
-            "feature_1": "Quiet Underfoot",
-            "feature_2": "7 mm Door Fit",
-            "feature_3": "Double Borders"
-          }
-        },
-        "location_hqe3Fw": {
-          "type": "location",
-          "settings": {
-            "product": "",
-            "url": "",
-            "image": "shopify://shop_images/corporate_1.png",
-            "title": "Executive Cabins & Offices",
-            "tag": "",
-            "description": "Low-profile vinyl edges sit flush against hardwood and tile floors outside glass cabin doors and studios.",
-            "feature_1": "Flush 12 mm Edge",
-            "feature_2": "Fine Dust Lock",
-            "feature_3": "Compact Sizes"
-          }
-        },
         "location_BtRP3i": {
           "type": "location",
           "settings": {
@@ -74,21 +46,21 @@
             "description": "Traps everyday street dust and rainy shoe dampness at flat entrances without obstructing narrow door sweeps.",
             "feature_1": "Home Door Clearance",
             "feature_2": "Anti-Slip Base",
-            "feature_3": "Gentle Wash"
+            "feature_3": "Dual-tone Carpet"
           }
         },
-        "location_V9bj9a": {
+        "location_rXqxdA": {
           "type": "location",
           "settings": {
             "product": "",
             "url": "",
-            "image": "shopify://shop_images/hospitals_eb73fc4b-7748-4592-bf7f-362b50d4979b.png",
-            "title": "Wellness Clinics & Spas",
+            "image": "shopify://shop_images/hotel_9bdf6971-d3de-43d8-9f35-737270613914.png",
+            "title": "Boutique Hotel Suites",
             "tag": "",
-            "description": "Keeps indoor consulting suites and spa foyers dust-free with muted colours that blend into timber or stone.",
-            "feature_1": "Muted Finishes",
-            "feature_2": "3.5 L/m² Hold",
-            "feature_3": "Soft Pile"
+            "description": "Soft plush texture frames suite doorways and inner corridors while blotting damp sole marks silently.",
+            "feature_1": "Quiet Underfoot",
+            "feature_2": "Fine Dirt Removal",
+            "feature_3": "Elegant Borders"
           }
         },
         "location_rLAPdU": {
@@ -104,14 +76,42 @@
             "feature_2": "Non-Fray Borders",
             "feature_3": "Easy Vacuum"
           }
+        },
+        "location_hqe3Fw": {
+          "type": "location",
+          "settings": {
+            "product": "",
+            "url": "",
+            "image": "shopify://shop_images/corporate_1.png",
+            "title": "Executive Cabins & Offices",
+            "tag": "",
+            "description": "Low-profile vinyl edges sit flush against hardwood and tile floors outside glass cabin doors and studios.",
+            "feature_1": "Non-curling",
+            "feature_2": "Fine Dust Lock",
+            "feature_3": "High moisture retention"
+          }
+        },
+        "location_V9bj9a": {
+          "type": "location",
+          "settings": {
+            "product": "",
+            "url": "",
+            "image": "shopify://shop_images/hospitals_eb73fc4b-7748-4592-bf7f-362b50d4979b.png",
+            "title": "Wellness Clinics & Spas",
+            "tag": "",
+            "description": "Keeps indoor consulting suites and spa foyers dust-free with muted colours that blend into timber or stone.",
+            "feature_1": "Muted Finishes",
+            "feature_2": "High moisture retention",
+            "feature_3": "Soft Pile"
+          }
         }
       },
       "block_order": [
-        "location_rXqxdA",
-        "location_hqe3Fw",
         "location_BtRP3i",
-        "location_V9bj9a",
-        "location_rLAPdU"
+        "location_rXqxdA",
+        "location_rLAPdU",
+        "location_hqe3Fw",
+        "location_V9bj9a"
       ],
       "name": "Where It Performs",
       "settings": {
@@ -154,8 +154,8 @@
             "video": "shopify://files/videos/UltiClean_USP_1_C2.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "High Water Absorption",
-            "text": "<p>Dense tuft construction absorbs damp footprints to help keep stone, tile, and wooden floors dry.</p>"
+            "title": "High Water Retention",
+            "text": "<p>Dense tuft construction retain damp footprints to help keep stone, tile, and wooden floors dry.</p>"
           }
         },
         "card_3": {
@@ -164,7 +164,7 @@
             "video": "shopify://files/videos/ulticlean - brown 1.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Double-Compressed Borders",
+            "title": "Tough Borders",
             "text": "<p>All-around extended vinyl borders prevent fraying and sit flush against interior floors.</p>"
           }
         },
@@ -193,10 +193,10 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 40,
-        "heading": "UltiClean Key Features",
+        "heading": "Why UltiClean?",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
-        "description": "<p>Soft cut-pile polypropylene yarns paired with moisture retention and bevelled safety borders.</p>"
+        "description": "<p>UltiClean combines effective dirt removal with excellent moisture absorption, helping keep your floors clean, dry and welcoming.</p>"
       }
     },
     "before_after_hAgbzg": {
@@ -227,7 +227,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Surface Material",
-            "value": "Soft Polypropylene Fibers",
+            "value": "Soft polypropylene dual-tone fibers",
             "value_2": ""
           }
         },
@@ -235,7 +235,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Carpet Style",
-            "value": "Tufted Cut-pile Dual-tone Fibre",
+            "value": "Tufted cut-pile",
             "value_2": ""
           }
         },
@@ -243,7 +243,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Backing",
-            "value": "Prime vinyl",
+            "value": "Prime PVC",
             "value_2": ""
           }
         },
@@ -368,15 +368,15 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Keeping UltiClean Soft & Fresh Indoors",
-        "description": "<p>Gentle care preserves plush interior cut-pile fibres while locking fine household dust away from timber and marble.</p>",
+        "title": "Keeping UltiClean Soft & Fresh",
+        "description": "",
         "header_alignment": "center",
         "title_font_size": 36,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/ulticlean_cleaning.png",
-        "box1_title": "Gentle Suction Vacuuming",
-        "box1_description": "Vacuum once or twice weekly along the pile direction to lift fine household dust and grit.",
+        "box1_title": "For Light Cleaning",
+        "box1_description": "Tap, shake or vacuum fine sand and dust.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
@@ -385,8 +385,8 @@
         "box2_badge": "",
         "box2_video": "shopify://files/videos/Person_washing_mat_with_water_20261008114902.mp4",
         "box2_video_url": "",
-        "box2_title": "Cold Mild-Soap Wash & Flat Dry",
-        "box2_description": "Rinse gently with cool water and mild soap, squeeze excess water, and dry flat away from direct glare.",
+        "box2_title": "For Deep Cleaning",
+        "box2_description": "Rinse with water and mild soap and lay at an incline to dry before use.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
@@ -415,19 +415,19 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Bring UltiClean Inside Your Entryway",
+        "title": "Shop Now",
         "title_font_size": 32,
         "card1_image": "shopify://shop_images/Ulticlean_standard.avif",
         "card1_title": "HOME & OFFICE SIZES",
-        "card1_desc": "Compact indoor sizes designed to sit cleanly behind apartment doors and office suites.",
+        "card1_desc": "Standard indoor sizes designed to sit cleanly behind apartment doors and office suites, ready for immediate dispatch.",
         "card1_product": "ulticlean-carpet-mat-1",
         "card1_url": "/products/ulticlean-carpet-mat-1",
         "card1_btn_label": "Shop Ready Sizes",
         "card2_image": "shopify://shop_images/made_to_measure_1_400b9f91-c6a1-4bda-8cec-ef9044acf9c6.jpg",
-        "card2_title": "TAILORED FOYER SIZES",
-        "card2_desc": "Customise length and width to fit reception desks, inner vestibules, or bedroom suites.",
+        "card2_title": "TAILORED SIZES",
+        "card2_desc": "Customise length and width to fit your exact requirement.",
         "card2_product": "",
-        "card2_url": "/pages/made-to-measure-mats",
+        "card2_url": "https://ultimats.com/products/ulticlean-carpet-mat-1",
         "card2_btn_label": "Customise Size Online",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
@@ -539,7 +539,7 @@
           "settings": {
             "category": "Door Clearance",
             "question": "Will UltiClean clear tight apartment and cabin doors?",
-            "answer": "<p>Yes. At just 7 mm total height with low double-compressed vinyl edges, UltiClean fits smoothly beneath most low-clearance indoor doors without catching.</p>",
+            "answer": "<p>Yes. At just 9 mm total height with low extended vinyl edges, UltiClean fits smoothly beneath most low-clearance indoor doors without catching.</p>",
             "open_by_default": true
           }
         },
@@ -577,7 +577,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Answers on low 7 mm door clearance, plush dust control, and indoor care for UltiClean.",
+        "subheading": "Answers on door clearance, plush dust control, and indoor care for UltiClean.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,
