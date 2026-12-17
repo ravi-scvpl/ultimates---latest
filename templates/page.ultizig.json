@@ -80,6 +80,7 @@
         },
         "location_HppEKa": {
           "type": "location",
+          "disabled": true,
           "settings": {
             "product": "",
             "url": "",
