@@ -247,7 +247,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Height",
-            "value": "9.5mm",
+            "value": "10 mm",
             "value_2": ""
           }
         },
@@ -331,12 +331,12 @@
         "heading": "Technical Specifications",
         "heading_size": 26,
         "heading_color": "#111111",
-        "subheading": "Engineered for rainy seasons, main building entrances, and high-moisture zones.",
+        "subheading": "Engineered for all-weather conditions for medium to heavy foot-traffic.",
         "subheading_color": "#666666",
         "header_alignment": "left",
         "layout_position": "specs_first",
         "image": "shopify://shop_images/UltiWipe_Grey_profile_fb8744a6-a5da-4521-b543-c374035f6804.png",
-        "table_title": "SPECIFICATIONS",
+        "table_title": "ULTIWIPE SPECIFICATIONS",
         "col_1_header": "",
         "col_2_header": "",
         "swatches_title": "AVAILABLE COLOURS",
