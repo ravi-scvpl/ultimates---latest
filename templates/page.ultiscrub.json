@@ -199,7 +199,7 @@
         "heading": "Why UltiScrub?",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p>Dual-stiffness looped fibres pair active grit scraping with moisture absorption in one heavy-duty mat.</p>"
+        "description": "<p>Engineered for powerful dirt removal, superior scraping performance and effortless moisture retention, UltiScrub takes everyday entrance cleaning to the next level.</p>"
       }
     },
     "three_layer_feature_main": {
@@ -222,7 +222,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After: DualTread Scrape & Dry Action",
+        "title": "Before & After",
         "description": "Compare doorway cleanliness before and after installing DualTread scraper-dryer loop matting.",
         "font_size": 100,
         "heading_size_desktop": 26,
@@ -394,15 +394,15 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Maintaining UltiScrub DualTread Loops",
-        "description": "<p>Combined scraping and absorbing loop rows release trapped dirt cleanly with weekly vacuuming and inclined rinsing.</p>",
+        "title": "Easy to Clean & Maintain",
+        "description": "",
         "header_alignment": "center",
         "title_font_size": 26,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/Ultiscrub_cleaning_converted.webp",
-        "box1_title": "Weekly Beat or Vacuum",
-        "box1_description": "Tap lightly or vacuum over DualTread loops to clear loose soil trapped between stiff bands.",
+        "box1_title": "Shake, Beat or Vacuum",
+        "box1_description": "Tap lightly or vacuum to clear loose soil trapped within.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
@@ -412,7 +412,7 @@
         "box2_video": "shopify://files/videos/Ultiscrub.mp4",
         "box2_video_url": "",
         "box2_title": "Inclined Soap & Hose Rinse",
-        "box2_description": "Hose down with diluted mild detergent and prop at an angle so trapped water drains out cleanly.",
+        "box2_description": "Hose down with diluted mild detergent and prop at an angle to drain-out.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
