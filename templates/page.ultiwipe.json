@@ -63,6 +63,20 @@
             "feature_3": "Easy Extraction"
           }
         },
+        "location_NPpJBG": {
+          "type": "location",
+          "settings": {
+            "product": "",
+            "url": "",
+            "image": "shopify://shop_images/school.png",
+            "title": "Coaching & Academic Blocks",
+            "tag": "",
+            "description": "Absorbs heavy monsoon umbrella drip and wet shoe water across busy ground-floor classroom corridors.",
+            "feature_1": "Umbrella Drip Hold",
+            "feature_2": "Durable Tufting",
+            "feature_3": "Washable Build"
+          }
+        },
         "location_RWP8Mr": {
           "type": "location",
           "settings": {
@@ -91,20 +105,6 @@
             "feature_3": "Micro-Loop Tufts"
           }
         },
-        "location_NPpJBG": {
-          "type": "location",
-          "settings": {
-            "product": "",
-            "url": "",
-            "image": "shopify://shop_images/school.png",
-            "title": "Coaching & Academic Blocks",
-            "tag": "",
-            "description": "Absorbs heavy monsoon umbrella drip and wet shoe water across busy ground-floor classroom corridors.",
-            "feature_1": "Umbrella Drip Hold",
-            "feature_2": "Durable Tufting",
-            "feature_3": "Washable Build"
-          }
-        },
         "location_dCiwcM": {
           "type": "location",
           "settings": {
@@ -123,9 +123,9 @@
       "block_order": [
         "location_wnrWXJ",
         "location_XmCair",
+        "location_NPpJBG",
         "location_RWP8Mr",
         "location_WkpQMY",
-        "location_NPpJBG",
         "location_dCiwcM"
       ],
       "name": "Where It Performs",
