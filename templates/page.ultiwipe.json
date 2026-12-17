@@ -230,16 +230,8 @@
         "spec_1": {
           "type": "spec_item",
           "settings": {
-            "label": "Construction",
-            "value": "Absorbent Polypropylene & Microfiber",
-            "value_2": ""
-          }
-        },
-        "spec_2": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Height",
-            "value": "8 mm",
+            "label": "Surface Material",
+            "value": "Stiff & soft polypropylene fibers",
             "value_2": ""
           }
         },
@@ -247,7 +239,15 @@
           "type": "spec_item",
           "settings": {
             "label": "Carpet Style",
-            "value": "Fine Wiping Tufted Cut-Pile",
+            "value": "Tufted cut-pile",
+            "value_2": ""
+          }
+        },
+        "spec_2": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Height",
+            "value": "9.5mm",
             "value_2": ""
           }
         },
@@ -255,7 +255,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Water Retention",
-            "value": "4.00 L/m²",
+            "value": "3.0 Kgs/m2",
             "value_2": ""
           }
         },
@@ -264,22 +264,6 @@
           "settings": {
             "label": "Pedestrian annual traffic",
             "value": "Up to 0.6 Million steps/year",
-            "value_2": ""
-          }
-        },
-        "spec_6": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Backing",
-            "value": "Prime vinyl",
-            "value_2": ""
-          }
-        },
-        "spec_7": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Border",
-            "value": "12 mm extended vinyl",
             "value_2": ""
           }
         },
@@ -330,12 +314,10 @@
       },
       "block_order": [
         "spec_1",
-        "spec_2",
         "spec_3",
+        "spec_2",
         "spec_4",
         "spec_5",
-        "spec_6",
-        "spec_7",
         "spec_8",
         "swatch_1",
         "swatch_2",
