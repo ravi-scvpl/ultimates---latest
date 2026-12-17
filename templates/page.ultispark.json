@@ -25,7 +25,7 @@
         "heading": "UltiSpark Architectural Entrance Mat",
         "heading_size": 48,
         "heading_color": "#ffffff",
-        "description": "<p>Patterned architectural entrance matting combining refined interior aesthetics with practical dirt and moisture trapping.</p>",
+        "description": "<p>DualTread scraper-and-dryer commercial loop-pile matting with vinyl borders</p>",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -43,10 +43,10 @@
             "image": "shopify://shop_images/hotel_27d897f0-a5de-4a61-8fec-68804284c009.png",
             "title": "Boutique Hotel Lobbies",
             "tag": "",
-            "description": "Subtle shimmer yarn texture elevates lobby stone interiors while tucking daily dust neatly inside patterned valleys.",
-            "feature_1": "Patterned Concealment",
-            "feature_2": "Subtle Texture",
-            "feature_3": "9 mm Pile"
+            "description": "Add a touch of style and sophistication to boutique hotel entrances while keeping everyday dirt and dust at bay.",
+            "feature_1": "Aesthetic Design",
+            "feature_2": "Looped Pattern",
+            "feature_3": "Functional Performance"
           }
         },
         "location_cr3WAN": {
@@ -57,7 +57,7 @@
             "image": "shopify://shop_images/corporate_bf286ff9-5a57-473c-ab2a-f46875c12bcb.png",
             "title": "Executive Boardroom Corridors",
             "tag": "",
-            "description": "Quiet tufted acoustic surface pairs cleanly with wood, carpet tile, and brushed-brass reception finishes.",
+            "description": "Tufted looped acoustic surface pairs cleanly with wood, carpet tile, and brushed-brass reception finishes.",
             "feature_1": "Executive Palette",
             "feature_2": "Acoustic Quiet",
             "feature_3": "Flat Vinyl Edge"
@@ -73,7 +73,7 @@
             "tag": "",
             "description": "Maintains a crisp visual focal point inside upscale retail doorways without looking like utility industrial matting.",
             "feature_1": "Boutique Finish",
-            "feature_2": "3.5 L/m² Hold",
+            "feature_2": "High dirt and moisture trapping",
             "feature_3": "Anti-Slip Base"
           }
         },
@@ -86,9 +86,9 @@
             "title": "Dental & Private Wellness Suites",
             "tag": "",
             "description": "Muted architectural charcoal, mocha, and grey palettes preserve calm clinical interiors while drying soles.",
-            "feature_1": "Low-Profile Fit",
-            "feature_2": "Dry Groove Vacuum",
-            "feature_3": "12 mm Borders"
+            "feature_1": "Aesthetic Fit",
+            "feature_2": "Easy vacuum clean",
+            "feature_3": "Extended Borders"
           }
         },
         "location_G8zkmc": {
@@ -102,7 +102,7 @@
             "description": "Protects museum timber and gallery terrazzo quietly across public exhibition halls and member lounges.",
             "feature_1": "Timber Floor Safe",
             "feature_2": "High Dirt Hide",
-            "feature_3": "Custom Lengths"
+            "feature_3": "Custom Sizes with Borders"
           }
         },
         "location_JDKMgy": {
@@ -113,7 +113,7 @@
             "image": "shopify://shop_images/high_traffic_6b5fea48-7d9a-4ddd-b411-30d8d07c890d.png",
             "title": "Penthouse & Villa Lobbies",
             "tag": "",
-            "description": "Bespoke foyer cuts frame grand double timber doors cleanly with reinforced 12 mm perimeter framing.",
+            "description": "Bespoke foyer cuts frame grand double timber doors cleanly with extended 12 mm perimeter framing.",
             "feature_1": "Double-Door Sizes",
             "feature_2": "Clean Perimeters",
             "feature_3": "4 Colourways"
@@ -131,8 +131,8 @@
       "name": "Where It Performs",
       "settings": {
         "subtitle": "",
-        "title": "Where UltiSpark Architectural Mats Perform Best",
-        "description": "<p>Sculpted patterned bands deliver discreet interior dirt concealment inside design-led commercial spaces.</p>",
+        "title": "Application Areas",
+        "description": "",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
