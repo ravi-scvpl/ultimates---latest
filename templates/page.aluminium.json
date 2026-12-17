@@ -159,7 +159,7 @@
             "video": "shopify://files/videos/zone1_56eb6a40-6632-4bc5-8447-bd5f55218448.mp4",
             "video_url": "",
             "asset_video_name": "",
-            "title": "Zone 1",
+            "title": "Zone 1 (Exterior)",
             "text": "<p>Stiff brush and rubber infills scrape away coarse exterior mud and provide wet-weather slip resistance.</p>"
           }
         },
@@ -199,7 +199,7 @@
         "padding_top": 100,
         "padding_bottom": 100,
         "overlay_opacity": 40,
-        "heading": "Three-Zone Aluminium Grate System",
+        "heading": "Three-Zone System",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
         "description": "<p>Modular aluminium rail and infill options tailored to each stage of your building entrance.</p>"
