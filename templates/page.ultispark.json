@@ -230,7 +230,15 @@
           "type": "spec_item",
           "settings": {
             "label": "Surface Material",
-            "value": "polypropylene looped-pile dual stiffness fiber carpet in striped pattern",
+            "value": "Polypropylene looped-pile dual stiffness fiber carpet in striped pattern",
+            "value_2": ""
+          }
+        },
+        "spec_7": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Carpet Style",
+            "value": "Tufted looped pile",
             "value_2": ""
           }
         },
@@ -238,7 +246,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Backing",
-            "value": "Prime vinyl",
+            "value": "Prime PVC",
             "value_2": ""
           }
         },
@@ -262,15 +270,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Pedestrian annual traffic",
-            "value": "Up to 1.25 Million",
-            "value_2": ""
-          }
-        },
-        "spec_7": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Border",
-            "value": "12 mm extended vinyl",
+            "value": "Upto 0.9 Million",
             "value_2": ""
           }
         },
@@ -278,7 +278,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Warranty",
-            "value": "15 months",
+            "value": "12 months",
             "value_2": ""
           }
         },
@@ -317,11 +317,11 @@
       },
       "block_order": [
         "spec_1",
+        "spec_7",
         "spec_6",
         "spec_2",
         "spec_4",
         "spec_5",
-        "spec_7",
         "spec_8",
         "swatch_1",
         "swatch_2",
@@ -340,7 +340,7 @@
         "header_alignment": "left",
         "layout_position": "specs_first",
         "image": "shopify://shop_images/UltiSpark_4_colors_side_on_floor.png",
-        "table_title": "SPECIFICATIONS",
+        "table_title": "ULTISPARK SPECIFICATIONS",
         "col_1_header": "",
         "col_2_header": "",
         "swatches_title": "AVAILABLE COLOURS",
