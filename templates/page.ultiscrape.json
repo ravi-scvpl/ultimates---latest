@@ -865,10 +865,10 @@
       "settings": {
         "badge": "",
         "badge_color": "#22c55e",
-        "heading": "Technical Specifications",
+        "heading": "",
         "heading_size": 36,
         "heading_color": "#111111",
-        "subheading": "Built for steady commercial foot traffic with clear material and performance specs.",
+        "subheading": "",
         "subheading_color": "#666666",
         "header_alignment": "left",
         "layout_position": "specs_first",
