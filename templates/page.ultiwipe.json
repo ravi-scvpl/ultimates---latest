@@ -63,20 +63,6 @@
             "feature_3": "Fine Dust Lock"
           }
         },
-        "location_RWP8Mr": {
-          "type": "location",
-          "settings": {
-            "product": "",
-            "url": "",
-            "image": "shopify://shop_images/retail_79573f22-8e10-4f9c-b9bd-b347aa8559e0.png",
-            "title": "Street-Level Retail Stores",
-            "tag": "",
-            "description": "Stops wet puddle tracking right behind street-facing doors during rainy rushes to safeguard shopper footing.",
-            "feature_1": "Slip Reduction",
-            "feature_2": "Walk-Off Lengths",
-            "feature_3": "12 mm Borders"
-          }
-        },
         "location_XmCair": {
           "type": "location",
           "settings": {
@@ -89,6 +75,20 @@
             "feature_1": "Low-Trip Borders",
             "feature_2": "Trolley Smooth",
             "feature_3": "Easy Extraction"
+          }
+        },
+        "location_RWP8Mr": {
+          "type": "location",
+          "settings": {
+            "product": "",
+            "url": "",
+            "image": "shopify://shop_images/retail_79573f22-8e10-4f9c-b9bd-b347aa8559e0.png",
+            "title": "Street-Level Retail Stores",
+            "tag": "",
+            "description": "Stops wet puddle tracking right behind street-facing doors during rainy rushes to safeguard shopper footing.",
+            "feature_1": "Slip Reduction",
+            "feature_2": "Walk-Off Lengths",
+            "feature_3": "12 mm Borders"
           }
         },
         "location_NPpJBG": {
@@ -123,8 +123,8 @@
       "block_order": [
         "location_WkpQMY",
         "location_wnrWXJ",
-        "location_RWP8Mr",
         "location_XmCair",
+        "location_RWP8Mr",
         "location_NPpJBG",
         "location_dCiwcM"
       ],
