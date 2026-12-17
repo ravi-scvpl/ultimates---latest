@@ -543,7 +543,7 @@
           "settings": {
             "category": "Moisture Control",
             "question": "What sets UltiWipe apart during heavy monsoon rain?",
-            "answer": "<p>Blending absorbent microfibre and structured polypropylene tufts lets UltiWipe hold up to 4.00 L/m² of water—rapidly blotting wet shoe treads right inside the door.</p>",
+            "answer": "<p>Blending absorbent microfibre and structured polypropylene tufts lets UltiWipe hold up to 3.00 L/m² of water - rapidly blotting wet shoe treads right at the door.</p>",
             "open_by_default": true
           }
         },
@@ -591,7 +591,7 @@
         "eyebrow_text": "",
         "heading": "Frequently Asked Questions",
         "heading_size": 36,
-        "subheading": "Wiping absorption capacity (4.00 L/m²), monsoon walk-off sizing, and care for UltiWipe.",
+        "subheading": "Wiping absorption capacity, monsoon walk-off sizing, and care for UltiWipe.",
         "enable_search": false,
         "search_placeholder": "",
         "enable_categories": false,
