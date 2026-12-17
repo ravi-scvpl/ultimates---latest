@@ -243,6 +243,22 @@
             "value_2": ""
           }
         },
+        "spec_item_qpNPk4": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Construction",
+            "value": "Polypropylene looped pile",
+            "value_2": ""
+          }
+        },
+        "spec_item_GV78mB": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Backing",
+            "value": "Prime PVC",
+            "value_2": ""
+          }
+        },
         "spec_2": {
           "type": "spec_item",
           "settings": {
@@ -315,6 +331,8 @@
       "block_order": [
         "spec_1",
         "spec_3",
+        "spec_item_qpNPk4",
+        "spec_item_GV78mB",
         "spec_2",
         "spec_4",
         "spec_5",
