@@ -938,12 +938,12 @@
         
         <!-- Pricing Display (Just above Quantity controls) -->
         <div class="flex items-baseline gap-3 my-4" style="display: flex; align-items: baseline; gap: 12px; margin: 24px 0 16px 0;">
-          <span id="PremiumPriceDisplay" class="font-display-xl text-headline-md font-normal text-primary" style="font-size: 24px; font-weight: normal; color: #111;">
-            {{ current_variant.price | money }}
+          <span id="PremiumPriceDisplay" class="font-display-xl text-headline-md font-normal text-primary" style="font-size: 26px; font-weight: 600; color: #111;">
+            {{ current_variant.price | money_without_trailing_zeros }}
           </span>
           {% if section.settings.show_vat_text %}
             <span class="text-on-surface-variant text-xs font-semibold uppercase tracking-wider font-label-caps" style="font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.1em; color: #555;">
-              Excl. VAT
+              Incl. GST
             </span>
           {% endif %}
         </div>
@@ -1499,7 +1499,9 @@
     
     // Quick helper to format money dynamically
     function formatShopifyMoney(cents) {
-      const value = (cents / 100).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const amount = cents / 100;
+      const decimals = Number.isInteger(amount) ? 0 : 2;
+      const value = amount.toLocaleString(undefined, { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
       const currencySign = '{{ cart.currency.symbol }}' || '₹';
       return currencySign + value;
     }
@@ -1583,7 +1585,7 @@
     {
       "type": "checkbox",
       "id": "show_vat_text",
-      "label": "Show 'Excl. VAT' Price Suffix",
+      "label": "Show 'Incl. GST' Price Suffix",
       "default": true
     },
     {

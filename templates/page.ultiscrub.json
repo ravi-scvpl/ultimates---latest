@@ -25,7 +25,7 @@
         "heading": "UltiScrub DualTread Barrier Mat",
         "heading_size": 62,
         "heading_color": "#ffffff",
-        "description": "<p>High-performance DualTread scraper-dryer commercial loop-pile matting with extended vinyl borders</p>",
+        "description": "<p>High-performance DualTread scraper-and-dryer commercial loop-pile matting with reinforced vinyl borders.</p>",
         "description_size": 18,
         "description_color": "#e0e0e0",
         "padding_top": 0,
@@ -86,7 +86,7 @@
       "settings": {
         "subtitle": "",
         "title": "Where DualTread UltiScrub Performs Best",
-        "description": "<p>Alternating monofilament scraper and drying loops work smoothly across indoor-outdoor covered transitions.</p>",
+        "description": "<p>Alternating monofilament scraper and drying loops work smoothly across covered indoor and outdoor entrances.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "columns_desktop": 3,
@@ -199,7 +199,7 @@
         "heading": "Why UltiScrub?",
         "heading_size_desktop": 26,
         "heading_size_mobile": 0,
-        "description": "<p>Engineered for powerful dirt removal, superior scraping performance and effortless moisture retention, UltiScrub takes everyday entrance cleaning to the next level.</p>"
+        "description": "<p>Dual-stiffness looped fibres pair active grit scraping with moisture absorption in one heavy-duty mat.</p>"
       }
     },
     "three_layer_feature_main": {
@@ -222,7 +222,7 @@
       "type": "before-after",
       "name": "t:sections.before-and-after.name",
       "settings": {
-        "title": "Before & After",
+        "title": "Before & After: DualTread Scrape & Dry Action",
         "description": "Compare doorway cleanliness before and after installing DualTread scraper-dryer loop matting.",
         "font_size": 100,
         "heading_size_desktop": 26,
@@ -245,16 +245,40 @@
         "spec_1": {
           "type": "spec_item",
           "settings": {
-            "label": "Surface Material",
-            "value": "Polypropylene looped-pile dual stiffness fiber carpet",
+            "label": "Construction",
+            "value": "Polypropylene Looped Pile",
             "value_2": ""
           }
         },
-        "spec_item_E7DBET": {
+        "spec_2": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Height",
+            "value": "9 mm",
+            "value_2": ""
+          }
+        },
+        "spec_3": {
           "type": "spec_item",
           "settings": {
             "label": "Carpet Style",
-            "value": "Tufted loop pile",
+            "value": "Tufted loop-pile",
+            "value_2": ""
+          }
+        },
+        "spec_4": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Water Retention",
+            "value": "3.20 L/m²",
+            "value_2": ""
+          }
+        },
+        "spec_5": {
+          "type": "spec_item",
+          "settings": {
+            "label": "Pedestrian annual traffic",
+            "value": "Up to 0.6 Million steps/year",
             "value_2": ""
           }
         },
@@ -263,38 +287,6 @@
           "settings": {
             "label": "Backing",
             "value": "Prime vinyl",
-            "value_2": ""
-          }
-        },
-        "spec_2": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Height",
-            "value": "11 mm",
-            "value_2": ""
-          }
-        },
-        "spec_4": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Water Retention",
-            "value": "4.5 L/m²",
-            "value_2": ""
-          }
-        },
-        "spec_5": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Pedestrian annual traffic",
-            "value": "Up to 1.25 Million",
-            "value_2": ""
-          }
-        },
-        "spec_item_TbT4M6": {
-          "type": "spec_item",
-          "settings": {
-            "label": "Sizes",
-            "value": "Customized",
             "value_2": ""
           }
         },
@@ -310,7 +302,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Warranty",
-            "value": "15 months",
+            "value": "12 months",
             "value_2": ""
           }
         },
@@ -326,7 +318,7 @@
           "type": "swatch_item",
           "settings": {
             "color_name": "Modern Grey",
-            "swatch_color": "#87898d"
+            "swatch_color": "#87898D"
           }
         },
         "swatch_2": {
@@ -356,12 +348,11 @@
       },
       "block_order": [
         "spec_1",
-        "spec_item_E7DBET",
-        "spec_6",
         "spec_2",
+        "spec_3",
         "spec_4",
         "spec_5",
-        "spec_item_TbT4M6",
+        "spec_6",
         "spec_7",
         "spec_8",
         "swatch_1",
@@ -403,15 +394,15 @@
       "type": "catalog-care",
       "settings": {
         "subtitle": "",
-        "title": "Easy to Clean & Maintain",
-        "description": "",
+        "title": "Maintaining UltiScrub DualTread Loops",
+        "description": "<p>Combined scraping and absorbing loop rows release trapped dirt cleanly with weekly vacuuming and inclined rinsing.</p>",
         "header_alignment": "center",
         "title_font_size": 26,
         "box1_badge": "",
         "box1_video_url": "",
         "box1_image": "shopify://shop_images/Ultiscrub_cleaning_converted.webp",
-        "box1_title": "Shake, Beat or Vacuum",
-        "box1_description": "Tap lightly or vacuum to clear loose soil trapped within.",
+        "box1_title": "Weekly Beat or Vacuum",
+        "box1_description": "Tap lightly or vacuum over DualTread loops to clear loose soil trapped between stiff bands.",
         "box1_step_1": "",
         "box1_step_2": "",
         "box1_step_3": "",
@@ -421,7 +412,7 @@
         "box2_video": "shopify://files/videos/Ultiscrub.mp4",
         "box2_video_url": "",
         "box2_title": "Inclined Soap & Hose Rinse",
-        "box2_description": "Hose down with diluted mild detergent and prop at an angle to drain-out.",
+        "box2_description": "Hose down with diluted mild detergent and prop at an angle so trapped water drains out cleanly.",
         "box2_step_1": "",
         "box2_step_2": "",
         "box2_step_3": "",
@@ -494,20 +485,20 @@
       "type": "catalog-purchase-cta",
       "settings": {
         "subtitle": "",
-        "title": "Configure Your UltiScrub",
+        "title": "Configure UltiScrub for Commercial Doors",
         "title_font_size": 26,
         "card1_image": "shopify://shop_images/Ultiscrub_standard_converted.webp",
         "card1_title": "STANDARD SIZES",
-        "card1_desc": "Stocked standard sizes with all-around compressed borders ready for immediate dispatch.",
+        "card1_desc": "Stocked DualTread sizes suited to office lobbies, clinic entrances, and apartments.",
         "card1_product": "ultiscrub-made-to-measure-carpet-mat",
         "card1_url": "/products/ultiscrub-carpet-mat-1",
         "card1_btn_label": "Explore Standard Sizes",
         "card2_image": "shopify://shop_images/made_to_measure_1.jpg",
         "card2_title": "BESPOKE DIMENSIONS",
-        "card2_desc": "Order exact length and width for a perfect fit, with or without borders.",
+        "card2_desc": "Cut to exact doorway or sunken matwell sizes with 12 mm pressed vinyl borders.",
         "card2_product": "",
         "card2_url": "/pages/made-to-measure-mats",
-        "card2_btn_label": "Customize Size Online",
+        "card2_btn_label": "Customise Size Online",
         "section_bg_color": "#e1e1e1",
         "card_bg_color": "#f9fafb",
         "card_border_color": "#e5e7eb",

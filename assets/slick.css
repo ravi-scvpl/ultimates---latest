@@ -130,18 +130,24 @@ h3.product-card__title.product-title-style.uppercase {
     text-overflow: ellipsis;
 }
 
-/* price smaller */
-span.price-item.price-item--regular {
-    font-size: 16px !important;
+/* price typography: larger price, subtle lowercase 'From' */
+span.price-item.price-item--regular,
+span.price-item.price-item--sale {
+    font-size: 20px !important;
+    font-weight: 700;
+}
+
+span.price-item .price-item__from {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    opacity: 0.78;
+    margin-right: 4px;
 }
 
 .jdgm-prev-badge__text {
     visibility: unset;
     font-size: 11px;
-}
-span.price-item.price-item--sale
- {
-    font-size: 16px;
 }
 
 span.price-item--sale__save-tag

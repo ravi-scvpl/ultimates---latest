@@ -155,10 +155,12 @@
 
 .price-item .price-item__from {
   font-family: var(--font-price-family);
-  margin-right: 2px;
-  --font-price-size: calc(var(--font-price-scale) * 1.125rem);
-  font-size: calc(var(--font-price-size) * var(--font-section-scale, 1));
-  text-transform: uppercase;
+  margin-right: 4px;
+  font-size: 0.75rem !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+  letter-spacing: 0.01em;
+  opacity: 0.78;
 }
 
 .price--on-sale .price-item--regular {
@@ -318,7 +320,7 @@
   }
 
   .price-item .price-item__from {
-    --font-price-size: calc(var(--font-price-scale) * 0.8125rem);
+    font-size: 0.75rem !important;
   }
 
   .price--listing .unit-price {

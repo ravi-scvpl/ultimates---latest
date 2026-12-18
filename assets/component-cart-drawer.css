@@ -461,11 +461,13 @@ cart-recommendations {
 }
 
 .product-recommendations__price .price--listing {
-  font-size: calc(var(--font-price-scale) * 1.125rem);
+  font-size: calc(var(--font-price-scale) * 1.25rem);
 }
 
 .product-recommendations__price .price-item .price-item__from {
-  font-size: calc(var(--font-price-scale) * 0.8125rem);
+  font-size: 0.75rem;
+  font-weight: 400;
+  text-transform: none;
 }
 
 .cart-drawer-recommendations .cart__product-information .btn {
