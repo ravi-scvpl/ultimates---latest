@@ -64,11 +64,21 @@
   .specs-column-table {
     flex: 1 1 500px;
     min-width: 320px;
+    max-width: 100%;
+  }
+
+  #PerformanceSpecs-{{ section.id }}.specs--multi-col .specs-column-table {
+    flex: 1.35 1 560px;
+  }
+
+  #PerformanceSpecs-{{ section.id }}.specs--full-table .specs-column-table {
+    flex: 1 1 100%;
+    width: 100%;
   }
 
   .specs-column-media {
-    flex: 1 1 500px;
-    min-width: 320px;
+    flex: 1 1 440px;
+    min-width: 300px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -81,6 +91,31 @@
     padding: {{ section.settings.card_padding }}px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     border: 1px solid {{ section.settings.border_color }};
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .specs-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .specs-table-inner {
+    width: 100%;
+  }
+
+  #PerformanceSpecs-{{ section.id }}.specs--cols-3 .specs-table-inner {
+    min-width: 440px;
+  }
+
+  #PerformanceSpecs-{{ section.id }}.specs--cols-4 .specs-table-inner {
+    min-width: 540px;
+  }
+
+  #PerformanceSpecs-{{ section.id }}.specs--cols-5 .specs-table-inner,
+  #PerformanceSpecs-{{ section.id }}.specs--cols-6 .specs-table-inner {
+    min-width: 640px;
   }
 
   .specs-table-title {
@@ -107,6 +142,7 @@
     border-bottom: 1px solid {{ section.settings.border_color }};
     transition: background-color 0.2s ease;
     border-radius: 4px;
+    gap: 12px;
   }
 
   .spec-row:last-child {
@@ -123,16 +159,22 @@
     text-transform: uppercase;
     letter-spacing: 0.06em;
     color: {{ section.settings.label_color }};
-    flex: 0 0 40%;
-    padding-right: 12px;
+    flex: 0 0 36%;
+    min-width: 120px;
+    padding-right: 8px;
+    box-sizing: border-box;
+  }
+
+  #PerformanceSpecs-{{ section.id }}.specs--multi-col .spec-label {
+    flex: 0 0 28%;
   }
 
   .spec-values-group {
-    flex: 0 0 60%;
-    display: flex;
+    flex: 1 1 auto;
+    display: grid;
+    grid-template-columns: repeat(var(--spec-cols, 1), minmax(0, 1fr));
     align-items: center;
-    justify-content: flex-end;
-    gap: 16px;
+    gap: 12px;
   }
 
   .spec-value {
@@ -143,14 +185,6 @@
     word-break: break-word;
   }
 
-  .spec-row:not(.spec-row--dual-value) .spec-value {
-    flex: 1 1 100%;
-  }
-
-  .spec-row--dual-value .spec-value {
-    flex: 1 1 50%;
-  }
-
   .specs-table-col-headers {
     display: flex;
     justify-content: space-between;
@@ -158,21 +192,27 @@
     padding: 0 12px 10px 12px;
     border-bottom: 1.5px solid {{ section.settings.border_color }};
     margin-bottom: 6px;
+    gap: 12px;
   }
 
   .spec-col-header-spacer {
-    flex: 0 0 40%;
+    flex: 0 0 36%;
+    min-width: 120px;
+  }
+
+  #PerformanceSpecs-{{ section.id }}.specs--multi-col .spec-col-header-spacer {
+    flex: 0 0 28%;
   }
 
   .spec-col-headers-group {
-    flex: 0 0 60%;
-    display: flex;
-    justify-content: flex-end;
-    gap: 16px;
+    flex: 1 1 auto;
+    display: grid;
+    grid-template-columns: repeat(var(--spec-cols, 1), minmax(0, 1fr));
+    align-items: center;
+    gap: 12px;
   }
 
   .spec-col-header {
-    flex: 1 1 50%;
     font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
@@ -302,7 +342,12 @@
     }
 
     .specs-column-table,
-    .specs-column-media {
+    #PerformanceSpecs-{{ section.id }}.specs--full-table .specs-column-table {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .specs-column-media {
       flex: 1 1 100%;
       width: 100%;
     }
@@ -342,7 +387,62 @@
   }
 </style>
 
-<section id="PerformanceSpecs-{{ section.id }}">
+{%- liquid
+  assign selected_cols = section.settings.variant_columns | default: 'auto'
+  assign active_cols = 1
+  if selected_cols != 'auto'
+    assign active_cols = selected_cols | plus: 0
+  else
+    if section.settings.col_6_header != blank
+      assign active_cols = 6
+    elsif section.settings.col_5_header != blank
+      assign active_cols = 5
+    elsif section.settings.col_4_header != blank
+      assign active_cols = 4
+    elsif section.settings.col_3_header != blank
+      assign active_cols = 3
+    elsif section.settings.col_2_header != blank
+      assign active_cols = 2
+    endif
+
+    for block in section.blocks
+      if block.type == 'spec_item'
+        if block.settings.value_6 != blank and active_cols < 6
+          assign active_cols = 6
+        elsif block.settings.value_5 != blank and active_cols < 5
+          assign active_cols = 5
+        elsif block.settings.value_4 != blank and active_cols < 4
+          assign active_cols = 4
+        elsif block.settings.value_3 != blank and active_cols < 3
+          assign active_cols = 3
+        elsif block.settings.value_2 != blank and active_cols < 2
+          assign active_cols = 2
+        endif
+      endif
+    endfor
+  endif
+
+  assign has_col_headers = false
+  if section.settings.col_1_header != blank
+    assign has_col_headers = true
+  elsif active_cols >= 2 and section.settings.col_2_header != blank
+    assign has_col_headers = true
+  elsif active_cols >= 3 and section.settings.col_3_header != blank
+    assign has_col_headers = true
+  elsif active_cols >= 4 and section.settings.col_4_header != blank
+    assign has_col_headers = true
+  elsif active_cols >= 5 and section.settings.col_5_header != blank
+    assign has_col_headers = true
+  elsif active_cols >= 6 and section.settings.col_6_header != blank
+    assign has_col_headers = true
+  endif
+-%}
+
+<section
+  id="PerformanceSpecs-{{ section.id }}"
+  class="specs--cols-{{ active_cols }}{% if active_cols >= 3 %} specs--multi-col{% endif %}{% unless section.settings.show_media_column %} specs--full-table{% endunless %}"
+  style="--spec-cols: {{ active_cols }};"
+>
   <div class="specs-wrapper">
     {% if section.settings.heading != blank or section.settings.badge != blank %}
       <div class="specs-header">
@@ -366,94 +466,122 @@
             <div class="specs-table-title">{{ section.settings.table_title }}</div>
           {% endif %}
 
-          {% if section.settings.col_1_header != blank or section.settings.col_2_header != blank %}
-            <div class="specs-table-col-headers">
-              <div class="spec-col-header-spacer"></div>
-              <div class="spec-col-headers-group">
-                <span class="spec-col-header spec-col-header-1">{{ section.settings.col_1_header }}</span>
-                <span class="spec-col-header spec-col-header-2">{{ section.settings.col_2_header }}</span>
-              </div>
-            </div>
-          {% endif %}
-
-          <div class="specs-list">
-            {% for block in section.blocks %}
-              {% if block.type == 'spec_item' %}
-                <div class="spec-row{% if block.settings.value_2 != blank %} spec-row--dual-value{% endif %}" {{ block.shopify_attributes }}>
-                  <div class="spec-label">{{ block.settings.label }}</div>
-                  <div class="spec-values-group">
-                    <div class="spec-value spec-value-1">{{ block.settings.value }}</div>
-                    {% if block.settings.value_2 != blank %}
-                      <div class="spec-value spec-value-2">{{ block.settings.value_2 }}</div>
-                    {% endif %}
+          <div class="specs-table-scroll">
+            <div class="specs-table-inner">
+              {% if has_col_headers %}
+                <div class="specs-table-col-headers">
+                  <div class="spec-col-header-spacer"></div>
+                  <div class="spec-col-headers-group">
+                    {% for i in (1..active_cols) %}
+                      {% case i %}
+                        {% when 1 %}{% assign col_hdr = section.settings.col_1_header %}
+                        {% when 2 %}{% assign col_hdr = section.settings.col_2_header %}
+                        {% when 3 %}{% assign col_hdr = section.settings.col_3_header %}
+                        {% when 4 %}{% assign col_hdr = section.settings.col_4_header %}
+                        {% when 5 %}{% assign col_hdr = section.settings.col_5_header %}
+                        {% when 6 %}{% assign col_hdr = section.settings.col_6_header %}
+                      {% endcase %}
+                      <span class="spec-col-header spec-col-header-{{ i }}">{{ col_hdr }}</span>
+                    {% endfor %}
                   </div>
                 </div>
               {% endif %}
-            {% endfor %}
-          </div>
-        </div>
-      </div>
 
-      <!-- Media & Color Swatches Column -->
-      <div class="specs-column-media">
-        <div class="specs-media-wrapper">
-          {% if section.settings.image != blank %}
-            <img
-              src="{{ section.settings.image | image_url: width: 1200 }}"
-              data-default-src="{{ section.settings.image | image_url: width: 1200 }}"
-              alt="{{ section.settings.heading | escape }}"
-              loading="lazy"
-              class="specs-main-image"
-            >
-          {% else %}
-            {{ 'product-1' | placeholder_svg_tag: 'specs-main-image placeholder-svg' }}
-          {% endif %}
-
-          {% assign swatch_count = 0 %}
-          {% for block in section.blocks %}
-            {% if block.type == 'swatch_item' %}
-              {% assign swatch_count = swatch_count | plus: 1 %}
-            {% endif %}
-          {% endfor %}
-
-          {% if swatch_count > 0 %}
-            <div class="specs-swatches-container">
-              <div class="swatches-header">
-                <span class="swatches-title">{{ section.settings.swatches_title | default: 'AVAILABLE COLORS' }}</span>
-                <span class="swatch-selected-name" id="SelectedSwatchName-{{ section.id }}"></span>
-              </div>
-              <div class="swatches-grid">
+              <div class="specs-list">
                 {% for block in section.blocks %}
-                  {% if block.type == 'swatch_item' %}
-                    <div
-                      class="swatch-item{% if forloop.first %} active{% endif %}"
-                      data-name="{{ block.settings.color_name | escape }}"
-                      {% if block.settings.color_image != blank %}
-                        data-image="{{ block.settings.color_image | image_url: width: 1200 }}"
-                      {% endif %}
-                      {{ block.shopify_attributes }}
-                    >
-                      <span class="swatch-tooltip">{{ block.settings.color_name }}</span>
-                      {% if block.settings.swatch_image != blank %}
-                        <img
-                          src="{{ block.settings.swatch_image | image_url: width: 100, height: 100, crop: 'center' }}"
-                          alt="{{ block.settings.color_name }}"
-                          loading="lazy"
-                        >
-                      {% else %}
-                        <div
-                          class="swatch-color-box"
-                          style="background-color: {{ block.settings.swatch_color | default: '#333' }};"
-                        ></div>
-                      {% endif %}
+                  {% if block.type == 'spec_item' %}
+                    <div class="spec-row" {{ block.shopify_attributes }}>
+                      <div class="spec-label">{{ block.settings.label }}</div>
+                      <div class="spec-values-group">
+                        {% for i in (1..active_cols) %}
+                          {% case i %}
+                            {% when 1 %}{% assign cell_val = block.settings.value %}
+                            {% when 2 %}{% assign cell_val = block.settings.value_2 %}
+                            {% when 3 %}{% assign cell_val = block.settings.value_3 %}
+                            {% when 4 %}{% assign cell_val = block.settings.value_4 %}
+                            {% when 5 %}{% assign cell_val = block.settings.value_5 %}
+                            {% when 6 %}{% assign cell_val = block.settings.value_6 %}
+                          {% endcase %}
+                          <div class="spec-value spec-value-{{ i }}">
+                            {%- if cell_val != blank -%}
+                              {{ cell_val }}
+                            {%- else -%}
+                              —
+                            {%- endif -%}
+                          </div>
+                        {% endfor %}
+                      </div>
                     </div>
                   {% endif %}
                 {% endfor %}
               </div>
             </div>
-          {% endif %}
+          </div>
         </div>
       </div>
+
+      {% if section.settings.show_media_column %}
+        <!-- Media & Color Swatches Column -->
+        <div class="specs-column-media">
+          <div class="specs-media-wrapper">
+            {% if section.settings.image != blank %}
+              <img
+                src="{{ section.settings.image | image_url: width: 1200 }}"
+                data-default-src="{{ section.settings.image | image_url: width: 1200 }}"
+                alt="{{ section.settings.heading | escape }}"
+                loading="lazy"
+                class="specs-main-image"
+              >
+            {% else %}
+              {{ 'product-1' | placeholder_svg_tag: 'specs-main-image placeholder-svg' }}
+            {% endif %}
+
+            {% assign swatch_count = 0 %}
+            {% for block in section.blocks %}
+              {% if block.type == 'swatch_item' %}
+                {% assign swatch_count = swatch_count | plus: 1 %}
+              {% endif %}
+            {% endfor %}
+
+            {% if swatch_count > 0 %}
+              <div class="specs-swatches-container">
+                <div class="swatches-header">
+                  <span class="swatches-title">{{ section.settings.swatches_title | default: 'AVAILABLE COLORS' }}</span>
+                  <span class="swatch-selected-name" id="SelectedSwatchName-{{ section.id }}"></span>
+                </div>
+                <div class="swatches-grid">
+                  {% for block in section.blocks %}
+                    {% if block.type == 'swatch_item' %}
+                      <div
+                        class="swatch-item{% if forloop.first %} active{% endif %}"
+                        data-name="{{ block.settings.color_name | escape }}"
+                        {% if block.settings.color_image != blank %}
+                          data-image="{{ block.settings.color_image | image_url: width: 1200 }}"
+                        {% endif %}
+                        {{ block.shopify_attributes }}
+                      >
+                        <span class="swatch-tooltip">{{ block.settings.color_name }}</span>
+                        {% if block.settings.swatch_image != blank %}
+                          <img
+                            src="{{ block.settings.swatch_image | image_url: width: 100, height: 100, crop: 'center' }}"
+                            alt="{{ block.settings.color_name }}"
+                            loading="lazy"
+                          >
+                        {% else %}
+                          <div
+                            class="swatch-color-box"
+                            style="background-color: {{ block.settings.swatch_color | default: '#333' }};"
+                          ></div>
+                        {% endif %}
+                      </div>
+                    {% endif %}
+                  {% endfor %}
+                </div>
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
     </div>
   </div>
 </section>
@@ -596,6 +724,13 @@
       ]
     },
     {
+      "type": "checkbox",
+      "id": "show_media_column",
+      "label": "Show Right Image & Swatches Column",
+      "default": true,
+      "info": "Uncheck to display Technical Specifications full-width without product image or color swatches (e.g. Aluminium Mats)."
+    },
+    {
       "type": "image_picker",
       "id": "image",
       "label": "Main Product / Laid-out Mat Image"
@@ -607,16 +742,54 @@
       "default": "SPECIFICATIONS"
     },
     {
+      "type": "select",
+      "id": "variant_columns",
+      "label": "Number of Product Variant Columns",
+      "default": "auto",
+      "info": "Preselect how many variant columns to display (1–6), or choose Auto to match the columns you fill in.",
+      "options": [
+        { "value": "auto", "label": "Auto (Based on Filled Values)" },
+        { "value": "1", "label": "1 Column (Single Variant)" },
+        { "value": "2", "label": "2 Columns (2 Variants)" },
+        { "value": "3", "label": "3 Columns (3 Variants)" },
+        { "value": "4", "label": "4 Columns (4 Variants)" },
+        { "value": "5", "label": "5 Columns (5 Variants)" },
+        { "value": "6", "label": "6 Columns (6 Variants)" }
+      ]
+    },
+    {
       "type": "text",
       "id": "col_1_header",
-      "label": "Value Column 1 Header (Optional)",
-      "info": "e.g. '13 mm' or 'Medium Duty'. Leave blank if not using dual values."
+      "label": "Variant Column 1 Header (Optional)",
+      "info": "e.g. '10 mm' or 'Standard'. Leave blank if only showing a single column."
     },
     {
       "type": "text",
       "id": "col_2_header",
-      "label": "Value Column 2 Header (Optional)",
-      "info": "e.g. '15 mm' or 'Heavy Duty'. Leave blank if not using dual values."
+      "label": "Variant Column 2 Header (Optional)",
+      "info": "e.g. '13 mm' or 'Medium Duty'."
+    },
+    {
+      "type": "text",
+      "id": "col_3_header",
+      "label": "Variant Column 3 Header (Optional)",
+      "info": "e.g. '15 mm' or 'Heavy Duty'."
+    },
+    {
+      "type": "text",
+      "id": "col_4_header",
+      "label": "Variant Column 4 Header (Optional)",
+      "info": "e.g. '18 mm' or 'Extra Heavy'."
+    },
+    {
+      "type": "text",
+      "id": "col_5_header",
+      "label": "Variant Column 5 Header (Optional)"
+    },
+    {
+      "type": "text",
+      "id": "col_6_header",
+      "label": "Variant Column 6 Header (Optional)"
     },
     {
       "type": "text",
@@ -729,14 +902,34 @@
         {
           "type": "text",
           "id": "value",
-          "label": "Specification Value (Value 1)",
+          "label": "Variant 1 Value",
           "default": "Polypropylene looped pile"
         },
         {
           "type": "text",
           "id": "value_2",
-          "label": "Second Specification Value (Optional)",
-          "info": "Optional second value (e.g. 15 mm or Heavy Duty). Leave blank if there is only 1 value."
+          "label": "Variant 2 Value (Optional)",
+          "info": "Leave blank if using only 1 column."
+        },
+        {
+          "type": "text",
+          "id": "value_3",
+          "label": "Variant 3 Value (Optional)"
+        },
+        {
+          "type": "text",
+          "id": "value_4",
+          "label": "Variant 4 Value (Optional)"
+        },
+        {
+          "type": "text",
+          "id": "value_5",
+          "label": "Variant 5 Value (Optional)"
+        },
+        {
+          "type": "text",
+          "id": "value_6",
+          "label": "Variant 6 Value (Optional)"
         }
       ]
     },
