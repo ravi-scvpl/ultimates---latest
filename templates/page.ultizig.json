@@ -232,7 +232,7 @@
         "button_link": "",
         "color_text": "primary-text-1",
         "image_before": "shopify://shop_images/before_ultizig.png",
-        "image_after": "shopify://shop_images/Ultizig_after_image__converted.webp",
+        "image_after": "shopify://shop_images/ultimat_after_bdb66c52-1efa-4d4d-8d4c-4345bfd12b49.png",
         "padding_top": 44,
         "padding_bottom": 44
       }
@@ -245,7 +245,11 @@
           "settings": {
             "label": "Model",
             "value": "HD Unbacked",
-            "value_2": "MD Unbacked"
+            "value_2": "MD Unbacked",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_1": {
@@ -253,7 +257,11 @@
           "settings": {
             "label": "Material ",
             "value": "Prime PVC",
-            "value_2": "Prime PVC"
+            "value_2": "Prime PVC",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_2": {
@@ -261,7 +269,11 @@
           "settings": {
             "label": "Height",
             "value": "9 mm",
-            "value_2": "5 mm"
+            "value_2": "5 mm",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_5": {
@@ -269,7 +281,11 @@
           "settings": {
             "label": "Pedestrian annual traffic",
             "value": "1.5 million",
-            "value_2": "0.8 million"
+            "value_2": "0.8 million",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_item_ew4irp": {
@@ -277,7 +293,11 @@
           "settings": {
             "label": "Flammability Din 9239-1",
             "value": "Cfl-S1",
-            "value_2": "Cfl-S1"
+            "value_2": "Cfl-S1",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_8": {
@@ -285,7 +305,11 @@
           "settings": {
             "label": "Warranty",
             "value": "18 months",
-            "value_2": "12 months"
+            "value_2": "12 months",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "swatch_1": {
@@ -335,10 +359,16 @@
         "subheading_color": "#666666",
         "header_alignment": "left",
         "layout_position": "specs_first",
+        "show_media_column": true,
         "image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_9.05.00_PM.jpg",
         "table_title": "ULTIZIG SPECIFICATIONS",
+        "variant_columns": "auto",
         "col_1_header": "",
         "col_2_header": "",
+        "col_3_header": "",
+        "col_4_header": "",
+        "col_5_header": "",
+        "col_6_header": "",
         "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
