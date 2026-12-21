@@ -54,7 +54,7 @@
           "settings": {
             "product": "",
             "url": "",
-            "image": "shopify://shop_images/corporate_01009a78-02ae-4cee-ba3b-f602ed5f00ed.png",
+            "image": "shopify://shop_images/corporate_1_d4ffb829-6cf9-473d-8acb-37a186368fba.png",
             "title": "Corporate Entrances",
             "tag": "",
             "description": "Coiled construction act as a first-stage barrier to trap and hide heavy dirt from shoe-traffic.",
@@ -231,7 +231,7 @@
         "button_link": "",
         "color_text": "primary-text-1",
         "image_before": "shopify://shop_images/ultimat_before.png",
-        "image_after": "shopify://shop_images/Ultimat_after_image.png",
+        "image_after": "shopify://shop_images/ultizig_after.png",
         "padding_top": 44,
         "padding_bottom": 44
       }
@@ -260,7 +260,11 @@
           "settings": {
             "label": "Model",
             "value": "HEAVY DUTY BACKED",
-            "value_2": "MEDIUM DUTY BACKED"
+            "value_2": "MEDIUM DUTY BACKED",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_1": {
@@ -268,7 +272,11 @@
           "settings": {
             "label": "Material ",
             "value": "Prime PVC",
-            "value_2": "Prime PVC"
+            "value_2": "Prime PVC",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_2": {
@@ -276,7 +284,11 @@
           "settings": {
             "label": "Height",
             "value": "15 mm",
-            "value_2": "13 mm"
+            "value_2": "13 mm",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_3": {
@@ -284,7 +296,11 @@
           "settings": {
             "label": "Strand Diameter",
             "value": "0.75 mm",
-            "value_2": "0.45 mm"
+            "value_2": "0.45 mm",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_4": {
@@ -292,7 +308,11 @@
           "settings": {
             "label": "flammability Din 5239-1",
             "value": "CFL-S1",
-            "value_2": "CFL-S1"
+            "value_2": "CFL-S1",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_5": {
@@ -300,7 +320,11 @@
           "settings": {
             "label": "Pedestrian annual traffic",
             "value": "0.75 million",
-            "value_2": "0.5 million"
+            "value_2": "0.5 million",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_8": {
@@ -308,7 +332,11 @@
           "settings": {
             "label": "Warranty",
             "value": "18 months",
-            "value_2": "12 months"
+            "value_2": "12 months",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "swatch_1": {
@@ -359,10 +387,16 @@
         "subheading_color": "#666666",
         "header_alignment": "left",
         "layout_position": "specs_first",
+        "show_media_column": true,
         "image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_9.05.00_PM.jpg",
         "table_title": "SPECIFICATIONS",
+        "variant_columns": "auto",
         "col_1_header": "",
         "col_2_header": "",
+        "col_3_header": "",
+        "col_4_header": "",
+        "col_5_header": "",
+        "col_6_header": "",
         "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
