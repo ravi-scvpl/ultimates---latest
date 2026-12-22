@@ -362,7 +362,7 @@
         "show_media_column": true,
         "image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_9.05.00_PM.jpg",
         "table_title": "ULTIZIG SPECIFICATIONS",
-        "variant_columns": "auto",
+        "variant_columns": "3",
         "col_1_header": "",
         "col_2_header": "",
         "col_3_header": "",
