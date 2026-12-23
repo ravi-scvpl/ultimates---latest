@@ -43,7 +43,7 @@
               endif
             endif
           %}
-          {%- if option_value != 'no' and option_value != '0' -%}
+          {%- if option_value != 'no' and option_value != '0' and is_chargeable_opt == false -%}
             <li class="product-details__item product-details__item--variant-option{% if is_chargeable_opt %} product-details__item--chargeable{% endif %}">
               {%- if option_value == 'yes' -%}
                 <span class="product-details__item-label">{{ display_option_name }}</span>
@@ -70,6 +70,7 @@
           assign p_name_lower = p.first | downcase | strip
           assign display_prop_name = p.first
           assign display_prop_val = p.last
+          assign m2m_spec_class = ''
           assign hide_label = false
           if p.first == 'Recipient email' or p.first == 'Recipient name' or p.first == 'Message'
             assign hide_label = true
@@ -77,22 +78,28 @@
 
           if p_name_lower == 'exact mat width'
             assign display_prop_name = 'Exact Width'
-            unless display_prop_val contains '"'
-              assign display_prop_val = display_prop_val | append: '"'
+            assign m2m_spec_class = ' product-details__item--m2m-width'
+            assign clean_dim = display_prop_val | remove: '"' | strip
+            unless clean_dim contains 'inch'
+              assign display_prop_val = clean_dim | append: ' inches'
             endunless
           elsif p_name_lower == 'exact mat length'
             assign display_prop_name = 'Exact Length'
-            unless display_prop_val contains '"'
-              assign display_prop_val = display_prop_val | append: '"'
+            assign m2m_spec_class = ' product-details__item--m2m-length'
+            assign clean_dim = display_prop_val | remove: '"' | strip
+            unless clean_dim contains 'inch'
+              assign display_prop_val = clean_dim | append: ' inches'
             endunless
           elsif p_name_lower == 'mat color'
             assign display_prop_name = 'Color'
+            assign m2m_spec_class = ' product-details__item--m2m-color'
           elsif p_name_lower == 'borders'
             assign display_prop_name = 'Borders'
+            assign m2m_spec_class = ' product-details__item--m2m-borders'
           endif
         -%}
         <li
-          class="product-details__item product-details__item--property{% if is_m2m_item %} product-details__item--m2m-spec{% endif %}"
+          class="product-details__item product-details__item--property{% if is_m2m_item %} product-details__item--m2m-spec{{ m2m_spec_class }}{% endif %}"
           data-cart-item-property
         >
           <span

@@ -952,6 +952,7 @@
 
         <!-- Buy Controls Box -->
         <div class="flex flex-col gap-4 pt-4" style="display: flex; flex-direction: column; gap: 16px; padding-top: 16px;">
+          <div id="PremiumCartError" role="alert" hidden style="display: none; padding: 10px 14px; border-radius: 6px; background-color: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; font-size: 13px; line-height: 1.4;"></div>
           <div class="flex gap-4" style="display: flex; gap: 16px; align-items: stretch; width: 100%;">
             <!-- Quantity Control -->
             <div class="flex items-center border border-outline-variant rounded-full px-6 py-2" style="display: flex; align-items: center; border: 1px solid #ccc; border-radius: 999px; overflow: hidden; padding: 0 8px; flex: 0 0 auto;">
@@ -1506,6 +1507,93 @@
       return currencySign + value;
     }
     
+    // AJAX Add to Cart (opens Cart Drawer sidebar cleanly instead of full-page /cart redirect)
+    const premiumForm = document.getElementById('PremiumProductForm');
+    const cartErrorBox = document.getElementById('PremiumCartError');
+
+    if (premiumForm) {
+      premiumForm.addEventListener('submit', async function(evt) {
+        evt.preventDefault();
+        if (cartBtn && (cartBtn.hasAttribute('disabled') || cartBtn.getAttribute('aria-disabled') === 'true')) return;
+
+        if (cartErrorBox) {
+          cartErrorBox.textContent = '';
+          cartErrorBox.hidden = true;
+          cartErrorBox.style.display = 'none';
+        }
+
+        if (cartBtn) {
+          cartBtn.setAttribute('aria-disabled', 'true');
+          cartBtn.disabled = true;
+          cartBtn.textContent = 'Adding...';
+        }
+
+        try {
+          const cartTarget = document.querySelector('cart-drawer') || document.querySelector('cart-notification');
+          const formData = new FormData(premiumForm);
+
+          if (cartTarget && typeof cartTarget.getSectionsToRender === 'function') {
+            formData.append(
+              'sections',
+              cartTarget.getSectionsToRender().map((section) => section.id)
+            );
+            formData.append('sections_url', window.location.pathname);
+            if (typeof cartTarget.setActiveElement === 'function') {
+              cartTarget.setActiveElement(document.activeElement);
+            }
+          }
+
+          const addUrl = (window.routes && window.routes.cart_add_url) ? window.routes.cart_add_url : '/cart/add';
+          const res = await fetch(addUrl, {
+            method: 'POST',
+            headers: {
+              'Accept': 'application/javascript',
+              'X-Requested-With': 'XMLHttpRequest'
+            },
+            body: formData
+          });
+          const response = await res.json();
+
+          if (response.status) {
+            if (cartErrorBox) {
+              cartErrorBox.textContent = response.description || response.message || 'Unable to add item to cart.';
+              cartErrorBox.hidden = false;
+              cartErrorBox.style.display = 'block';
+            }
+            return;
+          }
+
+          if (typeof publish === 'function' && typeof PUB_SUB_EVENTS !== 'undefined') {
+            publish(PUB_SUB_EVENTS.cartUpdate, {
+              source: 'premium-product-form',
+              productVariantId: formData.get('id')
+            });
+          }
+
+          if (cartTarget && typeof cartTarget.renderContents === 'function') {
+            const qtyVal = parseInt(formData.get('quantity'), 10) || 1;
+            cartTarget.renderContents(response, qtyVal);
+          } else {
+            window.location = (window.routes && window.routes.cart_url) ? window.routes.cart_url : '/cart';
+          }
+        } catch (err) {
+          console.error('Error adding M2M product to cart:', err);
+          if (cartErrorBox) {
+            cartErrorBox.textContent = 'Something went wrong adding this product to your cart. Please try again.';
+            cartErrorBox.hidden = false;
+            cartErrorBox.style.display = 'block';
+          }
+        } finally {
+          if (cartBtn) {
+            cartBtn.removeAttribute('aria-disabled');
+            cartBtn.disabled = false;
+            cartBtn.textContent = 'Add to Cart';
+          }
+          matchSelectedVariant();
+        }
+      });
+    }
+
     // Quick checkout Buy Now action
     if (buyBtn) {
       buyBtn.addEventListener('click', function() {

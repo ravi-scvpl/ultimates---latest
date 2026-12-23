@@ -375,18 +375,34 @@ cart-items.is-empty + #main-cart-footer,
   gap: 4px;
 }
 
-.cart__product-details--m2m .product-details__item--m2m-spec {
+.cart__product-details--m2m .product-details__item {
+  order: 5;
+}
+
+.cart__product-details--m2m .product-details__item--m2m-color {
   order: 1;
 }
 
-.cart__product-details--m2m .product-details__item--chargeable {
+.cart__product-details--m2m .product-details__item--m2m-borders {
   order: 2;
+}
+
+.cart__product-details--m2m .product-details__item--m2m-width {
+  order: 3;
+}
+
+.cart__product-details--m2m .product-details__item--m2m-length {
+  order: 4;
+}
+
+.cart__product-details--m2m .product-details__item--chargeable {
+  order: 5;
   font-size: 0.75rem;
   color: #555555;
 }
 
 .cart__product-details--m2m .discounts__discount {
-  order: 3;
+  order: 6;
   grid-column: 1 / -1;
 }
 
