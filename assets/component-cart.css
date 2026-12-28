@@ -357,13 +357,15 @@ cart-items.is-empty + #main-cart-footer,
 }
 
 .cart__product-details--m2m {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  padding: 10px 12px;
+  background-color: #1f2937;
+  border: 1px solid #1f2937;
+  border-radius: 0;
+  padding: 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px 14px;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  width: 100%;
+  max-width: 320px;
 }
 
 .cart__product-details li {
@@ -375,35 +377,45 @@ cart-items.is-empty + #main-cart-footer,
   gap: 4px;
 }
 
-.cart__product-details--m2m .product-details__item {
+.cart__product-details--m2m li.product-details__item {
   order: 5;
+  margin: 0;
+  background-color: #ffffff;
+  line-height: 1.35;
+  display: grid;
+  grid-template-columns: minmax(105px, 44%) minmax(0, 56%);
+  align-items: stretch;
+  gap: 0;
 }
 
-.cart__product-details--m2m .product-details__item--m2m-color {
+.cart__product-details--m2m li.product-details__item--m2m-color {
   order: 1;
 }
 
-.cart__product-details--m2m .product-details__item--m2m-borders {
+.cart__product-details--m2m li.product-details__item--m2m-borders {
   order: 2;
 }
 
-.cart__product-details--m2m .product-details__item--m2m-width {
+.cart__product-details--m2m li.product-details__item--m2m-width {
   order: 3;
 }
 
-.cart__product-details--m2m .product-details__item--m2m-length {
+.cart__product-details--m2m li.product-details__item--m2m-length {
   order: 4;
 }
 
-.cart__product-details--m2m .product-details__item--chargeable {
+.cart__product-details--m2m li.product-details__item--chargeable {
   order: 5;
   font-size: 0.75rem;
   color: #555555;
 }
 
-.cart__product-details--m2m .discounts__discount {
+.cart__product-details--m2m li.discounts__discount {
   order: 6;
-  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
 }
 
 .cart__product-details .product-details__item-label {
@@ -418,6 +430,28 @@ cart-items.is-empty + #main-cart-footer,
   font-size: 0.8125rem;
 }
 
+.cart__product-details--m2m li.product-details__item span.product-details__item-label:not(.color-swatch) {
+  color: #111827;
+  font-weight: 500;
+  font-size: 0.8125rem;
+  padding: 6px 10px;
+  border-right: 1px solid #1f2937;
+  margin-right: 0;
+  display: flex;
+  align-items: center;
+}
+
+.cart__product-details--m2m li.product-details__item span.product-details__item-value:not(.color-swatch) {
+  color: #111827;
+  font-weight: 500;
+  font-size: 0.8125rem;
+  padding: 6px 10px;
+  margin-right: 0;
+  display: flex;
+  align-items: center;
+  word-break: break-word;
+}
+
 .cart__product-details--m2m .product-details__item--chargeable .product-details__item-label,
 .cart__product-details--m2m .product-details__item--chargeable .product-details__item-value {
   font-size: 0.75rem;
@@ -427,7 +461,7 @@ cart-items.is-empty + #main-cart-footer,
 
 @media only screen and (max-width: 540px) {
   .cart__product-details--m2m {
-    grid-template-columns: 1fr;
+    max-width: 100%;
   }
 }
 
