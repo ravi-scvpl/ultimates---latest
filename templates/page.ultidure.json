@@ -259,7 +259,11 @@
           "settings": {
             "label": "Surface Material",
             "value": "Polyamide high-twist heat-set frieze carpet",
-            "value_2": ""
+            "value_2": "",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_item_FAKpKU": {
@@ -267,7 +271,11 @@
           "settings": {
             "label": "Carpet Style",
             "value": "Tufted cut pile",
-            "value_2": ""
+            "value_2": "",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_6": {
@@ -275,7 +283,11 @@
           "settings": {
             "label": "Backing",
             "value": "Nitrile rubber",
-            "value_2": ""
+            "value_2": "",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_2": {
@@ -283,7 +295,11 @@
           "settings": {
             "label": "Height",
             "value": "7 mm",
-            "value_2": ""
+            "value_2": "",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_4": {
@@ -291,7 +307,11 @@
           "settings": {
             "label": "Water Retention",
             "value": "4.0 l/m2",
-            "value_2": ""
+            "value_2": "",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_5": {
@@ -299,7 +319,11 @@
           "settings": {
             "label": "Pedestrian annual traffic",
             "value": "Up to 1 Million steps/year",
-            "value_2": ""
+            "value_2": "",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_7": {
@@ -307,7 +331,11 @@
           "settings": {
             "label": "Border",
             "value": "18 mm reinforced nbr",
-            "value_2": ""
+            "value_2": "",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "spec_8": {
@@ -315,7 +343,11 @@
           "settings": {
             "label": "Warranty",
             "value": "5 years",
-            "value_2": ""
+            "value_2": "",
+            "value_3": "",
+            "value_4": "",
+            "value_5": "",
+            "value_6": ""
           }
         },
         "swatch_1": {
@@ -349,10 +381,16 @@
         "subheading_color": "#666666",
         "header_alignment": "left",
         "layout_position": "specs_first",
+        "show_media_column": true,
         "image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_9.20.30_PM.jpg",
         "table_title": "ULTIDURE SPECIFICATIONS",
+        "variant_columns": "auto",
         "col_1_header": "",
         "col_2_header": "",
+        "col_3_header": "",
+        "col_4_header": "",
+        "col_5_header": "",
+        "col_6_header": "",
         "swatches_title": "AVAILABLE COLOURS",
         "bg_color": "#fafafa",
         "text_color": "#111111",
@@ -659,7 +697,7 @@
           "settings": {
             "category": "Dirt & Moisture",
             "question": "How much water can UltiDure hold inside busy building lobbies?",
-            "answer": "<p>Open-channel high-twist tufts hold up to 4.50 litres per square metre below shoe contact level, keeping polished stone and terrazzo floors dry during heavy rain.</p>",
+            "answer": "<p>Open-channel high-twist tufts hold up to four litres per square metre below shoe contact level, keeping polished stone and terrazzo floors dry during heavy rain.</p>",
             "open_by_default": false
           }
         },
