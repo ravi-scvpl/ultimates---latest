@@ -13,25 +13,16 @@
     }
   }
 
-  .input--error {
-    border: 1px solid red !important;
-  }
-  button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-  }
-  .field-wrapper__label-name{top: 0px !important;}
+  .field-wrapper__label-name { top: 0px !important; }
   span.field-wrapper__label-name {
-    color: #000 ! important;
+    color: #000 !important;
   }
   .input--error {
     border: 1px solid red !important;
   }
-
   .input--success {
     border: 1px solid #28a745 !important;
   }
-
   button:disabled {
     opacity: 0.5;
     cursor: not-allowed;
@@ -168,7 +159,7 @@
                   <span>{{ 'general.form_errors.message_required' | t }}</span>
                 </span>
                 <div class="input-group__btn">
-                  <button type="submit" class="btn btn--small" id="contactSubmit" disabled >
+                  <button type="submit" class="btn btn--small" id="contactSubmit">
                     {{ 'templates.contact.form.send' | t }}
                   </button>
                 </div>
@@ -410,53 +401,118 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+  const sectionEl = document.getElementById("shopify-section-{{ section.id }}");
+  const form = sectionEl ? sectionEl.querySelector("#ContactForm") : document.getElementById("ContactForm");
+  if (!form) return;
 
-  const phone = document.getElementById("ContactForm-contact");
-  const email = document.getElementById("ContactForm-email");
-  const message = document.getElementById("ContactForm-body");
-  const submitBtn = document.getElementById("contactSubmit");
+  const phone = form.querySelector("#ContactForm-contact");
+  const email = form.querySelector("#ContactForm-email");
+  const message = form.querySelector("#ContactForm-body");
+  const submitBtn = form.querySelector("#contactSubmit");
+  if (!phone || !email || !message) return;
 
   const phoneError = phone.parentElement.querySelector(".error-message");
-  const emailError = document.querySelector(".email-error");
-  const messageError = document.querySelector(".message-error");
+  const emailError = form.querySelector(".email-error");
+  const messageError = form.querySelector(".message-error");
 
-  function validateForm() {
+  const touched = {
+    phone: false,
+    email: false,
+    message: false
+  };
+  let submitted = false;
 
-    // ===== PHONE =====
-    let phoneVal = phone.value.replace(/\s+/g, "").replace(/[^0-9]/g, "");
-    phone.value = phoneVal;
-    const isPhoneValid = /^[0-9]{10}$/.test(phoneVal);
-
-    phoneError.style.display = isPhoneValid ? "none" : "block";
-    phone.classList.toggle("input--error", !isPhoneValid);
-    phone.classList.toggle("input--success", isPhoneValid);
-
-    // ===== EMAIL =====
-    let emailVal = email.value.trim();
-    const isEmailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
-
-    emailError.style.display = isEmailValid ? "none" : "block";
-    email.classList.toggle("input--error", !isEmailValid);
-    email.classList.toggle("input--success", isEmailValid);
-
-    // ===== MESSAGE =====
-    let messageVal = message.value.trim();
-    const isMessageValid = messageVal.length > 0;
-
-    messageError.style.display = isMessageValid ? "none" : "block";
-    message.classList.toggle("input--error", !isMessageValid);
-    message.classList.toggle("input--success", isMessageValid);
-
-    // ===== BUTTON ENABLE =====
-    submitBtn.disabled = !(isPhoneValid && isEmailValid && isMessageValid);
+  function applyFieldState(inputEl, errorEl, isValid, showError, showSuccess) {
+    if (errorEl) {
+      errorEl.style.display = !isValid && showError ? "block" : "none";
+    }
+    inputEl.classList.toggle("input--error", !isValid && showError);
+    inputEl.classList.toggle("input--success", isValid && showSuccess);
   }
 
-  // EVENTS
-  phone.addEventListener("input", validateForm);
-  email.addEventListener("input", validateForm);
-  message.addEventListener("input", validateForm);
+  function validateForm() {
+    const phoneDigits = phone.value.replace(/\s+/g, "").replace(/[^0-9]/g, "");
+    if (phone.value !== phoneDigits) {
+      phone.value = phoneDigits;
+    }
+    const isPhoneValid = /^[0-9]{10}$/.test(phoneDigits);
+    applyFieldState(
+      phone,
+      phoneError,
+      isPhoneValid,
+      submitted || touched.phone,
+      phoneDigits.length > 0
+    );
 
-  // INIT
-  validateForm();
+    const emailVal = email.value.trim();
+    const isEmailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
+    applyFieldState(
+      email,
+      emailError,
+      isEmailValid,
+      submitted || touched.email,
+      emailVal.length > 0
+    );
+
+    const messageVal = message.value.trim();
+    const isMessageValid = messageVal.length > 0;
+    applyFieldState(
+      message,
+      messageError,
+      isMessageValid,
+      submitted || touched.message,
+      isMessageValid
+    );
+
+    return isPhoneValid && isEmailValid && isMessageValid;
+  }
+
+  phone.addEventListener("input", function () {
+    validateForm();
+  });
+  phone.addEventListener("blur", function () {
+    if (phone.value.trim().length > 0 || submitted) {
+      touched.phone = true;
+    }
+    validateForm();
+  });
+
+  email.addEventListener("input", function () {
+    validateForm();
+  });
+  email.addEventListener("blur", function () {
+    if (email.value.trim().length > 0 || submitted) {
+      touched.email = true;
+    }
+    validateForm();
+  });
+
+  message.addEventListener("input", function () {
+    validateForm();
+  });
+  message.addEventListener("blur", function () {
+    if (submitted) {
+      touched.message = true;
+    }
+    validateForm();
+  });
+
+  form.addEventListener("submit", function (e) {
+    submitted = true;
+    touched.phone = true;
+    touched.email = true;
+    touched.message = true;
+
+    const allValid = validateForm();
+    if (!allValid) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      if (submitBtn) {
+        submitBtn.classList.remove("btn--loading");
+      }
+      const firstInvalid = form.querySelector(".input--error");
+      if (firstInvalid) firstInvalid.focus();
+    }
+  }, true);
 });
 </script>
