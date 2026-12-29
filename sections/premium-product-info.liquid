@@ -590,17 +590,34 @@
               {%- liquid
                 assign dynamic_m2m_colors = ''
                 assign has_dynamic_m2m_colors = false
-                assign mf_colors = product.metafields.custom.m2m_colors.value
+                assign mf_colors = product.metafields.custom.m2m_color_swatches.value
+                if mf_colors == blank
+                  assign mf_colors = product.metafields.custom.m2m_colors.value
+                endif
 
                 if mf_colors != blank
                   if mf_colors.first != blank
                     for c_item in mf_colors
-                      assign c_trim = c_item | strip
-                      if c_trim != blank
+                      assign entry_str = ''
+                      if c_item.system != blank
+                        assign mo_name = c_item.name.value | default: c_item.color_name.value | default: c_item.label.value | default: c_item.title.value | strip
+                        assign mo_hex = c_item.color.value | default: c_item.hex.value | default: c_item.color_hex.value | strip
+                        assign mo_img_obj = c_item.texture.value | default: c_item.image.value | default: c_item.swatch.value
+                        if mo_name != blank
+                          assign entry_str = mo_name | append: '|' | append: mo_hex
+                          if mo_img_obj != blank
+                            assign mo_img_url = mo_img_obj | image_url: width: 120
+                            assign entry_str = entry_str | append: '|' | append: mo_img_url
+                          endif
+                        endif
+                      else
+                        assign entry_str = c_item | strip
+                      endif
+                      if entry_str != blank
                         if dynamic_m2m_colors != ''
                           assign dynamic_m2m_colors = dynamic_m2m_colors | append: ','
                         endif
-                        assign dynamic_m2m_colors = dynamic_m2m_colors | append: c_trim
+                        assign dynamic_m2m_colors = dynamic_m2m_colors | append: entry_str
                       endif
                     endfor
                   else
