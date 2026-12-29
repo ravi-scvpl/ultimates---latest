@@ -50,7 +50,7 @@
               <ul class="pickup-availability-variant">
                 {%- for product_option in product_variant.product.options_with_values -%}
                   <li>
-                    {{ product_option.name | escape }}:&nbsp;
+                    {{ product_option.name | replace: 'Color', 'Colour' | replace: 'color', 'colour' | escape }}:&nbsp;
                     {%- for value in product_option.values -%}
                       {%- if product_option.selected_value == value -%}
                         {%- assign option_name = product_option.name | downcase | strip -%}

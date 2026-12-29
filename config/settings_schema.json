@@ -547,7 +547,7 @@
       {
         "type": "select",
         "id": "home_search_background",
-        "label": "Search field color scheme on home page",
+        "label": "Search field colour scheme on home page",
         "options": [
           {
             "value": "main-background",
@@ -593,7 +593,7 @@
         "id": "product_swatches_plural",
         "label": "t:settings_schema.product.settings.product_swatches_plural.label",
         "info": "t:settings_schema.product.settings.product_swatches_plural.info",
-        "default": "Colors, Colours"
+        "default": "Colours, Colours"
       },
       {
         "type": "header",

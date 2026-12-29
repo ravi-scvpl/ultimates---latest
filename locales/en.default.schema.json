@@ -1,10 +1,10 @@
 {
   "settings_schema": {
     "colors": {
-      "name": "Colors",
+      "name": "Colours",
       "settings": {
         "header__1": {
-          "content": "Color scheme group 1"
+          "content": "Colour scheme group 1"
         },
         "color_primary_background": {
           "label": "Background 1"
@@ -22,7 +22,7 @@
           "label": "Button text 1"
         },
         "header__2": {
-          "content": "Color scheme group 2"
+          "content": "Colour scheme group 2"
         },
         "color_alt_background_1": {
           "label": "Background 2"
@@ -40,7 +40,7 @@
           "label": "Button text 2"
         },
         "header__3": {
-          "content": "Color scheme group 3"
+          "content": "Colour scheme group 3"
         },
         "color_alt_background_2": {
           "label": "Background 3"
@@ -58,7 +58,7 @@
           "label": "Button text 3"
         },
         "header__4": {
-          "content": "Color scheme group 4"
+          "content": "Colour scheme group 4"
         },
         "color_alt_background_3": {
           "label": "Background 4"
@@ -76,7 +76,7 @@
           "label": "Button text 4"
         },
         "header__5": {
-          "content": "Color scheme group 5"
+          "content": "Colour scheme group 5"
         },
         "color_background_modal": {
           "label": "Background 5"
@@ -299,11 +299,11 @@
         },
         "product_swatches": {
           "label": "Variant options for swatches",
-          "info": "Use commas to support different options (e.g. Color, Material, Style). [Learn more](https://archer-commerce.helpscoutdocs.com/article/131-product)."
+          "info": "Use commas to support different options (e.g. Colour, Material, Style). [Learn more](https://archer-commerce.helpscoutdocs.com/article/131-product)."
         },
         "product_swatches_plural": {
           "label": "Variant options for swatches (plural)",
-          "info": "Add the pluralized version of each option in the same order (e.g. Colors, Materials, Styles)."
+          "info": "Add the pluralized version of each option in the same order (e.g. Colours, Materials, Styles)."
         },
         "checkbox_options": {
           "label": "Variant options for checkboxes",
@@ -347,7 +347,7 @@
           "label": "Enable border on product gallery"
         },
         "product_gallery_border_color": {
-          "label": "Border color"
+          "label": "Border colour"
         },
         "product_tags": {
           "label": "Promo tags",
@@ -582,7 +582,7 @@
         "label": "Bleach"
       },
       "options__18": {
-        "label": "Color safe bleach"
+        "label": "Colour safe bleach"
       },
       "options__19": {
         "label": "Do not bleach"
@@ -844,23 +844,23 @@
         }
       },
       "colors": {
-        "label_card": "Card color scheme",
-        "label": "Color scheme",
-        "label_text": "Text color",
+        "label_card": "Card colour scheme",
+        "label": "Colour scheme",
+        "label_text": "Text colour",
         "background_1": {
-          "label": "Color scheme 1"
+          "label": "Colour scheme 1"
         },
         "background_2": {
-          "label": "Color scheme 2"
+          "label": "Colour scheme 2"
         },
         "background_3": {
-          "label": "Color scheme 3"
+          "label": "Colour scheme 3"
         },
         "background_4": {
-          "label": "Color scheme 4"
+          "label": "Colour scheme 4"
         },
         "background_5": {
-          "label": "Color scheme 5"
+          "label": "Colour scheme 5"
         },
         "sale": {
           "label": "Sale"
@@ -914,10 +914,10 @@
           "label": "Link"
         },
         "background_color": {
-          "label": "Background color"
+          "label": "Background colour"
         },
         "text_color": {
-          "label": "Text color"
+          "label": "Text colour"
         }
       }
     },
@@ -1643,7 +1643,7 @@
             },
             "show_color_swatches": {
               "label": "Show swatches",
-              "info": "This theme can show custom images for color swatches. [Learn more](https://archer-commerce.helpscoutdocs.com/article/125-color-swatches)."
+              "info": "This theme can show custom images for colour swatches. [Learn more](https://archer-commerce.helpscoutdocs.com/article/125-color-swatches)."
             }
           }
         },
@@ -1855,7 +1855,7 @@
           }
         },
         "active_color": {
-          "label": "Active menu color",
+          "label": "Active menu colour",
           "info": "Only applies on touch devices."
         },
         "header__1": {
@@ -1910,7 +1910,7 @@
           "info": "Use commas to support different links (e.g. Sale, New)"
         },
         "highlight_color": {
-          "label": "Highlight color"
+          "label": "Highlight colour"
         },
         "font_subheading_style": {
           "label": "Heading font",
@@ -1921,13 +1921,13 @@
             "label": "Body"
           }
         },
-        "icon_size":{
+        "icon_size": {
           "label": "Icon size",
           "info": "To display, update the store navigation settings. [Learn more](https://archer-commerce.helpscoutdocs.com/article/150-navigation-icons)."
         }
       },
       "blocks": {
-        "mega_menu" : {
+        "mega_menu": {
           "name": "Mega menu",
           "settings": {
             "menu_item": {
@@ -1951,7 +1951,7 @@
               "label": "Link"
             },
             "text_color": {
-              "label": "Text color"
+              "label": "Text colour"
             },
             "header__2": {
               "content": "Promotion 2"
@@ -2078,7 +2078,7 @@
               "label": "Subheading"
             },
             "font_color": {
-              "label": "Text color"
+              "label": "Text colour"
             }
           }
         },
@@ -2098,10 +2098,10 @@
               "label": "Secondary button link"
             },
             "button_color": {
-              "label": "Button color"
+              "label": "Button colour"
             },
             "font_button_color": {
-              "label": "Button text color"
+              "label": "Button text colour"
             }
           }
         }
@@ -2176,10 +2176,10 @@
           "info": "Used for small screens. Select which part of the video is most important to show."
         },
         "font_color": {
-          "label": "Button color"
+          "label": "Button colour"
         },
         "font_button_color": {
-          "label": "Button text color"
+          "label": "Button text colour"
         },
         "show_scrim": {
           "label": "Use text protection layer",
@@ -2207,7 +2207,7 @@
               "label": "Subheading"
             },
             "font_color": {
-              "label": "Text color"
+              "label": "Text colour"
             }
           }
         },
@@ -2227,10 +2227,10 @@
               "label": "Secondary button link"
             },
             "button_color": {
-              "label": "Button color"
+              "label": "Button colour"
             },
             "font_button_color": {
-              "label": "Button text color"
+              "label": "Button text colour"
             }
           }
         }
@@ -2385,15 +2385,15 @@
           }
         },
         "text_color": {
-          "label": "Text color",
+          "label": "Text colour",
           "options__1": {
-            "label": "Primary text color"
+            "label": "Primary text colour"
           },
           "options__2": {
-            "label": "Secondary text color"
+            "label": "Secondary text colour"
           },
           "options__3": {
-            "label": "Sale color"
+            "label": "Sale colour"
           }
         },
         "frosted_glass": {
@@ -2486,7 +2486,7 @@
       }
     },
     "multicolor-cards": {
-      "name": "Multicolor cards",
+      "name": "Multicolour cards",
       "settings": {
         "columns": {
           "label": "Cards per row"
@@ -2495,10 +2495,10 @@
           "label": "Image height"
         },
         "background": {
-          "label": "Card color"
+          "label": "Card colour"
         },
         "text_color": {
-          "label": "Text color"
+          "label": "Text colour"
         }
       },
       "blocks": {
@@ -2785,7 +2785,7 @@
           "name": "Logo",
           "settings": {
             "paragraph": {
-              "content": "To change the color of logos or icons, please click here to [learn more](https://archer-commerce.helpscoutdocs.com/article/21-logo-color)."
+              "content": "To change the colour of logos or icons, please click here to [learn more](https://archer-commerce.helpscoutdocs.com/article/21-logo-color)."
             },
             "image": {
               "label": "Image",
@@ -2793,7 +2793,7 @@
             },
             "svg_image": {
               "label": "SVG Image",
-              "info": "Add logos in SVG format to easily change their color. [Learn more](https://archer-commerce.helpscoutdocs.com/article/136-logo-svg)."
+              "info": "Add logos in SVG format to easily change their colour. [Learn more](https://archer-commerce.helpscoutdocs.com/article/136-logo-svg)."
             },
             "link": {
               "label": "Link"
@@ -3367,8 +3367,8 @@
               }
             },
             "show_color_swatches": {
-              "label": "Show color swatches",
-              "info": "This theme can show custom images for color swatches. [Learn more](https://archer-commerce.helpscoutdocs.com/article/125-color-swatches)."
+              "label": "Show colour swatches",
+              "info": "This theme can show custom images for colour swatches. [Learn more](https://archer-commerce.helpscoutdocs.com/article/125-color-swatches)."
             },
             "show_inventory_notification": {
               "label": "Show stock status",
@@ -3413,8 +3413,8 @@
           "info": "Learn more about [media types](https://help.shopify.com/manual/products/product-media)."
         },
         "enable_all_images": {
-          "label": "Show images of all colors regardless of variant selected",
-          "info": "This option is ideal for merchants with limited images. For merchants with many images per color, click here to [learn more](https://archer-commerce.helpscoutdocs.com/article/124-product-gallery)."
+          "label": "Show images of all colours regardless of variant selected",
+          "info": "This option is ideal for merchants with limited images. For merchants with many images per colour, click here to [learn more](https://archer-commerce.helpscoutdocs.com/article/124-product-gallery)."
         },
         "enable_image_zoom": {
           "label": "Enable image zoom"
@@ -3756,10 +3756,10 @@
           "label": "Full page width"
         },
         "dot_color": {
-          "label": "Focal point color"
+          "label": "Focal point colour"
         },
         "background": {
-          "label": "Quick Shop color scheme"
+          "label": "Quick Shop colour scheme"
         },
         "frosted_glass": {
           "label": "Enable frosted glass background"
@@ -3878,23 +3878,23 @@
           "content": "Layout A"
         },
         "color_1": {
-          "label": "Text color 1"
+          "label": "Text colour 1"
         },
         "color_2": {
-          "label": "Text color 2"
+          "label": "Text colour 2"
         },
         "color_3": {
-          "label": "Text color 3"
+          "label": "Text colour 3"
         },
         "color_4": {
-          "label": "Text color 4",
-          "info": "Select different colors per letter, only applied to layout A."
+          "label": "Text colour 4",
+          "info": "Select different colours per letter, only applied to layout A."
         },
         "circle_background": {
-          "label": "Background color"
+          "label": "Background colour"
         },
         "border_color": {
-          "label": "Border color",
+          "label": "Border colour",
           "options__1": {
             "label": "Background 1"
           },

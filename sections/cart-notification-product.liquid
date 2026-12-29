@@ -49,11 +49,12 @@
                 {%- for option in item.options_with_values -%}
                   <div class="cart-notification-product__option">
                     {%- assign option_value = option.value | downcase | strip -%}
+                    {%- assign display_opt_name = option.name | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre' -%}
                     {%- if option_value != 'no' -%}
                       {%- if option_value == 'yes' -%}
-                        <dt>{{ option.name }}</dt>
+                        <dt>{{ display_opt_name }}</dt>
                       {%- else -%}
-                        <dt>{{ option.name }}:&nbsp;</dt>
+                        <dt>{{ display_opt_name }}:&nbsp;</dt>
                         {%- assign option_name = option.name | downcase | strip -%}
                         {%- assign option_swatch = product_swatches | where: option_name -%}
                         {%- if option_swatch.size > 0 -%}
@@ -86,7 +87,12 @@
                         class="hide"
                       {% endif %}
                     >
-                      {{ p.first -}}
+                      {%- assign p_name_lower = p.first | downcase | strip -%}
+                      {%- if p_name_lower == 'mat color' or p_name_lower == 'mat colour' or p_name_lower == 'colour' -%}
+                        Colour
+                      {%- else -%}
+                        {{- p.first | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre' -}}
+                      {%- endif -%}
                       {%- if p_value != 'true' %}:{% endif %}&nbsp;
                     </dt>
                     <dd>

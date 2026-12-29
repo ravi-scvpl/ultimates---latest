@@ -75,15 +75,16 @@
                 {% when 'boolean' or 'list' %}
                   <div id="Wrap-Filter-{{ filter.label | handleize }}-{{ forloop.index }}" class="facets__filters__column js-filter{% if forloop.index > 4 %} hidden{% endif %}" data-index="{{ forloop.index }}">
                     <details id="Details-{{ forloop.index }}-{{ section.id }}" class="facets__filters__details disclosure-has-popup facets__disclosure background-modal">
-                      <summary class="facets__summary" aria-label="{{ filter.label }} ({{ 'products.facets.filters_selected.one' | t: count: filter.active_values.size }})">
+                      {%- assign display_filter_label = filter.label | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre' -%}
+                      <summary class="facets__summary" aria-label="{{ display_filter_label }} ({{ 'products.facets.filters_selected.one' | t: count: filter.active_values.size }})">
                         <div class="facets__summary__text">
-                          <span>{{ filter.label | escape }}</span>
+                          <span>{{ display_filter_label | escape }}</span>
                           <i class="icon icon-chevron-down {{ icon_style }} fa-chevron-down" style="--fa-secondary-opacity: 1;"></i>
                         </div>
                       </summary>
                       <div id="Facet-{{ forloop.index }}-{{ section.id }}" class="parent-display facets__display">
                         <fieldset class="facets-wrap parent-wrap background-alt">
-                          <legend class="visually-hidden">{{ filter.label | escape }}</legend>
+                          <legend class="visually-hidden">{{ display_filter_label | escape }}</legend>
                           <div class="facets__header">
                             <div class="facets__selected no-js-hidden">
                               <span class="facets__selected__text">{{- 'products.facets.filters_selected' | t: count: filter.active_values.size -}}</span>
@@ -283,8 +284,9 @@
                                 for="Add-Filter-{{ filter.label | escape }}-{{ forloop.index }}"
                                 class="facet-checkbox">
                                 <span class="input-check-mark"><i class="icon icon-check {{ icon_style }} fa-check"></i></span>
-                                <span class="facet-checkbox__text" aria-hidden="true">{{ filter.label | escape }}</span>
-                                <span class="visually-hidden">{{ filter.label | escape }}</span>
+                                {%- assign display_add_filter_label = filter.label | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre' -%}
+                                <span class="facet-checkbox__text" aria-hidden="true">{{ display_add_filter_label | escape }}</span>
+                                <span class="visually-hidden">{{ display_add_filter_label | escape }}</span>
                               </label>
                             </li>
                           {%- endif -%}
@@ -471,7 +473,8 @@
                     <details id="Details-Mobile-{{ forloop.index }}-{{ section.id }}" class="mobile-facets__details js-filter" data-index="mobile-{{ forloop.index }}">
                       <summary class="mobile-facets__summary focus-inset background-modal">
                         <div>
-                          <span>{{ filter.label | escape }} {% if filter.active_values.size > 0 %}({{ filter.active_values.size }}){% endif %}</span>
+                          {%- assign display_mob_filter_label = filter.label | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre' -%}
+                          <span>{{ display_mob_filter_label | escape }} {% if filter.active_values.size > 0 %}({{ filter.active_values.size }}){% endif %}</span>
                           <span class="mobile-facets__arrow">
                             <i class="icon icon-plus {{ icon_style }} fa-plus" style="--fa-secondary-opacity: 1;"></i>
                             <i class="icon icon-minus {{ icon_style }} fa-minus" style="--fa-secondary-opacity: 1;"></i>

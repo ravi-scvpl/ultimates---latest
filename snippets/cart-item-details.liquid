@@ -2,7 +2,7 @@
   assign is_m2m_item = false
   for p in item.properties
     assign p_name_lower = p.first | downcase | strip
-    if p_name_lower == 'exact mat width' or p_name_lower == 'exact mat length' or p_name_lower == 'mat color' or p_name_lower == 'borders'
+    if p_name_lower == 'exact mat width' or p_name_lower == 'exact mat length' or p_name_lower == 'mat color' or p_name_lower == 'mat colour' or p_name_lower == 'colour' or p_name_lower == 'borders'
       assign is_m2m_item = true
       break
     endif
@@ -31,7 +31,7 @@
             assign option_name = option.name | downcase | strip
             assign option_swatch = product_swatches | where: option_name
             assign option_value = option.value | downcase | strip
-            assign display_option_name = option.name
+            assign display_option_name = option.name | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre'
             assign is_chargeable_opt = false
             if is_m2m_item
               if option_name contains 'side b' or option_name contains 'length'
@@ -90,12 +90,14 @@
             unless clean_dim contains 'inch'
               assign display_prop_val = clean_dim | append: ' inches'
             endunless
-          elsif p_name_lower == 'mat color' or p_name_lower == 'mat colour'
+          elsif p_name_lower == 'mat color' or p_name_lower == 'mat colour' or p_name_lower == 'colour'
             assign display_prop_name = 'Colour'
             assign m2m_spec_class = ' product-details__item--m2m-color'
           elsif p_name_lower == 'borders'
             assign display_prop_name = 'Borders'
             assign m2m_spec_class = ' product-details__item--m2m-borders'
+          else
+            assign display_prop_name = display_prop_name | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre'
           endif
         -%}
         <li

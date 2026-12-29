@@ -662,7 +662,7 @@
     {
       "type": "color",
       "id": "badge_color",
-      "label": "Badge Color",
+      "label": "Badge Colour",
       "default": "#22c55e"
     },
     {
@@ -684,7 +684,7 @@
     {
       "type": "color",
       "id": "heading_color",
-      "label": "Heading Color",
+      "label": "Heading Colour",
       "default": "#111111"
     },
     {
@@ -696,7 +696,7 @@
     {
       "type": "color",
       "id": "subheading_color",
-      "label": "Subheading Color",
+      "label": "Subheading Colour",
       "default": "#666666"
     },
     {
@@ -705,8 +705,14 @@
       "label": "Header Alignment",
       "default": "left",
       "options": [
-        { "value": "left", "label": "Left" },
-        { "value": "center", "label": "Center" }
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        }
       ]
     },
     {
@@ -719,8 +725,14 @@
       "label": "Layout Order",
       "default": "specs_first",
       "options": [
-        { "value": "specs_first", "label": "Specs Table Left, Image Right" },
-        { "value": "image_first", "label": "Image Left, Specs Table Right" }
+        {
+          "value": "specs_first",
+          "label": "Specs Table Left, Image Right"
+        },
+        {
+          "value": "image_first",
+          "label": "Image Left, Specs Table Right"
+        }
       ]
     },
     {
@@ -728,7 +740,7 @@
       "id": "show_media_column",
       "label": "Show Right Image & Swatches Column",
       "default": true,
-      "info": "Uncheck to display Technical Specifications full-width without product image or color swatches (e.g. Aluminium Mats)."
+      "info": "Uncheck to display Technical Specifications full-width without product image or colour swatches (e.g. Aluminium Mats)."
     },
     {
       "type": "image_picker",
@@ -748,13 +760,34 @@
       "default": "auto",
       "info": "Preselect how many variant columns to display (1–6), or choose Auto to match the columns you fill in.",
       "options": [
-        { "value": "auto", "label": "Auto (Based on Filled Values)" },
-        { "value": "1", "label": "1 Column (Single Variant)" },
-        { "value": "2", "label": "2 Columns (2 Variants)" },
-        { "value": "3", "label": "3 Columns (3 Variants)" },
-        { "value": "4", "label": "4 Columns (4 Variants)" },
-        { "value": "5", "label": "5 Columns (5 Variants)" },
-        { "value": "6", "label": "6 Columns (6 Variants)" }
+        {
+          "value": "auto",
+          "label": "Auto (Based on Filled Values)"
+        },
+        {
+          "value": "1",
+          "label": "1 Column (Single Variant)"
+        },
+        {
+          "value": "2",
+          "label": "2 Columns (2 Variants)"
+        },
+        {
+          "value": "3",
+          "label": "3 Columns (3 Variants)"
+        },
+        {
+          "value": "4",
+          "label": "4 Columns (4 Variants)"
+        },
+        {
+          "value": "5",
+          "label": "5 Columns (5 Variants)"
+        },
+        {
+          "value": "6",
+          "label": "6 Columns (6 Variants)"
+        }
       ]
     },
     {
@@ -799,48 +832,48 @@
     },
     {
       "type": "header",
-      "content": "Colors & Styling"
+      "content": "Colours & Styling"
     },
     {
       "type": "color",
       "id": "bg_color",
-      "label": "Section Background Color",
+      "label": "Section Background Colour",
       "default": "#fafafa"
     },
     {
       "type": "color",
       "id": "text_color",
-      "label": "Base Text Color",
+      "label": "Base Text Colour",
       "default": "#111111"
     },
     {
       "type": "color",
       "id": "card_bg_color",
-      "label": "Card Background Color",
+      "label": "Card Background Colour",
       "default": "#ffffff"
     },
     {
       "type": "color",
       "id": "label_color",
-      "label": "Spec Label Color",
+      "label": "Spec Label Colour",
       "default": "#555555"
     },
     {
       "type": "color",
       "id": "value_color",
-      "label": "Spec Value Color",
+      "label": "Spec Value Colour",
       "default": "#111111"
     },
     {
       "type": "color",
       "id": "border_color",
-      "label": "Border / Divider Color",
+      "label": "Border / Divider Colour",
       "default": "#e5e5e5"
     },
     {
       "type": "color",
       "id": "row_hover_color",
-      "label": "Row Hover Highlight Color",
+      "label": "Row Hover Highlight Colour",
       "default": "#f4f4f5"
     },
     {
@@ -935,19 +968,19 @@
     },
     {
       "type": "swatch_item",
-      "name": "Color Swatch",
+      "name": "Colour Swatch",
       "settings": [
         {
           "type": "text",
           "id": "color_name",
-          "label": "Color Name (e.g. Forest Green)",
+          "label": "Colour Name (e.g. Forest Green)",
           "default": "Forest Green"
         },
         {
           "type": "image_picker",
           "id": "color_image",
-          "label": "Color Specific Product Image",
-          "info": "Main preview image displayed when this color swatch is clicked."
+          "label": "Colour Specific Product Image",
+          "info": "Main preview image displayed when this colour swatch is clicked."
         },
         {
           "type": "image_picker",
@@ -957,7 +990,7 @@
         {
           "type": "color",
           "id": "swatch_color",
-          "label": "Fallback Solid Color",
+          "label": "Fallback Solid Colour",
           "default": "#2b5336"
         }
       ]
@@ -969,51 +1002,87 @@
       "blocks": [
         {
           "type": "spec_item",
-          "settings": { "label": "Construction", "value": "Polypropylene looped pile" }
+          "settings": {
+            "label": "Construction",
+            "value": "Polypropylene looped pile"
+          }
         },
         {
           "type": "spec_item",
-          "settings": { "label": "Height", "value": "11 mm" }
+          "settings": {
+            "label": "Height",
+            "value": "11 mm"
+          }
         },
         {
           "type": "spec_item",
-          "settings": { "label": "Weight", "value": "4.25 kg/m²" }
+          "settings": {
+            "label": "Weight",
+            "value": "4.25 kg/m²"
+          }
         },
         {
           "type": "spec_item",
-          "settings": { "label": "Water Retention", "value": "4.50 L/m²" }
+          "settings": {
+            "label": "Water Retention",
+            "value": "4.50 L/m²"
+          }
         },
         {
           "type": "spec_item",
-          "settings": { "label": "Traffic", "value": "Up to 1.25M steps/year" }
+          "settings": {
+            "label": "Traffic",
+            "value": "Up to 1.25M steps/year"
+          }
         },
         {
           "type": "spec_item",
-          "settings": { "label": "Backing", "value": "Prime vinyl" }
+          "settings": {
+            "label": "Backing",
+            "value": "Prime vinyl"
+          }
         },
         {
           "type": "spec_item",
-          "settings": { "label": "Border", "value": "12 mm extended vinyl" }
+          "settings": {
+            "label": "Border",
+            "value": "12 mm extended vinyl"
+          }
         },
         {
           "type": "spec_item",
-          "settings": { "label": "Warranty", "value": "15 months" }
+          "settings": {
+            "label": "Warranty",
+            "value": "15 months"
+          }
         },
         {
           "type": "swatch_item",
-          "settings": { "color_name": "Forest Green", "swatch_color": "#2b5336" }
+          "settings": {
+            "color_name": "Forest Green",
+            "swatch_color": "#2b5336"
+          }
         },
         {
           "type": "swatch_item",
-          "settings": { "color_name": "Ruby Red", "swatch_color": "#8b1e22" }
+          "settings": {
+            "color_name": "Ruby Red",
+            "swatch_color": "#8b1e22"
+          }
         },
         {
           "type": "swatch_item",
-          "settings": { "color_name": "Granite Grey", "swatch_color": "#71797e" }
+          "settings": {
+            "color_name": "Granite Grey",
+            "swatch_color": "#71797e"
+          }
         },
         {
           "type": "swatch_item",
-          "settings": { "color_name": "Charcoal Black", "swatch_color": "#1c1c1c" }
+          "settings": {
+            "color_name": "Charcoal Black",
+            "swatch_color": "#1c1c1c"
+          }
         }
       ]
     }

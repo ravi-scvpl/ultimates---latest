@@ -78,7 +78,7 @@
           "type": "product_custom_option",
           "settings": {
             "type": "swatches",
-            "option_name": "Mat Color",
+            "option_name": "Mat Colour",
             "label": "Select Mat Colour",
             "required": false,
             "values": "grey, red, brown, green",

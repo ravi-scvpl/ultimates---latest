@@ -274,36 +274,177 @@
   "tag": "section",
   "class": "spaced-section--full-width",
   "settings": [
-    { "type": "header", "content": "Video & Fallback Image" },
-    { "type": "video", "id": "video", "label": "Choose video", "info": "Pick a video from Shopify Files. Overrides the static MP4 URL below." },
-    { "type": "text", "id": "static_mp4_url", "label": "Static MP4 URL (optional)", "info": "Paste a direct .mp4 URL when not selecting a Shopify video above." },
-    { "type": "image_picker", "id": "fallback_image", "label": "Fallback / poster image", "info": "Shown while the video loads, if video playback fails, or when no video is selected." },
-    { "type": "checkbox", "id": "use_default_video", "default": true, "label": "Use built-in default MP4 if no video is chosen", "info": "Turn off to show only the fallback image when both video fields above are empty." },
-    { "type": "checkbox", "id": "autoplay_video", "default": true, "label": "Autoplay video" },
-    { "type": "range", "id": "image_height", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 70, "label": "Mobile height" },
-    { "type": "select", "id": "media_position", "options": [
-      { "value": "left", "label": "Left" },
-      { "value": "center", "label": "Center" },
-      { "value": "right", "label": "Right" }
-    ], "default": "center", "label": "Media position" },
-    { "type": "select", "id": "content_aligment", "options": [
-      { "value": "left", "label": "Left" },
-      { "value": "center", "label": "Center" },
-      { "value": "right", "label": "Right" }
-    ], "default": "center", "label": "Content alignment" },
-    { "type": "range", "id": "container_width", "min": 300, "max": 800, "step": 5, "default": 375, "label": "Content width" },
-    { "type": "range", "id": "vertical_position", "min": 0, "max": 100, "step": 5, "default": 50, "label": "Vertical position" },
-    { "type": "range", "id": "horizontal_position", "min": 0, "max": 100, "step": 5, "default": 50, "label": "Horizontal position" },
-    { "type": "checkbox", "id": "show_scrim", "default": true, "label": "Show overlay scrim" },
-    { "type": "range", "id": "scrim_lightness", "min": 0, "max": 255, "step": 15, "default": 0, "label": "Scrim lightness" },
-    { "type": "select", "id": "video_animation", "options": [
-      { "value": "none", "label": "None" },
-      { "value": "fade-in", "label": "Fade in" },
-      { "value": "slide-in", "label": "Slide in" }
-    ], "default": "slide-in", "label": "Video animation" },
-    { "type": "checkbox", "id": "transparent_header", "default": false, "label": "Transparent header" },
-    { "type": "range", "id": "padding_top", "min": 0, "max": 100, "step": 1, "default": 0, "label": "Padding top" },
-    { "type": "range", "id": "padding_bottom", "min": 0, "max": 100, "step": 1, "default": 0, "label": "Padding bottom" }
+    {
+      "type": "header",
+      "content": "Video & Fallback Image"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Choose video",
+      "info": "Pick a video from Shopify Files. Overrides the static MP4 URL below."
+    },
+    {
+      "type": "text",
+      "id": "static_mp4_url",
+      "label": "Static MP4 URL (optional)",
+      "info": "Paste a direct .mp4 URL when not selecting a Shopify video above."
+    },
+    {
+      "type": "image_picker",
+      "id": "fallback_image",
+      "label": "Fallback / poster image",
+      "info": "Shown while the video loads, if video playback fails, or when no video is selected."
+    },
+    {
+      "type": "checkbox",
+      "id": "use_default_video",
+      "default": true,
+      "label": "Use built-in default MP4 if no video is chosen",
+      "info": "Turn off to show only the fallback image when both video fields above are empty."
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay_video",
+      "default": true,
+      "label": "Autoplay video"
+    },
+    {
+      "type": "range",
+      "id": "image_height",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "default": 70,
+      "label": "Mobile height"
+    },
+    {
+      "type": "select",
+      "id": "media_position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center",
+      "label": "Media position"
+    },
+    {
+      "type": "select",
+      "id": "content_aligment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center",
+      "label": "Content alignment"
+    },
+    {
+      "type": "range",
+      "id": "container_width",
+      "min": 300,
+      "max": 800,
+      "step": 5,
+      "default": 375,
+      "label": "Content width"
+    },
+    {
+      "type": "range",
+      "id": "vertical_position",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 50,
+      "label": "Vertical position"
+    },
+    {
+      "type": "range",
+      "id": "horizontal_position",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 50,
+      "label": "Horizontal position"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_scrim",
+      "default": true,
+      "label": "Show overlay scrim"
+    },
+    {
+      "type": "range",
+      "id": "scrim_lightness",
+      "min": 0,
+      "max": 255,
+      "step": 15,
+      "default": 0,
+      "label": "Scrim lightness"
+    },
+    {
+      "type": "select",
+      "id": "video_animation",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "fade-in",
+          "label": "Fade in"
+        },
+        {
+          "value": "slide-in",
+          "label": "Slide in"
+        }
+      ],
+      "default": "slide-in",
+      "label": "Video animation"
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_header",
+      "default": false,
+      "label": "Transparent header"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 0,
+      "label": "Padding top"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 0,
+      "label": "Padding bottom"
+    }
   ],
   "blocks": [
     {
@@ -311,10 +452,33 @@
       "name": "Heading",
       "limit": 1,
       "settings": [
-        { "type": "text", "id": "heading", "default": "Hero heading", "label": "Heading" },
-        { "type": "text", "id": "subheading", "default": "Subheading", "label": "Subheading" },
-        { "type": "range", "id": "font_size", "min": 60, "max": 120, "step": 1, "default": 100, "label": "Font size" },
-        { "type": "color", "id": "font_color", "default": "#ffffff", "label": "Text color" }
+        {
+          "type": "text",
+          "id": "heading",
+          "default": "Hero heading",
+          "label": "Heading"
+        },
+        {
+          "type": "text",
+          "id": "subheading",
+          "default": "Subheading",
+          "label": "Subheading"
+        },
+        {
+          "type": "range",
+          "id": "font_size",
+          "min": 60,
+          "max": 120,
+          "step": 1,
+          "default": 100,
+          "label": "Font size"
+        },
+        {
+          "type": "color",
+          "id": "font_color",
+          "default": "#ffffff",
+          "label": "Text colour"
+        }
       ]
     },
     {
@@ -322,18 +486,56 @@
       "name": "Buttons",
       "limit": 1,
       "settings": [
-        { "type": "text", "id": "button_label_1", "default": "Shop now", "label": "Button 1 label" },
-        { "type": "url", "id": "button_link_1", "label": "Button 1 link" },
-        { "type": "text", "id": "button_label_2", "default": "Learn more", "label": "Button 2 label" },
-        { "type": "url", "id": "button_link_2", "label": "Button 2 link" },
-        { "type": "range", "id": "font_size", "min": 60, "max": 120, "step": 1, "default": 100, "label": "Font size" },
-        { "type": "color", "id": "button_color", "default": "#ffffff", "label": "Button color" },
-        { "type": "color", "id": "font_button_color", "default": "#000000", "label": "Button text color" }
+        {
+          "type": "text",
+          "id": "button_label_1",
+          "default": "Shop now",
+          "label": "Button 1 label"
+        },
+        {
+          "type": "url",
+          "id": "button_link_1",
+          "label": "Button 1 link"
+        },
+        {
+          "type": "text",
+          "id": "button_label_2",
+          "default": "Learn more",
+          "label": "Button 2 label"
+        },
+        {
+          "type": "url",
+          "id": "button_link_2",
+          "label": "Button 2 link"
+        },
+        {
+          "type": "range",
+          "id": "font_size",
+          "min": 60,
+          "max": 120,
+          "step": 1,
+          "default": 100,
+          "label": "Font size"
+        },
+        {
+          "type": "color",
+          "id": "button_color",
+          "default": "#ffffff",
+          "label": "Button colour"
+        },
+        {
+          "type": "color",
+          "id": "font_button_color",
+          "default": "#000000",
+          "label": "Button text colour"
+        }
       ]
     }
   ],
   "presets": [
-    { "name": "Hero video (static mp4)" }
+    {
+      "name": "Hero video (static mp4)"
+    }
   ]
 }
 {% endschema %}

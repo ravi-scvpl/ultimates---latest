@@ -239,7 +239,7 @@
                       endif
                     endfor
                     assign color_size = option.values | size
-                    assign pluralizeColor = color_size | pluralize: option_name, product_swatches_plural[position]
+                    assign pluralizeColor = color_size | pluralize: option_name, product_swatches_plural[position] | replace: 'colors', 'colours' | replace: 'color', 'colour' | replace: 'Colors', 'Colours' | replace: 'Color', 'Colour'
                   %}
                   <p>
                     {{ color_size }}
@@ -482,7 +482,7 @@
               endif
             endfor
             assign color_size = option.values | size
-            assign pluralizeColor = color_size | pluralize: option_name, product_swatches_plural[position]
+            assign pluralizeColor = color_size | pluralize: option_name, product_swatches_plural[position] | replace: 'colors', 'colours' | replace: 'color', 'colour' | replace: 'Colors', 'Colours' | replace: 'Color', 'Colour'
           %}
           <p>
             {{ color_size }}

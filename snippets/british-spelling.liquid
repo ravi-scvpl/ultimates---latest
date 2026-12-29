@@ -1,0 +1,110 @@
+<script>
+(function () {
+  var WORD_RE = /\b(multi-?colors?|tri-?colors?|bi-?colors?|colorways?|colorfast|color-?coded|colored|coloring|colors?|fiberglass|fibers?)\b/gi;
+  var SKIP_TAGS = {
+    SCRIPT: 1,
+    STYLE: 1,
+    NOSCRIPT: 1,
+    TEXTAREA: 1,
+    INPUT: 1,
+    SELECT: 1,
+    OPTION: 1,
+    CODE: 1,
+    PRE: 1,
+    SVG: 1
+  };
+  var SKIP_URL_RE = /(?:https?:\/\/|www\.|shopify:\/\/|@)/i;
+
+  function toBritishWord(match) {
+    var lower = match.toLowerCase();
+    var replaced = lower
+      .replace(/color/g, 'colour')
+      .replace(/fiber/g, 'fibre');
+    if (match === match.toUpperCase()) return replaced.toUpperCase();
+    if (match.charAt(0) === match.charAt(0).toUpperCase()) {
+      return replaced.charAt(0).toUpperCase() + replaced.slice(1);
+    }
+    return replaced;
+  }
+
+  function convertText(str) {
+    if (!str || !WORD_RE.test(str)) return str;
+    WORD_RE.lastIndex = 0;
+    if (SKIP_URL_RE.test(str)) {
+      return str
+        .split(/(\s+)/)
+        .map(function (part) {
+          if (!part || SKIP_URL_RE.test(part)) return part;
+          return part.replace(WORD_RE, toBritishWord);
+        })
+        .join('');
+    }
+    return str.replace(WORD_RE, toBritishWord);
+  }
+
+  function shouldSkipElement(el) {
+    if (!el || el.nodeType !== 1) return false;
+    if (SKIP_TAGS[el.tagName]) return true;
+    if (el.isContentEditable) return true;
+    return false;
+  }
+
+  function walkAndConvert(root) {
+    if (!root) return;
+    if (root.nodeType === 3) {
+      var p = root.parentElement;
+      if (p && !shouldSkipElement(p)) {
+        var next = convertText(root.nodeValue);
+        if (next !== root.nodeValue) root.nodeValue = next;
+      }
+      return;
+    }
+    if (root.nodeType !== 1 || shouldSkipElement(root)) return;
+
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (node) {
+        var parent = node.parentElement;
+        while (parent && parent !== root) {
+          if (shouldSkipElement(parent)) return NodeFilter.FILTER_REJECT;
+          parent = parent.parentElement;
+        }
+        return WORD_RE.test(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+      }
+    });
+
+    var nodes = [];
+    var current;
+    while ((current = walker.nextNode())) {
+      WORD_RE.lastIndex = 0;
+      nodes.push(current);
+    }
+    for (var i = 0; i < nodes.length; i++) {
+      WORD_RE.lastIndex = 0;
+      var updated = convertText(nodes[i].nodeValue);
+      if (updated !== nodes[i].nodeValue) nodes[i].nodeValue = updated;
+    }
+  }
+
+  function initBritishSpelling() {
+    if (!document.body) return;
+    walkAndConvert(document.body);
+    if (typeof MutationObserver !== 'undefined') {
+      var observer = new MutationObserver(function (mutations) {
+        for (var i = 0; i < mutations.length; i++) {
+          var added = mutations[i].addedNodes;
+          for (var j = 0; j < added.length; j++) {
+            walkAndConvert(added[j]);
+          }
+        }
+      });
+      observer.observe(document.body, { childList: true, subtree: true });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initBritishSpelling);
+  } else {
+    initBritishSpelling();
+  }
+})();
+</script>

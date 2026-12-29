@@ -713,7 +713,7 @@
                       <button type="button" 
                               class="w-12 h-12 rounded-md transition-all duration-300 custom-option-btn swatch-btn ring-offset-1 {% if color_option.selected_value == value.name or color_option.selected_value == value %}ring-2 ring-primary ring-offset-2{% else %}ring-1 ring-outline-variant{% endif %}"
                               style="width: 48px; height: 48px; {% if swatch_image != blank %}background-image: url('{{ swatch_image | image_url: width: 100 }}'); background-size: cover; background-position: center;{% elsif variant_image != blank %}background-image: url('{{ variant_image | image_url: width: 100 }}'); background-size: cover; background-position: center;{% elsif custom_file_name != blank %}background-image: url('{{ custom_file_url }}'); background-color: {{ swatch_color }}; background-size: cover; background-position: center;{% else %}background-color: {{ swatch_color }};{% endif %} border-radius: 6px !important; cursor: pointer;" 
-                              data-name="properties[Mat Color]" 
+                              data-name="properties[Colour]" 
                               data-value="{{ color_label | escape }}" 
                               data-hex="{{ value.swatch.color | default: '' | escape }}"
                               title="{{ color_label | escape }}"
@@ -722,7 +722,7 @@
                     </div>
                   {% endfor %}
                 </div>
-                <input type="hidden" name="properties[Mat Color]" id="CustomColorInput" value="{{ first_opt_label | escape }}" data-hex="{{ first_opt_hex | escape }}">
+                <input type="hidden" name="properties[Colour]" id="CustomColorInput" value="{{ first_opt_label | escape }}" data-hex="{{ first_opt_hex | escape }}">
               {% else %}
                 {%- liquid
                   assign use_builtin_swatches = false
@@ -828,7 +828,7 @@
                       <button type="button" 
                               class="w-12 h-12 rounded-md transition-all duration-300 custom-option-btn swatch-btn ring-offset-1 {% if forloop.first %}ring-2 ring-primary ring-offset-2{% else %}ring-1 ring-outline-variant{% endif %}" 
                               style="width: 48px; height: 48px; {% if colorImgUrl != blank %}background-image: url('{{ colorImgUrl }}'); background-size: cover; background-position: center; {% endif %}background-color: {{ color_hex }}; border-radius: 6px !important; cursor: pointer;" 
-                              data-name="properties[Mat Color]" 
+                              data-name="properties[Colour]" 
                               data-value="{{ color_name | escape }}" 
                               data-hex="{{ color_hex | escape }}"
                               title="{{ color_name | escape }}"
@@ -837,7 +837,7 @@
                     </div>
                   {% endfor %}
                 </div>
-                <input type="hidden" name="properties[Mat Color]" id="CustomColorInput" value="{{ first_name | escape }}" data-hex="{{ first_hex | escape }}">
+                <input type="hidden" name="properties[Colour]" id="CustomColorInput" value="{{ first_name | escape }}" data-hex="{{ first_hex | escape }}">
               {% endif %}
             </div>
 
@@ -1019,7 +1019,7 @@
               
               <div class="option-selector-wrapper" data-option-index="{{ option_index }}">
                 <label class="block text-xs font-bold uppercase tracking-widest text-primary mb-3 font-label-caps">
-                  Select {{ option.name }}
+                  Select {{ option.name | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre' }}
                 </label>
                 
                 <!-- Display logic matching new-ui specs -->
@@ -1883,7 +1883,7 @@
     {
       "type": "textarea",
       "id": "m2m_colors_override",
-      "label": "M2M Colors Fallback (Name|#Hex, comma-separated)",
+      "label": "M2M Colours Fallback (Name|#Hex, comma-separated)",
       "info": "Product metafield custom.m2m_colors overrides this. Example: Grey|#8E8E8E, Black|#1d1b19"
     },
     {

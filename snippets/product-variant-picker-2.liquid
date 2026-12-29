@@ -153,11 +153,12 @@
                   {%- endfor -%}
                 </select>
                 <span class="select-highlight"></span>
+                {%- assign display_option_name = option.name | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre' -%}
                 <label class="form__label select-label" for="Option-{{ section_id }}-{{ forloop.index0 }}">
-                  {{ 'products.product.select' | t }} {{ option.name }}
+                  {{ 'products.product.select' | t }} {{ display_option_name }}
                 </label>
                 <label class="form__label select-label--hidden">
-                  {{ 'products.product.select' | t }} {{ option.name }}
+                  {{ 'products.product.select' | t }} {{ display_option_name }}
                 </label>
                 <i class="icon icon-chevron-down {{ icon_style }} fa-chevron-down" style="--fa-secondary-opacity: 1;"></i>
               </div>

@@ -75,9 +75,10 @@
       class="product-meta-option product-meta-option--{{ option_name_camelize }} js product-form__item selector-wrapper"
       data-selector-button="true"
     >
+      {%- assign display_option_name = option.name | replace: 'Color', 'Colour' | replace: 'color', 'colour' | replace: 'Fiber', 'Fibre' | replace: 'fiber', 'fibre' -%}
       <legend class="form__label product-form__label"> 
         {% if color_swach_option and color_swatch_type != 'none' %}
-          {{ option.name }}:
+          {{ display_option_name }}:
           <span class="product-form__selected-status selected-status--color">
             {% assign selected_option_swatch = product_swatches | where: selected_first_option.name %}
             {% if selected_option_swatch.size > 0 %}
@@ -88,13 +89,13 @@
             {% endif %}
           </span>
         {% else %}
-          {% if option.name == 'Color' or option.name == 'color' %}
+          {% if option.name == 'Color' or option.name == 'color' or option.name == 'Colour' or option.name == 'colour' %}
             
-              Selected {{ option.name }}
+              Selected {{ display_option_name }}
            
           {% else %}
                {{ 'products.product.select' | t }} 
-               {{ option.name }}
+               {{ display_option_name }}
           {% endif %}
         {% endif %}
       </legend>
