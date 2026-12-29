@@ -77,14 +77,14 @@
           endif
 
           if p_name_lower == 'exact mat width'
-            assign display_prop_name = 'Exact Width'
+            assign display_prop_name = 'Width'
             assign m2m_spec_class = ' product-details__item--m2m-width'
             assign clean_dim = display_prop_val | remove: '"' | strip
             unless clean_dim contains 'inch'
               assign display_prop_val = clean_dim | append: ' inches'
             endunless
           elsif p_name_lower == 'exact mat length'
-            assign display_prop_name = 'Exact Length'
+            assign display_prop_name = 'Length'
             assign m2m_spec_class = ' product-details__item--m2m-length'
             assign clean_dim = display_prop_val | remove: '"' | strip
             unless clean_dim contains 'inch'
