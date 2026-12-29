@@ -63,224 +63,6 @@
         "padding_bottom": 44
       }
     },
-    "media_with_text_QiiP9T": {
-      "type": "media-with-text",
-      "blocks": {
-        "heading_nG9xjU": {
-          "type": "heading",
-          "settings": {
-            "title": "Exterior & Barrier Entrance Mats",
-            "font_size": 80,
-            "font_type": "heading-font",
-            "heading_tag": "h1"
-          }
-        },
-        "text_6P6iEr": {
-          "type": "text",
-          "settings": {
-            "text": "<h3>Stop Dirt, Grit, and Mud Before It Crosses the Threshold</h3><p>Coarse scraping fibres and structured vinyl profiles strip heavy soil and wet grit from shoe soles right at the doorway. Ultimats barrier mats protect interior marble, timber, and vinyl floors while maintaining safe footing in exposed and sheltered entrances.</p>",
-            "font_size": 100,
-            "font_type": "body-font"
-          }
-        },
-        "button_9We6cF": {
-          "type": "button",
-          "settings": {
-            "button_label": "",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "heading_nG9xjU",
-        "text_6P6iEr",
-        "button_9We6cF"
-      ],
-      "custom_css": [
-        "h1 {font-size: 22px;}"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/a_grey_mat_with_0aa66d4d-12bb-457e-8d39-763f0b4390f4.png",
-        "autoplay_video": false,
-        "image_ratio": "5-4",
-        "media_width": 780,
-        "vertical_text_align": "top",
-        "layout": "left",
-        "section_align": "center",
-        "overlap_text": true,
-        "image_animation": "discover-image",
-        "background": "background-modal",
-        "frosted_glass": true,
-        "padding_top": 44,
-        "padding_bottom": 44
-      }
-    },
-    "collage_dxK46A": {
-      "type": "collage",
-      "blocks": {
-        "media_TaRdjV": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiZig_main_page_Image_3_rolled.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_EFpC6b": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiZig_Unbkd_Fold_for_m2m.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_gwHnnc": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiZigMainMTORev_b178c8da-561f-4de9-9d76-c34ca2a296a5.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_G4bmEh": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiZigYcolorSwatch.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "media_TaRdjV",
-        "media_EFpC6b",
-        "media_gwHnnc",
-        "media_G4bmEh"
-      ],
-      "custom_css": [],
-      "settings": {
-        "title": "UltiZig",
-        "text": "Open Z-web PVC structure with perimeter pressed borders, available with or without backing for fast drainage.",
-        "button_label": "More Details",
-        "button_link": "/pages/ultizig",
-        "font_size": 100,
-        "color_text": "primary-text-1",
-        "layout": "right",
-        "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
-      }
-    },
-    "collage_Aizhwg": {
-      "type": "collage",
-      "blocks": {
-        "media_JwUJVp": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltimatKSide.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_MKcVUC": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/Ultimat_with_Borders_464px.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_YcqT44": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltimatRSide.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_Vpw6Kh": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltimatThicknessHDLoops.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "media_JwUJVp",
-        "media_MKcVUC",
-        "media_YcqT44",
-        "media_Vpw6Kh"
-      ],
-      "settings": {
-        "title": "Ultimat",
-        "text": "Cushioned vinyl loop coil matting with compressed perimeter borders in two gauge options and open or solid backing.",
-        "button_label": "More Details",
-        "button_link": "/pages/ultimat",
-        "font_size": 100,
-        "color_text": "primary-text-1",
-        "layout": "left",
-        "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
-      }
-    },
-    "collage_wP8bcb": {
-      "type": "collage",
-      "blocks": {
-        "media_FYaQk7": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiScrape_Rolls_Tech_Specs_Image.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_jfTrqr": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiScrape_Mall_Entrance_Red_2e9a716a-b657-493f-94c7-e7adb6a0d22b.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_tA9M4Y": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/Spike_Brown_1560pxc_new1.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_jVg8md": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/product-option-ultiscrapem2m-grey-black.png",
-            "autoplay_video": true,
-            "link": "shopify://pages/ultiscrape"
-          }
-        }
-      },
-      "block_order": [
-        "media_FYaQk7",
-        "media_jfTrqr",
-        "media_tA9M4Y",
-        "media_jVg8md"
-      ],
-      "settings": {
-        "title": "UltiScrape",
-        "text": "Stiff-fibre scraper cut-pile commercial entrance barrier matting with double-reinforced borders.",
-        "button_label": "More Details",
-        "button_link": "/pages/ultiscrape",
-        "font_size": 100,
-        "color_text": "primary-text-1",
-        "layout": "left",
-        "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
-      }
-    },
     "checklist_iP6XbV": {
       "type": "checklist",
       "blocks": {
@@ -380,7 +162,9 @@
         "heading_8djDaW": {
           "type": "heading",
           "settings": {
+            "badge": "",
             "title": "Mission Statement",
+            "heading_tag": "h2",
             "font_size": 100,
             "font_type": "heading-font"
           }
@@ -409,6 +193,8 @@
       "disabled": true,
       "settings": {
         "image": "shopify://shop_images/Our_Vision.jpg",
+        "video_url": "",
+        "video_asset_name": "",
         "autoplay_video": true,
         "image_ratio": "16-9",
         "media_width": 780,
@@ -429,7 +215,9 @@
         "heading_xKT8RP": {
           "type": "heading",
           "settings": {
+            "badge": "",
             "title": "Technical Specifications",
+            "heading_tag": "h2",
             "font_size": 100,
             "font_type": "heading-font"
           }
@@ -458,6 +246,8 @@
       "disabled": true,
       "settings": {
         "image": "shopify://shop_images/UltiGrate_Rollable_Aluminium_mat.png",
+        "video_url": "",
+        "video_asset_name": "",
         "autoplay_video": true,
         "image_ratio": "square",
         "media_width": 780,
@@ -589,6 +379,7 @@
       "settings": {
         "heading": "Need product support?",
         "subtitle": "Our Customer Service Team Will Connect With You",
+        "heading_tag": "h2",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -607,22 +398,16 @@
         "padding_bottom": 44
       }
     },
-    "custom_liquid_VQiXFf": {
-      "type": "custom-liquid",
-      "name": "t:sections.custom-liquid.presets.name",
-      "settings": {
-        "custom_liquid": "<style>\nh2, h3 { font-size: 20px; margin-top: 24px; margin-bottom: 10px; }\np { font-size: 14px; line-height: 1.7; }\nsection.entrance-mats { max-width: 1130px; margin: 0 auto; padding: 24px 16px; }\n</style>\n<section class=\"entrance-mats\">\n  <h2>Exterior &amp; Entrance Barrier Mats Built for Indian Conditions</h2>\n  <p>First-stage barrier mats sit outside or immediately inside building doorways to scrape mud, sand, and rainwater before foot traffic carries abrasion across interior floors. Ultimats supplies heavy-duty barrier systems sized accurately for homes, offices, hotels, and industrial sites.</p>\n  <h3>Key Functional Benefits</h3>\n  <p>Structured scraping surfaces capture coarse debris below shoe level while non-slip backings keep the mat anchored during wet weather—helping protect polished stone and wood surfaces while lowering daily cleaning effort.</p>\n  <h3>Custom Finishes &amp; Weather Resistance</h3>\n  <p>UV-stabilised vinyl and tough synthetic yarns resist fading, tearing, and temperature swings across sun-exposed porches and sheltered foyers, with made-to-measure sizing available across every barrier range.</p>\n</section>",
-        "padding_top": 21,
-        "padding_bottom": 0
-      }
-    },
     "before_after_f3QJRC": {
       "type": "before-after",
+      "disabled": true,
       "name": "t:sections.before-and-after.name",
       "settings": {
         "title": "Barrier Performance Comparison",
         "description": "Slide to compare wet, mud-tracked stone versus entrances protected by coarse exterior barrier matting.",
         "font_size": 100,
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "label_before": "Before",
         "label_after": "After",
         "initial_position": 50,
@@ -738,10 +523,247 @@
         "accent_color": "#0066ff",
         "heading_color": "#111827",
         "text_color": "#4b5563",
+        "hover_image_zoom": 108,
         "card_border_radius": 16,
         "max_width": 1400,
         "padding_top": 64,
         "padding_bottom": 64
+      }
+    },
+    "media_with_text_QiiP9T": {
+      "type": "media-with-text",
+      "blocks": {
+        "heading_nG9xjU": {
+          "type": "heading",
+          "settings": {
+            "badge": "",
+            "title": "Exterior & Barrier Entrance Mats",
+            "heading_tag": "h1",
+            "font_size": 80,
+            "font_type": "heading-font"
+          }
+        },
+        "text_6P6iEr": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Stop Dirt, Grit, and Mud Before It Crosses the Threshold</h3><p>Coarse scraping fibres and structured vinyl profiles strip heavy soil and wet grit from shoe soles right at the doorway. Ultimats barrier mats protect interior marble, timber, and vinyl floors while maintaining safe footing in exposed and sheltered entrances.</p>",
+            "font_size": 100,
+            "font_type": "body-font"
+          }
+        },
+        "button_9We6cF": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_nG9xjU",
+        "text_6P6iEr",
+        "button_9We6cF"
+      ],
+      "custom_css": [
+        "h1 {font-size: 22px;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/a_grey_mat_with_0aa66d4d-12bb-457e-8d39-763f0b4390f4.png",
+        "video_url": "",
+        "video_asset_name": "",
+        "autoplay_video": false,
+        "image_ratio": "5-4",
+        "media_width": 780,
+        "vertical_text_align": "top",
+        "layout": "left",
+        "section_align": "center",
+        "overlap_text": true,
+        "image_animation": "discover-image",
+        "background": "background-modal",
+        "frosted_glass": true,
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "collage_dxK46A": {
+      "type": "collage",
+      "blocks": {
+        "media_TaRdjV": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiZig_main_page_Image_3_rolled.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_EFpC6b": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiZig_Unbkd_Fold_for_m2m.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_gwHnnc": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiZigMainMTORev_b178c8da-561f-4de9-9d76-c34ca2a296a5.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_G4bmEh": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiZigYcolorSwatch.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "media_TaRdjV",
+        "media_EFpC6b",
+        "media_gwHnnc",
+        "media_G4bmEh"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "UltiZig",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
+        "text": "Open Z-web PVC structure with perimeter pressed borders, available with or without backing for fast drainage.",
+        "button_label": "More Details",
+        "button_link": "/pages/ultizig",
+        "font_size": 100,
+        "color_text": "primary-text-1",
+        "layout": "right",
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "collage_Aizhwg": {
+      "type": "collage",
+      "blocks": {
+        "media_JwUJVp": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltimatKSide.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_MKcVUC": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/Ultimat_with_Borders_464px.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_YcqT44": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltimatRSide.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_Vpw6Kh": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltimatThicknessHDLoops.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "media_JwUJVp",
+        "media_MKcVUC",
+        "media_YcqT44",
+        "media_Vpw6Kh"
+      ],
+      "settings": {
+        "title": "Ultimat",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
+        "text": "Cushioned vinyl loop coil matting with compressed perimeter borders in two gauge options and open or solid backing.",
+        "button_label": "More Details",
+        "button_link": "/pages/ultimat",
+        "font_size": 100,
+        "color_text": "primary-text-1",
+        "layout": "left",
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "collage_wP8bcb": {
+      "type": "collage",
+      "blocks": {
+        "media_FYaQk7": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiScrape_Rolls_Tech_Specs_Image.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_jfTrqr": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiScrape_Mall_Entrance_Red_2e9a716a-b657-493f-94c7-e7adb6a0d22b.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_tA9M4Y": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/Spike_Brown_1560pxc_new1.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_jVg8md": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/product-option-ultiscrapem2m-grey-black.png",
+            "autoplay_video": true,
+            "link": "shopify://pages/ultiscrape"
+          }
+        }
+      },
+      "block_order": [
+        "media_FYaQk7",
+        "media_jfTrqr",
+        "media_tA9M4Y",
+        "media_jVg8md"
+      ],
+      "settings": {
+        "title": "UltiScrape",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
+        "text": "Stiff-fibre scraper cut-pile commercial entrance barrier matting with double-reinforced borders.",
+        "button_label": "More Details",
+        "button_link": "/pages/ultiscrape",
+        "font_size": 100,
+        "color_text": "primary-text-1",
+        "layout": "left",
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "custom_liquid_VQiXFf": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\nh2, h3 { font-size: 20px; margin-top: 24px; margin-bottom: 10px; }\np { font-size: 14px; line-height: 1.7; }\nsection.entrance-mats { max-width: 1130px; margin: 0 auto; padding: 24px 16px; }\n</style>\n<section class=\"entrance-mats\">\n  <h2>Exterior &amp; Entrance Barrier Mats Built for Indian Conditions</h2>\n  <p>First-stage barrier mats sit outside or immediately inside building doorways to scrape mud, sand, and rainwater before foot traffic carries abrasion across interior floors. Ultimats supplies heavy-duty barrier systems sized accurately for homes, offices, hotels, and industrial sites.</p>\n  <h3>Key Functional Benefits</h3>\n  <p>Structured scraping surfaces capture coarse debris below shoe level while non-slip backings keep the mat anchored during wet weather—helping protect polished stone and wood surfaces while lowering daily cleaning effort.</p>\n  <h3>Custom Finishes &amp; Weather Resistance</h3>\n  <p>UV-stabilised vinyl and tough synthetic yarns resist fading, tearing, and temperature swings across sun-exposed porches and sheltered foyers, with made-to-measure sizing available across every barrier range.</p>\n</section>",
+        "padding_top": 21,
+        "padding_bottom": 0
       }
     }
   },
