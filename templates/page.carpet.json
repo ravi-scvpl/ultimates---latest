@@ -63,279 +63,6 @@
         "padding_bottom": 44
       }
     },
-    "media_with_text_QiiP9T": {
-      "type": "media-with-text",
-      "blocks": {
-        "heading_nG9xjU": {
-          "type": "heading",
-          "settings": {
-            "title": "Dust-Control Carpet & Interior Entrance Mats",
-            "font_size": 80,
-            "font_type": "heading-font",
-            "heading_tag": "h1"
-          }
-        },
-        "text_6P6iEr": {
-          "type": "text",
-          "settings": {
-            "text": "<h3>Trap Fine Dust and Absorb Wet Footprints Indoors</h3><p>Plush high-twist carpet piles and moisture-retaining micro-loop mats wipe soles dry and lock fine dust below the surface—giving lobbies, foyers, offices, and corridors a refined finish with heavy-duty floor protection.</p>",
-            "font_size": 100,
-            "font_type": "body-font"
-          }
-        },
-        "button_9We6cF": {
-          "type": "button",
-          "settings": {
-            "button_label": "",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "heading_nG9xjU",
-        "text_6P6iEr",
-        "button_9We6cF"
-      ],
-      "custom_css": [
-        "h1 {font-size: 22px;}"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/a_grey_mat_with_0aa66d4d-12bb-457e-8d39-763f0b4390f4.png",
-        "autoplay_video": false,
-        "image_ratio": "5-4",
-        "media_width": 780,
-        "vertical_text_align": "top",
-        "layout": "left",
-        "section_align": "center",
-        "overlap_text": true,
-        "image_animation": "discover-image",
-        "background": "background-modal",
-        "frosted_glass": true,
-        "padding_top": 44,
-        "padding_bottom": 44
-      }
-    },
-    "collage_dxK46A": {
-      "type": "collage",
-      "blocks": {
-        "media_TaRdjV": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiScrub2mats1.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_EFpC6b": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiScrub_K_outside_entrance_angle.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_gwHnnc": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiScrub_Red_in_Mall_464px.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_G4bmEh": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/product-option-ultiscrubm2m-grey.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "media_TaRdjV",
-        "media_EFpC6b",
-        "media_gwHnnc",
-        "media_G4bmEh"
-      ],
-      "custom_css": [],
-      "settings": {
-        "title": "UltiScrub",
-        "text": "Dual-action polyamide carpet matting that combines tough scraping monofilament with rapid moisture retention.",
-        "button_label": "More Details",
-        "button_link": "/pages/ultiscrub",
-        "font_size": 100,
-        "color_text": "primary-text-1",
-        "layout": "right",
-        "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
-      }
-    },
-    "collage_Aizhwg": {
-      "type": "collage",
-      "blocks": {
-        "media_JwUJVp": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/Rental_Mat_Silverbazel_c_53c277ee-0424-4a1e-88af-fbe2bce9d8ed.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_MKcVUC": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/Mats_2_a32ca594-1efa-4214-a4e4-aa1c63dba98a.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_YcqT44": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiDure_3_mats.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_Vpw6Kh": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/product-option-ultidurem2m-dark-grey.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "media_JwUJVp",
-        "media_MKcVUC",
-        "media_YcqT44",
-        "media_Vpw6Kh"
-      ],
-      "settings": {
-        "title": "UltiDure",
-        "text": "Anti-slip PA 6.6 polyamide cut-pile mat with vulcanised nitrile backing engineered for hotels, hospitals, and busy lobbies.",
-        "button_label": "More Details",
-        "button_link": "/pages/ultidure",
-        "font_size": 100,
-        "color_text": "primary-text-1",
-        "layout": "left",
-        "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
-      }
-    },
-    "collage_wP8bcb": {
-      "type": "collage",
-      "blocks": {
-        "media_FYaQk7": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiWipe_2_mats_small_rolls.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_jfTrqr": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiWipe_Red_Folded_6x4_b03c11e8-ebad-414d-9689-bb016ae950be.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_tA9M4Y": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/UltiWipe_Walkaway_Y.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_jVg8md": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/product-option-ultiwipem2m-grey-black.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "media_FYaQk7",
-        "media_jfTrqr",
-        "media_tA9M4Y",
-        "media_jVg8md"
-      ],
-      "settings": {
-        "title": "UltiWipe",
-        "text": "Micro-loop CleanScrape carpet matting designed for fine indoor dust wiping and moisture absorption.",
-        "button_label": "More Details",
-        "button_link": "/pages/ultiwipe",
-        "font_size": 100,
-        "color_text": "primary-text-1",
-        "layout": "right",
-        "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
-      }
-    },
-    "collage_ulticlean": {
-      "type": "collage",
-      "blocks": {
-        "media_clean1": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/product-option-ulticlean-grey-black.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_clean2": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/product-option-president-grey-black.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_clean3": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/product-option-ulticlean-grey-black.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        },
-        "media_clean4": {
-          "type": "media",
-          "settings": {
-            "image": "shopify://shop_images/product-option-president-grey-black.png",
-            "autoplay_video": true,
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "media_clean1",
-        "media_clean2",
-        "media_clean3",
-        "media_clean4"
-      ],
-      "settings": {
-        "title": "UltiClean",
-        "text": "Plush dual-tone soft-fibre dust-control carpet mat with durable vinyl backing and double-compressed borders.",
-        "button_label": "More Details",
-        "button_link": "/pages/ulticlean",
-        "font_size": 100,
-        "color_text": "primary-text-1",
-        "layout": "left",
-        "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
-      }
-    },
     "checklist_iP6XbV": {
       "type": "checklist",
       "blocks": {
@@ -435,7 +162,9 @@
         "heading_8djDaW": {
           "type": "heading",
           "settings": {
+            "badge": "",
             "title": "Mission Statement",
+            "heading_tag": "h2",
             "font_size": 100,
             "font_type": "heading-font"
           }
@@ -464,6 +193,8 @@
       "disabled": true,
       "settings": {
         "image": "shopify://shop_images/Our_Vision.jpg",
+        "video_url": "",
+        "video_asset_name": "",
         "autoplay_video": true,
         "image_ratio": "16-9",
         "media_width": 780,
@@ -484,7 +215,9 @@
         "heading_xKT8RP": {
           "type": "heading",
           "settings": {
+            "badge": "",
             "title": "Technical Specifications",
+            "heading_tag": "h2",
             "font_size": 100,
             "font_type": "heading-font"
           }
@@ -513,6 +246,8 @@
       "disabled": true,
       "settings": {
         "image": "shopify://shop_images/UltiGrate_Rollable_Aluminium_mat.png",
+        "video_url": "",
+        "video_asset_name": "",
         "autoplay_video": true,
         "image_ratio": "square",
         "media_width": 780,
@@ -644,6 +379,7 @@
       "settings": {
         "heading": "Need product support?",
         "subtitle": "Our Customer Service Team Will Connect With You",
+        "heading_tag": "h2",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -662,22 +398,16 @@
         "padding_bottom": 44
       }
     },
-    "custom_liquid_MgcLJx": {
-      "type": "custom-liquid",
-      "name": "t:sections.custom-liquid.presets.name",
-      "settings": {
-        "custom_liquid": "<style>\nh2, h3 { font-size: 20px; margin-top: 24px; margin-bottom: 10px; }\np, li { font-size: 14px; line-height: 1.7; }\nsection.plastic-carpets { max-width: 1130px !important; margin: 0 auto; padding: 24px 16px; }\n</style>\n<section class=\"plastic-carpets\">\n  <h2>Dust-Control Carpet Mats &amp; Vinyl Runners for Everyday Floors</h2>\n  <p>Interior entrance carpet mats and washable PVC floor runners protect indoor surfaces from fine grit, humidity, and moisture. Paired with exterior barrier mats, interior dust-control carpets keep receptions, hallways, and home interiors cleaner between mopping cycles.</p>\n  <h3>Advantages of Ultimats Interior Carpet &amp; Runner Mats</h3>\n  <ul>\n    <li><strong>High Moisture Retention:</strong> High-twist polyamide and dual-fibre yarns hold wet footprints at the doorway.</li>\n    <li><strong>Anti-Slip Vinyl Backing:</strong> Stays firmly anchored over polished marble, vitrified tile, and timber flooring.</li>\n    <li><strong>Custom Sizes &amp; Colours:</strong> Manufactured to exact architectural lengths, runners, or framed insets.</li>\n    <li><strong>Simple Routine Care:</strong> Vacuum dry grit daily and extract or rinse when needed without losing pile resilience.</li>\n  </ul>\n</section>",
-        "padding_top": 21,
-        "padding_bottom": 34
-      }
-    },
     "before_after_f3QJRC": {
       "type": "before-after",
+      "disabled": true,
       "name": "t:sections.before-and-after.name",
       "settings": {
         "title": "Interior Moisture & Dust Control",
         "description": "Compare wet footprint transfer on unprotected stone versus high-absorbency Ultimats carpet matting.",
         "font_size": 100,
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "label_before": "Before",
         "label_after": "After",
         "initial_position": 50,
@@ -793,10 +523,304 @@
         "accent_color": "#0066ff",
         "heading_color": "#111827",
         "text_color": "#4b5563",
+        "hover_image_zoom": 108,
         "card_border_radius": 16,
         "max_width": 1400,
         "padding_top": 64,
         "padding_bottom": 64
+      }
+    },
+    "media_with_text_QiiP9T": {
+      "type": "media-with-text",
+      "blocks": {
+        "heading_nG9xjU": {
+          "type": "heading",
+          "settings": {
+            "badge": "",
+            "title": "Dust-Control Carpet & Interior Entrance Mats",
+            "heading_tag": "h1",
+            "font_size": 80,
+            "font_type": "heading-font"
+          }
+        },
+        "text_6P6iEr": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Trap Fine Dust and Absorb Wet Footprints Indoors</h3><p>Plush high-twist carpet piles and moisture-retaining micro-loop mats wipe soles dry and lock fine dust below the surface—giving lobbies, foyers, offices, and corridors a refined finish with heavy-duty floor protection.</p>",
+            "font_size": 100,
+            "font_type": "body-font"
+          }
+        },
+        "button_9We6cF": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_nG9xjU",
+        "text_6P6iEr",
+        "button_9We6cF"
+      ],
+      "custom_css": [
+        "h1 {font-size: 22px;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/a_grey_mat_with_0aa66d4d-12bb-457e-8d39-763f0b4390f4.png",
+        "video_url": "",
+        "video_asset_name": "",
+        "autoplay_video": false,
+        "image_ratio": "5-4",
+        "media_width": 780,
+        "vertical_text_align": "top",
+        "layout": "left",
+        "section_align": "center",
+        "overlap_text": true,
+        "image_animation": "discover-image",
+        "background": "background-modal",
+        "frosted_glass": true,
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "collage_dxK46A": {
+      "type": "collage",
+      "blocks": {
+        "media_TaRdjV": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiScrub2mats1.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_EFpC6b": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiScrub_K_outside_entrance_angle.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_gwHnnc": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiScrub_Red_in_Mall_464px.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_G4bmEh": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/product-option-ultiscrubm2m-grey.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "media_TaRdjV",
+        "media_EFpC6b",
+        "media_gwHnnc",
+        "media_G4bmEh"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "UltiScrub",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
+        "text": "Dual-action polyamide carpet matting that combines tough scraping monofilament with rapid moisture retention.",
+        "button_label": "More Details",
+        "button_link": "/pages/ultiscrub",
+        "font_size": 100,
+        "color_text": "primary-text-1",
+        "layout": "right",
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "collage_Aizhwg": {
+      "type": "collage",
+      "blocks": {
+        "media_JwUJVp": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/Rental_Mat_Silverbazel_c_53c277ee-0424-4a1e-88af-fbe2bce9d8ed.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_MKcVUC": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/Mats_2_a32ca594-1efa-4214-a4e4-aa1c63dba98a.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_YcqT44": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiDure_3_mats.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_Vpw6Kh": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/product-option-ultidurem2m-dark-grey.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "media_JwUJVp",
+        "media_MKcVUC",
+        "media_YcqT44",
+        "media_Vpw6Kh"
+      ],
+      "settings": {
+        "title": "UltiDure",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
+        "text": "Anti-slip PA 6.6 polyamide cut-pile mat with vulcanised nitrile backing engineered for hotels, hospitals, and busy lobbies.",
+        "button_label": "More Details",
+        "button_link": "/pages/ultidure",
+        "font_size": 100,
+        "color_text": "primary-text-1",
+        "layout": "left",
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "collage_wP8bcb": {
+      "type": "collage",
+      "blocks": {
+        "media_FYaQk7": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiWipe_2_mats_small_rolls.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_jfTrqr": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiWipe_Red_Folded_6x4_b03c11e8-ebad-414d-9689-bb016ae950be.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_tA9M4Y": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/UltiWipe_Walkaway_Y.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_jVg8md": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/product-option-ultiwipem2m-grey-black.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "media_FYaQk7",
+        "media_jfTrqr",
+        "media_tA9M4Y",
+        "media_jVg8md"
+      ],
+      "settings": {
+        "title": "UltiWipe",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
+        "text": "Micro-loop CleanScrape carpet matting designed for fine indoor dust wiping and moisture absorption.",
+        "button_label": "More Details",
+        "button_link": "/pages/ultiwipe",
+        "font_size": 100,
+        "color_text": "primary-text-1",
+        "layout": "right",
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "collage_ulticlean": {
+      "type": "collage",
+      "blocks": {
+        "media_clean1": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/product-option-ulticlean-grey-black.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_clean2": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/product-option-president-grey-black.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_clean3": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/product-option-ulticlean-grey-black.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        },
+        "media_clean4": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/product-option-president-grey-black.png",
+            "autoplay_video": true,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "media_clean1",
+        "media_clean2",
+        "media_clean3",
+        "media_clean4"
+      ],
+      "settings": {
+        "title": "UltiClean",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
+        "text": "Plush dual-tone soft-fibre dust-control carpet mat with durable vinyl backing and double-compressed borders.",
+        "button_label": "More Details",
+        "button_link": "/pages/ulticlean",
+        "font_size": 100,
+        "color_text": "primary-text-1",
+        "layout": "left",
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "custom_liquid_MgcLJx": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\nh2, h3 { font-size: 20px; margin-top: 24px; margin-bottom: 10px; }\np, li { font-size: 14px; line-height: 1.7; }\nsection.plastic-carpets { max-width: 1130px !important; margin: 0 auto; padding: 24px 16px; }\n</style>\n<section class=\"plastic-carpets\">\n  <h2>Dust-Control Carpet Mats &amp; Vinyl Runners for Everyday Floors</h2>\n  <p>Interior entrance carpet mats and washable PVC floor runners protect indoor surfaces from fine grit, humidity, and moisture. Paired with exterior barrier mats, interior dust-control carpets keep receptions, hallways, and home interiors cleaner between mopping cycles.</p>\n  <h3>Advantages of Ultimats Interior Carpet &amp; Runner Mats</h3>\n  <ul>\n    <li><strong>High Moisture Retention:</strong> High-twist polyamide and dual-fibre yarns hold wet footprints at the doorway.</li>\n    <li><strong>Anti-Slip Vinyl Backing:</strong> Stays firmly anchored over polished marble, vitrified tile, and timber flooring.</li>\n    <li><strong>Custom Sizes &amp; Colours:</strong> Manufactured to exact architectural lengths, runners, or framed insets.</li>\n    <li><strong>Simple Routine Care:</strong> Vacuum dry grit daily and extract or rinse when needed without losing pile resilience.</li>\n  </ul>\n</section>",
+        "padding_top": 21,
+        "padding_bottom": 34
       }
     }
   },
