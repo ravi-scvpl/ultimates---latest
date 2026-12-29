@@ -159,10 +159,10 @@
       ],
       "custom_css": [],
       "settings": {
-        "title": "UltiDure",
-        "text": "High-traffic polypropylene looped-pile runner tailored for corporate lobbies, lifts, and long hallways.",
+        "title": "UltiScrub",
+        "text": "Dual-action polyamide carpet matting that combines tough scraping monofilament with rapid moisture retention.",
         "button_label": "More Details",
-        "button_link": "/pages/ultidure",
+        "button_link": "/pages/ultiscrub",
         "font_size": 100,
         "color_text": "primary-text-1",
         "layout": "right",
@@ -214,10 +214,10 @@
         "media_Vpw6Kh"
       ],
       "settings": {
-        "title": "UltiScrub",
-        "text": "Dual-action polyamide carpet matting that combines tough scraping monofilament with rapid moisture retention.",
+        "title": "UltiDure",
+        "text": "Anti-slip PA 6.6 polyamide cut-pile mat with vulcanised nitrile backing engineered for hotels, hospitals, and busy lobbies.",
         "button_label": "More Details",
-        "button_link": "/pages/ultiscrub",
+        "button_link": "/pages/ultidure",
         "font_size": 100,
         "color_text": "primary-text-1",
         "layout": "left",
@@ -258,7 +258,7 @@
           "settings": {
             "image": "shopify://shop_images/product-option-ultiwipem2m-grey-black.png",
             "autoplay_video": true,
-            "link": "shopify://pages/ultiscrape"
+            "link": ""
           }
         }
       },
@@ -269,10 +269,10 @@
         "media_jVg8md"
       ],
       "settings": {
-        "title": "UltiRake",
-        "text": "Deep-channel polypropylene ribbed matting delivering directional scraping in busy corridors and foyers.",
+        "title": "UltiWipe",
+        "text": "Micro-loop CleanScrape carpet matting designed for fine indoor dust wiping and moisture absorption.",
         "button_label": "More Details",
-        "button_link": "/pages/ultirake",
+        "button_link": "/pages/ultiwipe",
         "font_size": 100,
         "color_text": "primary-text-1",
         "layout": "right",

@@ -170,14 +170,14 @@
         "media_i6qpGk": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/UltiWipe_5_colors_orange_background.png",
+            "image": "shopify://shop_images/UltiScrub_Grey_Outhouse_Entrance_1000.png",
             "autoplay_video": true,
             "item_width": 2,
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiScrape",
-            "text": "Heavy-duty scraper cut-pile mat designed for demanding commercial entrances.",
+            "title": "UltiScrub",
+            "text": "Dual-action polyamide carpet mat combining scraping grit and fast moisture absorption.",
             "link": "shopify://products/ultiscrub-made-to-measure-carpet-mat"
           }
         },
@@ -190,8 +190,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "Ultimat",
-            "text": "Resilient vinyl looped coil matting that scrapes and conceals dirt beneath the surface.",
+            "title": "UltiDure",
+            "text": "High-traffic polyamide commercial entrance runner built with anti-slip nitrile backing.",
             "link": "shopify://products/ultidure-custom-size-antislip-commercial-mat"
           }
         },
@@ -204,8 +204,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiDure",
-            "text": "High-traffic polypropylene entrance runner built for busy lobbies and corridors.",
+            "title": "UltiWipe",
+            "text": "Micro-loop textile mat engineered for fine interior dust and wet shoe wiping.",
             "link": "shopify://products/ultiwipe-custom-size-dirt-trap-absorbent-mat"
           }
         },
@@ -218,8 +218,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiClean",
-            "text": "Plush soft-fibre dust-control carpet mat with durable vinyl backing and borders.",
+            "title": "UltiScrape",
+            "text": "Heavy-duty scraper cut-pile mat designed for demanding commercial entrances.",
             "link": "shopify://products/ultiscrape-custom-size-entrance-mat"
           }
         },
@@ -232,8 +232,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiScrub",
-            "text": "Dual-action polyamide carpet mat combining scraping grit and fast moisture absorption.",
+            "title": "Ultimat",
+            "text": "Resilient vinyl looped coil matting that scrapes and conceals dirt beneath the surface.",
             "link": "shopify://products/ultimat-custom-size-heavy-duty-vinyl-entrance-mat"
           }
         },
@@ -246,9 +246,9 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiWipe",
-            "text": "Micro-loop textile mat engineered for fine interior dust and wet shoe wiping.",
-            "link": "https://ultimats.com/products/ulticlean-carpet-mat-1"
+            "title": "UltiClean",
+            "text": "Plush soft-fibre dust-control carpet mat with durable vinyl backing and borders.",
+            "link": "/products/ulticlean-carpet-mat-1"
           }
         },
         "media_4bEYGy": {
@@ -260,9 +260,9 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiZig",
-            "text": "Open Z-web PVC scraper mat offering rapid drainage around pools, patios, and ramps.",
-            "link": "https://ultimats.com/products/ultirake-carpet-mat"
+            "title": "UltiRake",
+            "text": "Deep-channel ribbed carpet mat delivering directional scraping across busy walkways.",
+            "link": "/products/ultirake-made-to-measure-carpet-mat-for-entrances"
           }
         },
         "media_xnVUb7": {
@@ -288,8 +288,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "UltiRake",
-            "text": "Deep-channel ribbed carpet mat delivering directional scraping across busy walkways.",
+            "title": "UltiZig Unbacked",
+            "text": "Open Z-web PVC scraper mat offering rapid drainage around pools, patios, and ramps.",
             "link": "shopify://products/ultizig-made-to-measure-barrier-mat"
           }
         },
@@ -302,8 +302,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "PVC Vinyl Loop Cushioned",
-            "text": "Cushioned spaghetti coil runner offering slip resistance and comfortable underfoot support.",
+            "title": "UltiZig Backed",
+            "text": "Vinyl-backed Z-web barrier runner offering floor protection and reliable traction.",
             "link": "shopify://products/ultizig-custom-size-backed-barrier-mat"
           }
         },
@@ -316,8 +316,8 @@
             "item_height": 2,
             "show_scrim": true,
             "scrim_lightness": 0,
-            "title": "PVC Foam Runner",
-            "text": "Washable, stain-resistant cushioned vinyl runner suited to utility, prayer, and work areas.",
+            "title": "Aluminium Entrance Mats",
+            "text": "Modular architectural aluminium grate system built for very high-traffic commercial lobbies.",
             "link": "/pages/aluminium-dust-buster-mat"
           }
         },

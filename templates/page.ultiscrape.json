@@ -26,7 +26,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "Customize Your Mat",
-            "button_link_1": "https://ultimats.com/products/ultiscrape-carpet-mat",
+            "button_link_1": "/products/ultiscrape-custom-size-entrance-mat",
             "button_label_2": "Explore Specs",
             "button_link_2": "",
             "font_size": 100,
@@ -140,7 +140,7 @@
           "type": "button",
           "settings": {
             "button_label": "Configure Your UltiScrape",
-            "button_link": "https://ultimats.com/products/ultiscrape-carpet-mat"
+            "button_link": "/products/ultiscrape-custom-size-entrance-mat"
           }
         }
       },
@@ -947,7 +947,7 @@
         "card1_title": "READY-TO-USE SIZES",
         "card1_desc": "Shop pre-sized standard UltiScrape mats with borders ready for quick dispatch to homes and storefronts.",
         "card1_product": "",
-        "card1_url": "https://ultimats.com/collections/shop-floormats/products/ultiscrape-1",
+        "card1_url": "/products/ultiscrape-1",
         "card1_btn_label": "Shop Standard Sizes",
         "card2_image": "shopify://shop_images/ULTIMATS.png",
         "card2_title": "CUSTOM WIDTHS & LENGTHS",
@@ -1215,7 +1215,7 @@
           "type": "button",
           "settings": {
             "button_label": "customize your ultiscrape",
-            "button_link": "https://ultimats.com/products/ultiscrape-carpet-mat",
+            "button_link": "/products/ultiscrape-custom-size-entrance-mat",
             "button_style": "solid"
           }
         }
