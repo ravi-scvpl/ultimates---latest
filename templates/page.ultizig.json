@@ -333,7 +333,7 @@
           "settings": {
             "color_name": "Chestnut Brown",
             "color_image": "shopify://shop_images/high_traffic_c43ddd9b-bb89-457c-8b4a-a565cec6004c.png",
-            "swatch_color": "#5c4033"
+            "swatch_color": "#E54F09"
           }
         }
       },
@@ -362,7 +362,7 @@
         "show_media_column": true,
         "image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_9.05.00_PM.jpg",
         "table_title": "ULTIZIG SPECIFICATIONS",
-        "variant_columns": "3",
+        "variant_columns": "2",
         "col_1_header": "",
         "col_2_header": "",
         "col_3_header": "",
