@@ -707,8 +707,8 @@
           "type": "faq_item",
           "settings": {
             "category": "Coil Construction",
-            "question": "When should I pick unbacked vs solid-backed Ultimat?",
-            "answer": "<p>Choose unbacked open-grid Ultimat for exposed exteriors, poolsides, and wet ramps where water should drain straight through. Choose solid-backed Ultimat where trapped soil must stay contained on the mat until shake-out cleaning.</p>",
+            "question": "&nbsp;Why Ultimat?&nbsp;",
+            "answer": "<ul><li>Functional surface loop-construction for effective trapping and removal of dirt&nbsp;</li><li>Balanced open structure allows all dirt and moisture to fall through</li><li>All-around compressed borders to prevent fraying, increased longevity and aesthetics</li><li>Ultimat is made using non-toxic prime grade vinyl materials that are REACH and ROHS compliant</li></ul>",
             "open_by_default": true
           }
         },
@@ -716,8 +716,8 @@
           "type": "faq_item",
           "settings": {
             "category": "Borders & Fit",
-            "question": "Should I order Ultimat with bevelled borders or borderless?",
-            "answer": "<p>Select borderless edges when cutting to fit a recessed floor pit or matwell. Select all-around compressed bevelled borders for loose-lay flat floors to prevent edge curling and tripping.</p>",
+            "question": "&nbsp;Should I order Ultimat with or without borders?&nbsp;",
+            "answer": "<p>if you are placing the mat in a matwell or recessed area, you should pick our product without borders. If however, the mat will be laid loose on a flat floor, we recommend our all-around compressed borders as they significantly reduce trip and fall accidents, increase mat longevity and are aesthetically more appealing, giving an overall neat and finished appearance.</p>",
             "open_by_default": false
           }
         },
