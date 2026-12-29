@@ -44,6 +44,9 @@
       "name": "t:sections.media-grid.name",
       "settings": {
         "title": "Floor Mats for Your Home",
+        "heading_tag": "h1",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "text": "Practical, custom-fit doorway, kitchen, utility, and balcony mats built for clean, slip-safe modern homes.",
         "font_size": 100,
         "color_text": "primary-text-1",
@@ -56,8 +59,7 @@
         "description_on_hover": true,
         "text_position": "bottom-left",
         "padding_top": 20,
-        "padding_bottom": 20,
-        "heading_tag": "h1"
+        "padding_bottom": 20
       }
     },
     "media_grid_W8PRT": {
@@ -108,7 +110,7 @@
         "media_WyFVpW": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/magnific_xg1G8JyjfW.png",
+            "image": "shopify://shop_images/Mat_Image_with_black_shoe.png",
             "autoplay_video": true,
             "item_width": 2,
             "item_height": 2,
@@ -129,6 +131,9 @@
       "name": "t:sections.media-grid.name",
       "settings": {
         "title": "Choose the Right Mat for Each Area",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "text": "Because every space is different, your mat should be too.",
         "font_size": 80,
         "color_text": "primary-text-1",
@@ -141,8 +146,7 @@
         "description_on_hover": true,
         "text_position": "bottom-left",
         "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
+        "padding_bottom": 44
       }
     },
     "featured_shops_YNaGt": {
@@ -155,6 +159,10 @@
             "image": "shopify://shop_images/UltiScrape_Red_at_Door_at_angle_1000_40ce38b8-7eed-466f-a498-10d4507bd510.png",
             "icon_size": 100,
             "slide_title": "Main Door Entrances",
+            "shop_text_size": 0,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": ""
           }
         },
@@ -165,6 +173,10 @@
             "image": "shopify://shop_images/UltiDure_Grey_Mat_at_Office_Entrance_7ed7287d-4880-4ca7-9845-5d46d03b735c.png",
             "icon_size": 100,
             "slide_title": "Indoor Entryways",
+            "shop_text_size": 0,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": ""
           }
         },
@@ -175,6 +187,10 @@
             "image": "shopify://shop_images/023.png",
             "icon_size": 100,
             "slide_title": "Utility Areas",
+            "shop_text_size": 0,
+            "shop_text_color": "",
+            "shop_text_weight": "section",
+            "shop_text_transform": "section",
             "link": ""
           }
         }
@@ -187,11 +203,23 @@
       "name": "t:sections.featured-shops.presets.name",
       "settings": {
         "title": "Where Ultimats Performs at Home",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "font_size": 100,
         "color_text": "primary-text-1",
         "circle_size": 200,
         "background": "alt-background-2",
         "font_type": "body-font",
+        "shop_text_font_type": "inherit",
+        "shop_text_size": 12,
+        "shop_text_size_mobile": 12,
+        "shop_text_color": "",
+        "shop_text_weight": "400",
+        "shop_text_transform": "none",
+        "shop_text_align": "center",
+        "shop_text_letter_spacing": 0,
+        "shop_text_line_height": 130,
+        "shop_text_margin_top": 10,
         "padding_top": 44,
         "padding_bottom": 44
       }
@@ -297,6 +325,9 @@
       ],
       "settings": {
         "title": "Why Ultimats?",
+        "heading_tag": "h2",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "text": "",
         "font_size": 90,
         "color_text": "primary-text-1",
@@ -319,6 +350,8 @@
         "title": "Compare Cleanliness at Your Doorstep",
         "description": "Slide to see the difference structured entrance matting makes to floor dust and moisture.",
         "font_size": 100,
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "label_before": "Without Ultimats",
         "label_after": "With Ultimats",
         "initial_position": 50,
@@ -499,6 +532,8 @@
       "name": "t:sections.shop-the-look.name",
       "settings": {
         "title": "",
+        "heading_size_desktop": 0,
+        "heading_size_mobile": 0,
         "font_size": 100,
         "image": "shopify://shop_images/Ronit_Ultimats_Shop_the_Look.png",
         "full_width": true,
@@ -722,6 +757,7 @@
       "settings": {
         "heading": "Need Product Support or a Quote?",
         "subtitle": "Our Customer Service Team Will Connect With You",
+        "heading_tag": "h2",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -737,8 +773,7 @@
         "font_size": 100,
         "background": "main-background",
         "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
+        "padding_bottom": 44
       }
     }
   },
