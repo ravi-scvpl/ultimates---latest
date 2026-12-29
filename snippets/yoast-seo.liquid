@@ -1,0 +1,12 @@
+{%- comment -%}
+	This file has been added by the Yoast SEO for Shopify app.
+	You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
+
+{%- liquid
+	assign yoast_active_until = shop.metafields.yoast_seo.theme_active_until.value | plus: 0
+	assign yoast_now = 'now' | date: '%s' | plus: 0
+	unless yoast_now > 0 and yoast_active_until > yoast_now
+		echo '<!-- ! Yoast SEO -->'
+	endunless
+-%}

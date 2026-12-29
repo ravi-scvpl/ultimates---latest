@@ -1,6 +1,10 @@
+{%- comment -%}
+This file has been modified by the Yoast SEO for Shopify app.
+You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
 <!doctype html>
 <html class="no-js" lang="{{ request.locale.iso_code }}">
-  <head>
+  <head>{% render 'yoast-seo' %}
 <style>
 @media (max-width: 749px) 
 {
@@ -42,7 +46,12 @@
   gtag('config', 'G-L3G962R9WM');
   gtag('config', 'AW-11472263369');
 </script>
+{% comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
+{%- assign yoast_seo_settings = shop.metafields.yoast_seo.settings.value | default: shop.metafields.yoast_seo.settings -%}
+{%- if disabled_by_yoast_seo or yoast_seo_settings.integrations.webmasterVerification.google == blank or yoast_seo_settings.integrations.webmasterVerification.google == null -%}
 <meta name="google-site-verification" content="sbHe-7B1-R-OrNllTzkEXahS8khablCb2zo1fdg6i7k" />
+{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
+{%- endif -%}
 <!-- Google Tag Manager & Clarity (deferred until window load so critical render/LCP stays unblocked) -->
 <script>
   window.addEventListener('load', function() {
@@ -75,7 +84,11 @@
       content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5"
     >
     <meta name="theme-color" content="">
-    <link rel="canonical" href="{{ canonical_url }}">
+    {%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
+{%- if disabled_by_yoast_seo -%}
+<link rel="canonical" href="{{ canonical_url }}">
+{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
+{%- endif -%}
     <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
     <!-- ======================= Honey Theme V7.2.0 ========================= -->
 
@@ -89,19 +102,27 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:ital,wght@0,300..900;1,300..900&display=swap" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet"></noscript>
 
-    <title>
+    {%- comment -%}Auto-disabled. Yoast plugin is taking care of SEO output.{%- endcomment -%}
+{%- if disabled_by_yoast_seo -%}
+<title>
       {{ page_title }}
       {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
       {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
       {%- unless page_title %} &ndash; {{ shop.name }}{% endunless -%}
     </title>
+{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
+{%- endif -%}
 <style>
   span._19gi7yt0._19gi7ytj._1fragemp1._19gi7ytb {
     display: none !important;
 }
 </style>
     {%- assign resolved_meta_desc = page_description | default: shop.description | default: 'Ultimats manufactures engineered entrance mats, carpet floor mats, aluminium dust-buster systems, and made-to-measure matting solutions for homes and commercial spaces.' -%}
-    <meta name="description" content="{{ resolved_meta_desc | escape }}">
+    {%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
+{%- if disabled_by_yoast_seo -%}
+<meta name="description" content="{{ resolved_meta_desc | escape }}">
+{%- comment -%} End Yoast auto-disable. {%- endcomment -%}
+{%- endif -%}
 
     {% render 'meta-tags' %}
 <link rel="stylesheet" href="{{ 'sc-style.css' | asset_url }}" media="print" onload="this.media='all'">
