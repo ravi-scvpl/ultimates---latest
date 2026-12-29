@@ -1,3 +1,7 @@
+{%- comment -%}
+This file has been modified by the Yoast SEO for Shopify app.
+You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
 {{ 'section-main-page.css' | asset_url | stylesheet_tag }}
 
 <div class="page-template page-width">
@@ -47,7 +51,7 @@
         {% endif %}
       </div>
       <div class="media__text-content page-banner__content page-width">
-        <h1 class="page-template__title" itemprop="headline">{{ page.title | escape }}</h1>
+        <h1 class="page-template__title" {% if disabled_by_yoast_seo %}itemprop="headline"{% endif %}>{{ page.title | escape }}</h1>
       </div>
     </div>
     {% if page.content != blank %}

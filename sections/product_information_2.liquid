@@ -1,3 +1,7 @@
+{%- comment -%}
+This file has been modified by the Yoast SEO for Shopify app.
+You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
 <script src="{{ 'product-information.js' | asset_url }}" defer="defer"></script>
 {% if template == 'product.ultiscrubm2m' %}
 <script src="{{ 'ultiscrub.js' | asset_url }}" defer="defer"></script>
@@ -584,7 +588,10 @@ display:none;
     endif
   -%}
 
-  <script type="application/ld+json">
+  {%- comment -%}Yoast SEO schema control block: start.{%- endcomment -%}
+{%- assign yoast_seo_settings = shop.metafields.yoast_seo.settings.value | default: shop.metafields.yoast_seo.settings -%}
+{%- if disabled_by_yoast_seo or yoast_seo_settings.schema.useTheme.schema or yoast_seo_settings.schema.useTheme.product -%}
+<script type="application/ld+json">
     {
       "@context": "http://schema.org/",
       "@type": "Product",
@@ -627,7 +634,9 @@ display:none;
         {%- endfor -%}
       ]
     }
-  </script>
+  {%- comment -%}Yoast SEO schema control block: end.{%- endcomment -%}
+</script>
+{%- endif -%}
 
   <template id="quick-buy-content">
     {% render 'quick-shop-drawer', product: product, blocks: section.blocks %}

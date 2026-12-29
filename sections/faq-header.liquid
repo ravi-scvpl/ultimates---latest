@@ -1,7 +1,11 @@
+{%- comment -%}
+This file has been modified by the Yoast SEO for Shopify app.
+You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
 {{ 'faq-header.css' | asset_url | stylesheet_tag }}
 
 <div class="faq-header page-width">
-  <h1 class="page-template__title" itemprop="headline">{{ page.title | escape }}</h1>
+  <h1 class="page-template__title" {% if disabled_by_yoast_seo %}itemprop="headline"{% endif %}>{{ page.title | escape }}</h1>
   <p>{{ section.settings.subtitle }}</p>
 </div>
 
