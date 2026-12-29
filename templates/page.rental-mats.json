@@ -71,9 +71,9 @@
           "settings": {
             "badge": "",
             "title": "Ultimats Mat Rental Solutions",
+            "heading_tag": "h1",
             "font_size": 80,
-            "font_type": "heading-font",
-            "heading_tag": "h1"
+            "font_type": "heading-font"
           }
         },
         "text_7DkCmb": {
@@ -126,9 +126,9 @@
           "settings": {
             "badge": "",
             "title": "Application Areas",
+            "heading_tag": "h2",
             "font_size": 80,
-            "font_type": "heading-font",
-            "heading_tag": "h2"
+            "font_type": "heading-font"
           }
         },
         "text_6P6iEr": {
@@ -153,7 +153,7 @@
         "button_9We6cF"
       ],
       "settings": {
-        "image": "shopify://shop_images/Why_Rent_Final.png",
+        "image": "shopify://shop_images/standard_doormat_3.png",
         "video_url": "",
         "video_asset_name": "",
         "autoplay_video": false,
@@ -178,9 +178,9 @@
           "settings": {
             "badge": "",
             "title": "What Our Rental Programme Includes",
+            "heading_tag": "h2",
             "font_size": 80,
-            "font_type": "heading-font",
-            "heading_tag": "h2"
+            "font_type": "heading-font"
           }
         },
         "text_jFMqQ7": {
@@ -230,9 +230,9 @@
           "settings": {
             "badge": "",
             "title": "Customised Logo Rental Mats",
+            "heading_tag": "h2",
             "font_size": 100,
-            "font_type": "heading-font",
-            "heading_tag": "h2"
+            "font_type": "heading-font"
           }
         },
         "text_zrJ4cH": {
@@ -282,6 +282,7 @@
           "settings": {
             "badge": "",
             "title": "Mission Statement",
+            "heading_tag": "h2",
             "font_size": 100,
             "font_type": "heading-font"
           }
@@ -334,9 +335,9 @@
           "settings": {
             "badge": "",
             "title": "A Simple, Managed Exchange Process",
+            "heading_tag": "h2",
             "font_size": 100,
-            "font_type": "heading-font",
-            "heading_tag": "h2"
+            "font_type": "heading-font"
           }
         },
         "text_rRUwgB": {
@@ -386,9 +387,9 @@
           "settings": {
             "badge": "",
             "title": "Built for Commercial Safety & Durability",
+            "heading_tag": "h2",
             "font_size": 100,
-            "font_type": "heading-font",
-            "heading_tag": "h2"
+            "font_type": "heading-font"
           }
         },
         "text_zHPKhR": {
@@ -612,6 +613,7 @@
       "settings": {
         "heading": "Need Product Support or a Rental Quote?",
         "subtitle": "Share your facility size, number of entrances, and city—our Rental Team will prepare a tailored plan.",
+        "heading_tag": "h2",
         "show_email": false,
         "show_phone": false,
         "show_address": false,
@@ -627,8 +629,7 @@
         "font_size": 100,
         "background": "main-background",
         "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h2"
+        "padding_bottom": 44
       }
     }
   },
