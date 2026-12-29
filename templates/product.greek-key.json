@@ -59,7 +59,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "diamond",
-            "label": "Select Color",
+            "label": "Select Colour",
             "required": true,
             "values": "charcoal, black, red, green, blue",
             "color_swatch_shape": "circle",

@@ -41,7 +41,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "ultiscrape",
-            "label": "Select Color",
+            "label": "Select Colour",
             "required": false,
             "values": "Grey, Red, Brown, Green",
             "color_swatch_shape": "circle",

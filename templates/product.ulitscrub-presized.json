@@ -40,7 +40,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "ultiscrub",
-            "label": "Select Color",
+            "label": "Select Colour",
             "required": false,
             "values": "Charcoal, Grey, Red, Green, Brown",
             "color_swatch_shape": "square",

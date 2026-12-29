@@ -43,7 +43,7 @@
             "image": "shopify://shop_images/corporate_84dceb6f-d96f-4ef4-a951-6317004b0452.png",
             "title": "Workplace Ground Entrances",
             "tag": "",
-            "description": "Alternate stiff and soft fibers for aggressive dirt-scraping with fine-dirt and moisture absorption.",
+            "description": "Alternate stiff and soft fibres for aggressive dirt-scraping with fine-dirt and moisture absorption.",
             "feature_1": "All-weather Use",
             "feature_2": "AntiSlip Backing",
             "feature_3": "Fine Dirt & Moisture Lock"
@@ -231,7 +231,7 @@
           "type": "spec_item",
           "settings": {
             "label": "Surface Material",
-            "value": "Alternate bands of stiff & soft polypropylene fibers",
+            "value": "Alternate bands of stiff & soft polypropylene fibres",
             "value_2": ""
           }
         },

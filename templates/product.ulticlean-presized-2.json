@@ -40,7 +40,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "ultichic",
-            "label": "Select Color",
+            "label": "Select Colour",
             "required": false,
             "values": "Black Gold, Grey Black",
             "color_swatch_shape": "square",

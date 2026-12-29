@@ -670,7 +670,7 @@
                 {% assign first_opt_label = first_opt_val.name | default: first_opt_val %}
                 {% assign first_opt_hex = first_opt_val.swatch.color | default: '#1d1b19' %}
                 <label class="block text-xs font-bold uppercase tracking-widest text-primary mb-3 font-label-caps">
-                  Step 1: Select Color: <span id="SelectedColorName" style="font-weight: 700; color: #111; margin-left: 4px;">{{ first_opt_label }}</span>
+                  Step 1: Select Colour: <span id="SelectedColorName" style="font-weight: 700; color: #111; margin-left: 4px;">{{ first_opt_label }}</span>
                 </label>
                 <div class="flex gap-4 option-buttons-group color-custom-group" style="display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start;">
                   {% for value in color_option.values %}
@@ -783,7 +783,7 @@
                   endif
                 -%}
                 <label class="block text-xs font-bold uppercase tracking-widest text-primary mb-3 font-label-caps">
-                  Step 1: Select Color: <span id="SelectedColorName" style="font-weight: 700; color: #111; margin-left: 4px;">{{ first_name }}</span>
+                  Step 1: Select Colour: <span id="SelectedColorName" style="font-weight: 700; color: #111; margin-left: 4px;">{{ first_name }}</span>
                 </label>
                 <div class="flex gap-4 option-buttons-group color-custom-group" style="display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start;">
                   {% for color_data in fallback_colors %}

@@ -40,7 +40,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "ultiwipem2m",
-            "label": "Select Color",
+            "label": "Select Colour",
             "required": false,
             "values": "Grey Black, Red Black, Brown Black, Green Black",
             "color_swatch_shape": "square",

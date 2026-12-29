@@ -43,7 +43,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "mars",
-            "label": "COLOR OPTIONS",
+            "label": "COLOUR OPTIONS",
             "required": true,
             "values": "Black Gold, Grey Black, Green Black",
             "color_swatch_shape": "square",

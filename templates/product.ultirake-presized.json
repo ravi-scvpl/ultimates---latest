@@ -47,7 +47,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "ultirake",
-            "label": "COLOR OPTIONS",
+            "label": "COLOUR OPTIONS",
             "required": true,
             "values": "Grey Black, Green Black, Brown Black, Beige Black",
             "color_swatch_shape": "square",

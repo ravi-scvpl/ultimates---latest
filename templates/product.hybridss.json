@@ -80,7 +80,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "Mat Color",
-            "label": "Select Mat Color",
+            "label": "Select Mat Colour",
             "required": false,
             "values": "grey, red, black, brown, green",
             "color_swatch_shape": "square",

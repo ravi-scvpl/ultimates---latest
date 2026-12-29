@@ -49,7 +49,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "ulticlean",
-            "label": "Select Color",
+            "label": "Select Colour",
             "required": false,
             "values": "Grey Black, Red Black",
             "color_swatch_shape": "square",

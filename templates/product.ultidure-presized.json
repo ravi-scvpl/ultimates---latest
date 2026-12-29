@@ -40,7 +40,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "ultidure",
-            "label": "Select Color",
+            "label": "Select Colour",
             "required": true,
             "values": "Charcoal, Brown, Hunter Green, Burgundy",
             "color_swatch_shape": "square",

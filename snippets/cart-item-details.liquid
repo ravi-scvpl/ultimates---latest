@@ -90,8 +90,8 @@
             unless clean_dim contains 'inch'
               assign display_prop_val = clean_dim | append: ' inches'
             endunless
-          elsif p_name_lower == 'mat color'
-            assign display_prop_name = 'Color'
+          elsif p_name_lower == 'mat color' or p_name_lower == 'mat colour'
+            assign display_prop_name = 'Colour'
             assign m2m_spec_class = ' product-details__item--m2m-color'
           elsif p_name_lower == 'borders'
             assign display_prop_name = 'Borders'

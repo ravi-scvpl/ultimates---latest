@@ -59,7 +59,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "ultimatm2m",
-            "label": "color",
+            "label": "colour",
             "required": false,
             "values": "Grey, Black, Red, Green, Blue, Brown",
             "color_swatch_shape": "square",

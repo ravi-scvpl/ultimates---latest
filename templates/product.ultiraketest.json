@@ -45,7 +45,7 @@
           "settings": {
             "type": "swatches",
             "option_name": "mars",
-            "label": "Select Color",
+            "label": "Select Colour",
             "required": true,
             "values": "Grey-Black, Green-Black, Brown-Black, Caramel-Black, Beige-Black",
             "color_swatch_shape": "square",
