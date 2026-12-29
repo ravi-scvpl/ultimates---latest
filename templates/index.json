@@ -402,6 +402,7 @@
         "card_Y7UbqT": {
           "type": "card",
           "settings": {
+            "image": "shopify://shop_images/mercuryfloormatatfrontdoorblackgrey.png",
             "video_url": "",
             "asset_video_name": "",
             "title": "Hybrid",
