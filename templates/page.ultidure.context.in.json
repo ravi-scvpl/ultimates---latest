@@ -1,54 +1,7 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
+  "parent": "page.ultidure.json",
   "context": {
     "market": "in"
   },
-  "parent": "page.ultidure.json",
-  "sections": {
-    "17721741083004b753": {
-      "type": "apps",
-      "disabled": true,
-      "settings": {
-        "include_margins": true
-      },
-      "blocks": {
-        "forms_inline_hBWTM": {
-          "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
-          "disabled": false,
-          "settings": {
-            "paragraph-17e4bfe5bf6dd17baa5eb576529c0f22": null,
-            "form_id": "890332",
-            "header-351b2c57cabcd946ec6c6d87d371e046": null,
-            "text_color": "#202020",
-            "button_background_color": "#202020",
-            "button_label_color": "#ffffff",
-            "links_color": "#1878b9",
-            "errors_color": "#e02229",
-            "header-b90b9ba9503b6c655d8b5b70e94d339b": null,
-            "text_alignment": "center",
-            "header-9324ea7f130f06b29f9b320acfa62a58": null,
-            "form_alignment": "center",
-            "padding_top": 0,
-            "padding_bottom": 24,
-            "padding_right": 0,
-            "padding_left": 0
-          }
-        }
-      },
-      "block_order": [
-        "forms_inline_hBWTM"
-      ]
-    }
-  },
-  "order": [
-    "17721741083004b753"
-  ]
+  "sections": {}
 }

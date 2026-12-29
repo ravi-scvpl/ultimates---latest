@@ -232,6 +232,19 @@
                                     ></i>
                                     {{ link.title | escape }}
                                   </button>
+                                  {%- assign has_aluminium_cat_mob = false -%}
+                                  {%- for chk_child in link.links -%}
+                                    {%- assign chk_c_down = chk_child.title | downcase -%}
+                                    {%- if chk_c_down contains 'aluminium' or chk_c_down contains 'aluminum' or chk_c_down contains 'ultigrate' -%}
+                                      {%- assign has_aluminium_cat_mob = true -%}
+                                    {%- endif -%}
+                                    {%- for chk_gc in chk_child.links -%}
+                                      {%- assign chk_g_down = chk_gc.title | downcase -%}
+                                      {%- if chk_g_down contains 'aluminium' or chk_g_down contains 'aluminum' or chk_g_down contains 'ultigrate' -%}
+                                        {%- assign has_aluminium_cat_mob = true -%}
+                                      {%- endif -%}
+                                    {%- endfor -%}
+                                  {%- endfor -%}
                                   <ul class="menu-drawer__menu list-menu" role="list" tabindex="-1">
                                     {%- for childlink in link.links -%}
                                       <li>
@@ -290,11 +303,16 @@
                                               {{ childlink_title }}
                                             </div>
                                              <ul class="menu-drawer__menu list-menu" role="list" tabindex="-1">
+                                              {%- assign childlink_down = childlink_title | downcase | strip -%}
                                               {%- assign has_ulticlean_mob = false -%}
+                                              {%- assign has_ultidure_mob = false -%}
                                               {%- for grandchildlink in childlink.links -%}
                                                 {%- assign check_g_title = grandchildlink.title | downcase -%}
                                                 {%- if check_g_title contains 'ulticlean' -%}
                                                   {%- assign has_ulticlean_mob = true -%}
+                                                {%- endif -%}
+                                                {%- if check_g_title contains 'ultidure' -%}
+                                                  {%- assign has_ultidure_mob = true -%}
                                                 {%- endif -%}
                                               {%- endfor -%}
                                               {%- for grandchildlink in childlink.links -%}
@@ -314,7 +332,7 @@
                                                   endif
                                                   assign gtitle_down = grandchildlink_title | downcase
                                                 %}
-                                                {%- if childlink_title == 'Carpet Mats' and gtitle_down contains 'ultispark' and has_ulticlean_mob == false -%}
+                                                {%- if childlink_down contains 'carpet' and gtitle_down contains 'ultispark' and has_ulticlean_mob == false -%}
                                                   <li>
                                                     <a
                                                       href="/pages/ulticlean"
@@ -352,7 +370,7 @@
                                                   </a>
                                                 </li>
                                               {%- endfor -%}
-                                              {%- if childlink_title == 'Carpet Mats' and has_ulticlean_mob == false -%}
+                                              {%- if childlink_down contains 'carpet' and has_ulticlean_mob == false -%}
                                                 <li>
                                                   <a
                                                     href="/pages/ulticlean"
@@ -365,11 +383,37 @@
                                                   </a>
                                                 </li>
                                               {%- endif -%}
+                                              {%- if childlink_down contains 'carpet' and has_ultidure_mob == false -%}
+                                                <li>
+                                                  <a
+                                                    href="/pages/ultidure"
+                                                    class="menu-drawer__menu-item link link--text list-menu__item focus-inset{% if request.path == '/pages/ultidure' %} menu-drawer__menu-item--active{% endif %}"
+                                                    {% if request.path == '/pages/ultidure' %}
+                                                      aria-current="page"
+                                                    {% endif %}
+                                                  >
+                                                    ULTIDURE
+                                                  </a>
+                                                </li>
+                                              {%- endif -%}
                                             </ul>
                                           </div>
                                         {%- endif -%}
                                       </li>
                                     {%- endfor -%}
+                                    {%- if link_title contains 'catalog' and has_aluminium_cat_mob == false -%}
+                                      <li>
+                                        <a
+                                          href="/pages/aluminium"
+                                          class="menu-drawer__menu-item link link--text list-menu__item focus-inset{% if request.path == '/pages/aluminium' %} menu-drawer__menu-item--active{% endif %}"
+                                          {% if request.path == '/pages/aluminium' %}
+                                            aria-current="page"
+                                          {% endif %}
+                                        >
+                                          ALUMINIUM
+                                        </a>
+                                      </li>
+                                    {%- endif -%}
                                   </ul>
                                 </div>
                               </div>
@@ -439,6 +483,20 @@
                                         class="icon icon-arrow-right icon-close {{ icon_style }} fa-swap-opacity fa-chevron-right"
                                       ></i>
                                     </button>
+                                    {%- assign qlink_down = link.title | downcase | strip -%}
+                                    {%- assign has_aluminium_q_mob = false -%}
+                                    {%- for chk_child in link.links -%}
+                                      {%- assign chk_c_down = chk_child.title | downcase -%}
+                                      {%- if chk_c_down contains 'aluminium' or chk_c_down contains 'aluminum' or chk_c_down contains 'ultigrate' -%}
+                                        {%- assign has_aluminium_q_mob = true -%}
+                                      {%- endif -%}
+                                      {%- for chk_gc in chk_child.links -%}
+                                        {%- assign chk_g_down = chk_gc.title | downcase -%}
+                                        {%- if chk_g_down contains 'aluminium' or chk_g_down contains 'aluminum' or chk_g_down contains 'ultigrate' -%}
+                                          {%- assign has_aluminium_q_mob = true -%}
+                                        {%- endif -%}
+                                      {%- endfor -%}
+                                    {%- endfor -%}
                                     <ul class="menu-drawer__menu list-menu" role="list" tabindex="-1">
                                       {%- for childlink in link.links -%}
                                         <li>
@@ -461,16 +519,21 @@
                                                 {{ childlink.title | escape }}
                                               </div>
                                               <ul class="menu-drawer__menu list-menu" role="list" tabindex="-1">
+                                                {%- assign childlink_down2 = childlink.title | downcase | strip -%}
                                                 {%- assign has_ulticlean_mob2 = false -%}
+                                                {%- assign has_ultidure_mob2 = false -%}
                                                 {%- for grandchildlink in childlink.links -%}
                                                   {%- assign check_g_title = grandchildlink.title | downcase -%}
                                                   {%- if check_g_title contains 'ulticlean' -%}
                                                     {%- assign has_ulticlean_mob2 = true -%}
                                                   {%- endif -%}
+                                                  {%- if check_g_title contains 'ultidure' -%}
+                                                    {%- assign has_ultidure_mob2 = true -%}
+                                                  {%- endif -%}
                                                 {%- endfor -%}
                                                 {%- for grandchildlink in childlink.links -%}
                                                   {%- assign gtitle_down = grandchildlink.title | downcase -%}
-                                                  {%- if childlink.title == 'Carpet Mats' and gtitle_down contains 'ultispark' and has_ulticlean_mob2 == false -%}
+                                                  {%- if childlink_down2 contains 'carpet' and gtitle_down contains 'ultispark' and has_ulticlean_mob2 == false -%}
                                                     <li>
                                                       <a
                                                         href="/pages/ulticlean"
@@ -496,7 +559,7 @@
                                                     </a>
                                                   </li>
                                                 {%- endfor -%}
-                                                {%- if childlink.title == 'Carpet Mats' and has_ulticlean_mob2 == false -%}
+                                                {%- if childlink_down2 contains 'carpet' and has_ulticlean_mob2 == false -%}
                                                   <li>
                                                     <a
                                                       href="/pages/ulticlean"
@@ -509,11 +572,37 @@
                                                     </a>
                                                   </li>
                                                 {%- endif -%}
+                                                {%- if childlink_down2 contains 'carpet' and has_ultidure_mob2 == false -%}
+                                                  <li>
+                                                    <a
+                                                      href="/pages/ultidure"
+                                                      class="menu-drawer__menu-item link link--text list-menu__item focus-inset{% if request.path == '/pages/ultidure' %} menu-drawer__menu-item--active{% endif %}"
+                                                      {% if request.path == '/pages/ultidure' %}
+                                                        aria-current="page"
+                                                      {% endif %}
+                                                    >
+                                                      ULTIDURE
+                                                    </a>
+                                                  </li>
+                                                {%- endif -%}
                                               </ul>
                                             </div>
                                           {%- endif -%}
                                         </li>
                                       {%- endfor -%}
+                                      {%- if qlink_down contains 'catalog' and has_aluminium_q_mob == false -%}
+                                        <li>
+                                          <a
+                                            href="/pages/aluminium"
+                                            class="menu-drawer__menu-item link link--text list-menu__item focus-inset{% if request.path == '/pages/aluminium' %} menu-drawer__menu-item--active{% endif %}"
+                                            {% if request.path == '/pages/aluminium' %}
+                                              aria-current="page"
+                                            {% endif %}
+                                          >
+                                            ALUMINIUM
+                                          </a>
+                                        </li>
+                                      {%- endif -%}
                                     </ul>
                                   </div>
                                 </div>
@@ -1274,6 +1363,19 @@
                       </summary>
                       <div class="header__submenu list-menu--disclosure motion-reduce {{ section.settings.custom_background }}">
                         <div class="site-header__categories__menu page-width">
+                          {%- assign has_aluminium_cat = false -%}
+                          {%- for chk_child in link.links -%}
+                            {%- assign chk_c_down = chk_child.title | downcase -%}
+                            {%- if chk_c_down contains 'aluminium' or chk_c_down contains 'aluminum' or chk_c_down contains 'ultigrate' -%}
+                              {%- assign has_aluminium_cat = true -%}
+                            {%- endif -%}
+                            {%- for chk_gc in chk_child.links -%}
+                              {%- assign chk_g_down = chk_gc.title | downcase -%}
+                              {%- if chk_g_down contains 'aluminium' or chk_g_down contains 'aluminum' or chk_g_down contains 'ultigrate' -%}
+                                {%- assign has_aluminium_cat = true -%}
+                              {%- endif -%}
+                            {%- endfor -%}
+                          {%- endfor -%}
                           <ul
                             class="list-menu site-header__categories__list-content"
                             role="list"
@@ -1336,10 +1438,11 @@
                                           <i class="header__submenu__icon {{ icon_style }} fa-{{ childlink_icon }}"></i>
                                         {%- endif -%}
                                       {%- endif -%}
-                                      {% if childlink_title == 'Barrier Matting' %}
-                                        <a href="https://ultimats.com/pages/barrier-matting">{{ childlink_title }}</a>
-                                      {% elsif childlink_title == 'Carpet Mats' %} 
-                                        <a href="https://ultimats.com/pages/carpet-mats">{{ childlink_title }}</a>
+                                      {% assign childlink_down = childlink_title | downcase | strip %}
+                                      {% if childlink_down == 'barrier matting' %}
+                                        <a href="/pages/barrier-matting">{{ childlink_title }}</a>
+                                      {% elsif childlink_down == 'carpet mats' %} 
+                                        <a href="/pages/carpet-mats">{{ childlink_title }}</a>
                                       {% else %}
                                         {{ childlink_title }}
                                       {% endif %}
@@ -1347,10 +1450,14 @@
                                     </div>
                                     <ul class="header__submenu list-menu">
                                       {%- assign has_ulticlean = false -%}
+                                      {%- assign has_ultidure = false -%}
                                       {%- for grandchildlink in childlink.links -%}
                                         {%- assign check_g_title = grandchildlink.title | downcase -%}
                                         {%- if check_g_title contains 'ulticlean' -%}
                                           {%- assign has_ulticlean = true -%}
+                                        {%- endif -%}
+                                        {%- if check_g_title contains 'ultidure' -%}
+                                          {%- assign has_ultidure = true -%}
                                         {%- endif -%}
                                       {%- endfor -%}
                                       {%- for grandchildlink in childlink.links -%}
@@ -1370,7 +1477,7 @@
                                           endif
                                           assign gtitle_down = grandchildlink_title | downcase
                                         %}
-                                        {%- if childlink_title == 'Carpet Mats' and gtitle_down contains 'ultispark' and has_ulticlean == false -%}
+                                        {%- if childlink_down contains 'carpet' and gtitle_down contains 'ultispark' and has_ulticlean == false -%}
                                           <li>
                                             <a
                                               href="/pages/ulticlean"
@@ -1408,7 +1515,7 @@
                                           </a>
                                         </li>
                                       {%- endfor -%}
-                                      {%- if childlink_title == 'Carpet Mats' and has_ulticlean == false -%}
+                                      {%- if childlink_down contains 'carpet' and has_ulticlean == false -%}
                                         <li>
                                           <a
                                             href="/pages/ulticlean"
@@ -1421,11 +1528,37 @@
                                           </a>
                                         </li>
                                       {%- endif -%}
+                                      {%- if childlink_down contains 'carpet' and has_ultidure == false -%}
+                                        <li>
+                                          <a
+                                            href="/pages/ultidure"
+                                            class="header__menu-item list-menu__item link link--text focus-inset{% if request.path == '/pages/ultidure' %} list-menu__item--active{% endif %}"
+                                            {% if request.path == '/pages/ultidure' %}
+                                              aria-current="page"
+                                            {% endif %}
+                                          >
+                                            ULTIDURE
+                                          </a>
+                                        </li>
+                                      {%- endif -%}
                                     </ul>
                                   </div>
                                 {%- endif -%}
                               </li>
                             {%- endfor -%}
+                            {%- if link_title contains 'catalog' and has_aluminium_cat == false -%}
+                              <li>
+                                <a
+                                  href="/pages/aluminium"
+                                  class="header__menu-item list-menu__item link link--text focus-inset{% if request.path == '/pages/aluminium' %} list-menu__item--active{% endif %}"
+                                  {% if request.path == '/pages/aluminium' %}
+                                    aria-current="page"
+                                  {% endif %}
+                                >
+                                  ALUMINIUM
+                                </a>
+                              </li>
+                            {%- endif -%}
                           </ul>
                           {% if section.blocks.size > 0 %}
                             <div class="header__submenu__col">

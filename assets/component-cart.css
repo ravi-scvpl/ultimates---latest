@@ -357,8 +357,8 @@ cart-items.is-empty + #main-cart-footer,
 }
 
 .cart__product-details--m2m {
-  background-color: #1f2937;
-  border: 1px solid #1f2937;
+  background-color: rgb(var(--color-base-background-modal, 239, 239, 239));
+  border: 1px solid rgb(var(--color-base-background-modal, 239, 239, 239));
   border-radius: 0;
   padding: 0;
   display: grid;
@@ -435,7 +435,7 @@ cart-items.is-empty + #main-cart-footer,
   font-weight: 500;
   font-size: 0.8125rem;
   padding: 6px 10px;
-  border-right: 1px solid #1f2937;
+  border-right: 1px solid rgb(var(--color-base-background-modal, 239, 239, 239));
   margin-right: 0;
   display: flex;
   align-items: center;
