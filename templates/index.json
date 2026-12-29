@@ -798,7 +798,7 @@
         "featured_collection_C8XwCe": {
           "type": "featured_collection",
           "settings": {
-            "collection": "commercial-floormats",
+            "collection": "m2m",
             "collection_image": "shopify://shop_images/made_to_measure_final.jpg",
             "title": "Made-to-Measure Mats"
           }
