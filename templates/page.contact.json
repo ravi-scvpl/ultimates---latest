@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "form": {
@@ -5,6 +14,7 @@
       "settings": {
         "heading": "Contact Us",
         "subtitle": "Reach our team for product recommendations, custom sizing quotes, or order support.",
+        "heading_tag": "h1",
         "show_email": false,
         "show_phone": true,
         "show_address": true,
@@ -18,10 +28,9 @@
         "operation": "",
         "response_time": "Thank you for contacting us. We will reply within 1 business day.",
         "font_size": 100,
-        "background": "main-background",
+        "background": "background-modal",
         "padding_top": 44,
-        "padding_bottom": 44,
-        "heading_tag": "h1"
+        "padding_bottom": 44
       }
     },
     "map_yr9bYP": {
