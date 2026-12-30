@@ -36,27 +36,32 @@
   endif
   assign show_sold_out_button = false
   assign color_option = ''
-  assign product_swatches = settings.product_swatches | downcase | split: ','
+  assign product_swatches_raw = settings.product_swatches | downcase | split: ','
 
   for option in product.options_with_values
     assign option_name = option.name | downcase | strip
-    assign option_swatch = product_swatches | where: option_name
-    if option_swatch.size > 0
-      assign color_option = option
+    for raw_swatch in product_swatches_raw
+      assign clean_swatch = raw_swatch | strip
+      if clean_swatch != blank and clean_swatch == option_name
+        assign color_option = option
+        break
+      endif
+    endfor
+    if color_option != blank
       break
     endif
   endfor
 
   if color_option != blank
-    assign unavailable_variants = product.variants | where: 'available', false
-    assign available_variants = product.variants | map: 'options' | where: color_option.selected_value
-    assign sold_out_variants = unavailable_variants | map: 'options' | where: color_option.selected_value
-    if sold_out_variants.size == available_variants.size
+    assign color_opt_key = 'option' | append: color_option.position
+    assign color_variants = product.variants | where: color_opt_key, color_option.selected_value
+    assign available_color_variants = color_variants | where: 'available', true
+    if color_variants.size > 0 and available_color_variants.size == 0
       assign show_sold_out_button = true
     endif
   endif
 
-  if product.has_only_default_variant and product.selected_or_first_available_variant.available == false
+  if product.selected_or_first_available_variant.available == false
     assign show_sold_out_button = true
   endif
 %}
