@@ -353,9 +353,9 @@
         "swatch_1": {
           "type": "swatch_item",
           "settings": {
-            "color_name": "Charcoal Black",
+            "color_name": "Dark Grey",
             "color_image": "shopify://shop_images/colour_grey.png",
-            "swatch_color": "#525456"
+            "swatch_color": "#6B6D6F"
           }
         }
       },
