@@ -191,11 +191,12 @@
       ],
       "name": "Promise Slider",
       "settings": {
+        "background_video": "shopify://files/videos/Ultispark_c3e838a3-756b-4a1d-9402-ca695e3965a2.mp4",
         "background_video_url": "",
         "section_height": 800,
         "padding_top": 100,
         "padding_bottom": 100,
-        "overlay_opacity": 40,
+        "overlay_opacity": 65,
         "heading": "UltiSpark Properties",
         "heading_size_desktop": 0,
         "heading_size_mobile": 0,
