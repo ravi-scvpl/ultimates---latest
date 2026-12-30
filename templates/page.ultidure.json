@@ -357,6 +357,13 @@
             "color_image": "shopify://shop_images/colour_grey.png",
             "swatch_color": "#6B6D6F"
           }
+        },
+        "swatch_item_xQrr6m": {
+          "type": "swatch_item",
+          "settings": {
+            "color_name": "Grey",
+            "swatch_color": "#B9BBBF"
+          }
         }
       },
       "block_order": [
@@ -368,7 +375,8 @@
         "spec_5",
         "spec_7",
         "spec_8",
-        "swatch_1"
+        "swatch_1",
+        "swatch_item_xQrr6m"
       ],
       "name": "Performance Specs Band",
       "settings": {
