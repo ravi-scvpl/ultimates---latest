@@ -420,6 +420,7 @@
         "card_Y7UbqT"
       ],
       "settings": {
+        "background_video": "shopify://files/videos/Hybrid.mp4",
         "background_video_url": "",
         "section_height": 800,
         "padding_top": 100,
