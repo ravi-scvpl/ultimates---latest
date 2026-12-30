@@ -418,6 +418,61 @@
         "padding_bottom": 44
       }
     },
+    "media_with_text_QiiP9T": {
+      "type": "media-with-text",
+      "blocks": {
+        "heading_nG9xjU": {
+          "type": "heading",
+          "settings": {
+            "badge": "",
+            "title": "Exterior & Barrier Entrance Mats",
+            "heading_tag": "h1",
+            "font_size": 80,
+            "font_type": "heading-font"
+          }
+        },
+        "text_6P6iEr": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Stop Dirt, Grit, and Mud Before It Crosses the Threshold</h3><p>Coarse scraping fibres and structured vinyl profiles strip heavy soil and wet grit from shoe soles right at the doorway. Ultimats barrier mats protect interior marble, timber, and vinyl floors while maintaining safe footing in exposed and sheltered entrances.</p>",
+            "font_size": 100,
+            "font_type": "body-font"
+          }
+        },
+        "button_9We6cF": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_nG9xjU",
+        "text_6P6iEr",
+        "button_9We6cF"
+      ],
+      "custom_css": [
+        "h1 {font-size: 22px;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/a_grey_mat_with_0aa66d4d-12bb-457e-8d39-763f0b4390f4.png",
+        "video_url": "",
+        "video_asset_name": "",
+        "autoplay_video": false,
+        "image_ratio": "5-4",
+        "media_width": 780,
+        "vertical_text_align": "top",
+        "layout": "left",
+        "section_align": "center",
+        "overlap_text": true,
+        "image_animation": "discover-image",
+        "background": "background-modal",
+        "frosted_glass": true,
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
     "catalog_where_it_performs_g4cHJM": {
       "type": "catalog-where-it-performs",
       "blocks": {
@@ -489,61 +544,6 @@
         "max_width": 1400,
         "padding_top": 64,
         "padding_bottom": 64
-      }
-    },
-    "media_with_text_QiiP9T": {
-      "type": "media-with-text",
-      "blocks": {
-        "heading_nG9xjU": {
-          "type": "heading",
-          "settings": {
-            "badge": "",
-            "title": "Exterior & Barrier Entrance Mats",
-            "heading_tag": "h1",
-            "font_size": 80,
-            "font_type": "heading-font"
-          }
-        },
-        "text_6P6iEr": {
-          "type": "text",
-          "settings": {
-            "text": "<h3>Stop Dirt, Grit, and Mud Before It Crosses the Threshold</h3><p>Coarse scraping fibres and structured vinyl profiles strip heavy soil and wet grit from shoe soles right at the doorway. Ultimats barrier mats protect interior marble, timber, and vinyl floors while maintaining safe footing in exposed and sheltered entrances.</p>",
-            "font_size": 100,
-            "font_type": "body-font"
-          }
-        },
-        "button_9We6cF": {
-          "type": "button",
-          "settings": {
-            "button_label": "",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "heading_nG9xjU",
-        "text_6P6iEr",
-        "button_9We6cF"
-      ],
-      "custom_css": [
-        "h1 {font-size: 22px;}"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/a_grey_mat_with_0aa66d4d-12bb-457e-8d39-763f0b4390f4.png",
-        "video_url": "",
-        "video_asset_name": "",
-        "autoplay_video": false,
-        "image_ratio": "5-4",
-        "media_width": 780,
-        "vertical_text_align": "top",
-        "layout": "left",
-        "section_align": "center",
-        "overlap_text": true,
-        "image_animation": "discover-image",
-        "background": "background-modal",
-        "frosted_glass": true,
-        "padding_top": 44,
-        "padding_bottom": 44
       }
     },
     "collage_dxK46A": {
@@ -739,8 +739,8 @@
     "collapsible_content_QXqK9a",
     "contact_form_awRX6D",
     "before_after_f3QJRC",
-    "catalog_where_it_performs_g4cHJM",
     "media_with_text_QiiP9T",
+    "catalog_where_it_performs_g4cHJM",
     "collage_dxK46A",
     "collage_Aizhwg",
     "collage_wP8bcb",
