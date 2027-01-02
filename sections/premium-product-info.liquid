@@ -587,6 +587,8 @@
             <!-- Custom Options for M2M Products -->
             <!-- Step 1: Select Color -->
             <div class="option-selector-wrapper">
+              {%- capture m2m_newline %}
+{% endcapture -%}
               {%- liquid
                 assign dynamic_m2m_colors = ''
                 assign has_dynamic_m2m_colors = false
@@ -621,8 +623,7 @@
                       endif
                     endfor
                   else
-                    assign mf_normalized = mf_colors | replace: '\r\n', ',' | replace: '\n', ',' | replace: '
-', ','
+                    assign mf_normalized = mf_colors | replace: '\r\n', ',' | replace: '\n', ',' | replace: m2m_newline, ','
                     assign mf_parts = mf_normalized | split: ','
                     for c_item in mf_parts
                       assign c_trim = c_item | strip
@@ -635,8 +636,7 @@
                     endfor
                   endif
                 elsif section.settings.m2m_colors_override != blank
-                  assign ov_normalized = section.settings.m2m_colors_override | replace: '\r\n', ',' | replace: '\n', ',' | replace: '
-', ','
+                  assign ov_normalized = section.settings.m2m_colors_override | replace: '\r\n', ',' | replace: '\n', ',' | replace: m2m_newline, ','
                   assign ov_parts = ov_normalized | split: ','
                   for c_item in ov_parts
                     assign c_trim = c_item | strip
@@ -964,8 +964,7 @@
                     endif
                   endfor
                 else
-                  assign bf_normalized = mf_borders | replace: '\r\n', ',' | replace: '\n', ',' | replace: '
-', ','
+                  assign bf_normalized = mf_borders | replace: '\r\n', ',' | replace: '\n', ',' | replace: m2m_newline, ','
                   assign bf_parts = bf_normalized | split: ','
                   for b_item in bf_parts
                     assign b_trim = b_item | strip
