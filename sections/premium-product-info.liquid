@@ -919,31 +919,31 @@
               <div style="display: flex; gap: 16px; width: 100%;">
                 <div style="flex: 1;">
                   <label for="CustomWidthInput" style="display: block; font-size: 11px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.05em; color: #555; margin-bottom: 8px;">
-                    Exact Width ({{ min_width }}" to {{ max_width }}")
+                    Exact Width (Max {{ max_width }}")
                   </label>
                   <input type="number" 
                          id="CustomWidthInput" 
                          name="properties[Exact Mat Width]" 
                          style="border: 1px solid #ccc; border-radius: 6px; padding: 12px 16px; width: 100%; font-size: 14px; font-weight: 600; outline: none; box-sizing: border-box;"
                          placeholder="Width (e.g. {{ min_width }})" 
-                         min="{{ min_width }}" 
+                         min="1" 
                          max="{{ max_width }}" 
                          required>
-                  <p id="WidthErrorMsg" style="color: #ef4444; font-size: 11px; font-weight: bold; margin-top: 6px; display: none;">Must be between {{ min_width }} and {{ max_width }}</p>
+                  <p id="WidthErrorMsg" style="color: #ef4444; font-size: 11px; font-weight: bold; margin-top: 6px; display: none;">Must be between 1 and {{ max_width }}</p>
                 </div>
                 <div style="flex: 1;">
                   <label for="CustomLengthInput" style="display: block; font-size: 11px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.05em; color: #555; margin-bottom: 8px;">
-                    Exact Length ({{ min_length }}" to {{ max_length }}")
+                    Exact Length (Max {{ max_length }}")
                   </label>
                   <input type="number" 
                          id="CustomLengthInput" 
                          name="properties[Exact Mat Length]" 
                          style="border: 1px solid #ccc; border-radius: 6px; padding: 12px 16px; width: 100%; font-size: 14px; font-weight: 600; outline: none; box-sizing: border-box;"
                          placeholder="Length (e.g. {{ min_length }})" 
-                         min="{{ min_length }}" 
+                         min="1" 
                          max="{{ max_length }}" 
                          required>
-                  <p id="LengthErrorMsg" style="color: #ef4444; font-size: 11px; font-weight: bold; margin-top: 6px; display: none;">Must be between {{ min_length }} and {{ max_length }}</p>
+                  <p id="LengthErrorMsg" style="color: #ef4444; font-size: 11px; font-weight: bold; margin-top: 6px; display: none;">Must be between 1 and {{ max_length }}</p>
                 </div>
               </div>
             </div>
@@ -1258,25 +1258,25 @@
       const widthInput = document.getElementById('CustomWidthInput');
       const lengthInput = document.getElementById('CustomLengthInput');
       if (widthInput && lengthInput) {
-        widthInput.min = m2mBounds.minWidth;
+        widthInput.min = 1;
         widthInput.max = m2mBounds.maxWidth;
         widthInput.placeholder = 'Width (e.g. ' + m2mBounds.minWidth + ')';
 
-        lengthInput.min = m2mBounds.minLength;
+        lengthInput.min = 1;
         lengthInput.max = m2mBounds.maxLength;
         lengthInput.placeholder = 'Length (e.g. ' + m2mBounds.minLength + ')';
 
         const widthLabel = widthInput.previousElementSibling;
-        if (widthLabel) widthLabel.textContent = 'Exact Width (' + m2mBounds.minWidth + '" to ' + m2mBounds.maxWidth + '")';
+        if (widthLabel) widthLabel.textContent = 'Exact Width (Max ' + m2mBounds.maxWidth + '")';
 
         const lengthLabel = lengthInput.previousElementSibling;
-        if (lengthLabel) lengthLabel.textContent = 'Exact Length (' + m2mBounds.minLength + '" to ' + m2mBounds.maxLength + '")';
+        if (lengthLabel) lengthLabel.textContent = 'Exact Length (Max ' + m2mBounds.maxLength + '")';
 
         const widthError = document.getElementById('WidthErrorMsg');
-        if (widthError) widthError.textContent = 'Must be between ' + m2mBounds.minWidth + ' and ' + m2mBounds.maxWidth;
+        if (widthError) widthError.textContent = 'Must be between 1 and ' + m2mBounds.maxWidth;
 
         const lengthError = document.getElementById('LengthErrorMsg');
-        if (lengthError) lengthError.textContent = 'Must be between ' + m2mBounds.minLength + ' and ' + m2mBounds.maxLength;
+        if (lengthError) lengthError.textContent = 'Must be between 1 and ' + m2mBounds.maxLength;
       }
     }
     // 1. Gallery Carousel & Thumbnail Interaction via Slick JS
@@ -1579,12 +1579,12 @@
           let wInvalid = false;
           let lInvalid = false;
 
-          if (widthInput.value !== '' && (Number.isNaN(exactWVal) || exactWVal < minW || exactWVal > maxW)) {
+          if (widthInput.value !== '' && (Number.isNaN(exactWVal) || exactWVal <= 0 || exactWVal > maxW)) {
             wInvalid = true;
             invalidDimensions = true;
           }
 
-          if (lengthInput.value !== '' && (Number.isNaN(exactLVal) || exactLVal < minL || exactLVal > maxL)) {
+          if (lengthInput.value !== '' && (Number.isNaN(exactLVal) || exactLVal <= 0 || exactLVal > maxL)) {
             lInvalid = true;
             invalidDimensions = true;
           }
@@ -1598,8 +1598,8 @@
             lengthInput.style.borderColor = lInvalid ? '#ef4444' : '#ccc';
           }
 
-          const calcWVal = !Number.isNaN(exactWVal) && exactWVal > 0 ? exactWVal : minW;
-          const calcLVal = !Number.isNaN(exactLVal) && exactLVal > 0 ? exactLVal : minL;
+          const calcWVal = Math.max(minW, !Number.isNaN(exactWVal) && exactWVal > 0 ? exactWVal : minW);
+          const calcLVal = Math.max(minL, !Number.isNaN(exactLVal) && exactLVal > 0 ? exactLVal : minL);
 
           if (!invalidDimensions && validM2MVariants.length > 0) {
             // Find the closest higher valid variant pair (w >= calcWVal and l >= calcLVal)
